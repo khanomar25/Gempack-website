@@ -48,7 +48,7 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 | Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags; box styles for rigid boxes |
 | Products | Food-contact details for food boxes and pizza boxes |
 | Products | Hole and string options for swing tags |
-| Products | Any other finishes, the number of colours and artwork file types |
+| Products | The number of colours and artwork file types |
 | Export | The port for FOB orders |
 | Export | Which export documents you provide as standard |
 | Export | Your standard packing for sea freight |

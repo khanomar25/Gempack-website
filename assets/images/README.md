@@ -20,10 +20,12 @@ These are illustrations made for this website. Upload a real photo with the same
 | `cream-boxes.jpg` | Cream boxes | Home, Products | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Home, Products, Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | Home, About | 1400 x 1400 |
+| `finish-foil-stamping.jpg` | Foil stamping | Home, Products | 1400 x 1050 |
 | `finish-uv.jpg` | UV print | Home, Products | 1400 x 1050 |
 | `finish-embossing.jpg` | Embossing | Home, Products | 1400 x 1050 |
 | `finish-hd-print.jpg` | HD print | Home, Products | 1400 x 1050 |
 | `finish-matt-lamination.jpg` | Matt lamination | Home, Products | 1400 x 1050 |
+| `finish-gloss-lamination.jpg` | Gloss lamination | Home, Products | 1400 x 1050 |
 | `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home, Export | 2200 x 1200 |
 
 ## Photos to take
