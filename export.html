@@ -30,7 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/main.js" defer></script>
@@ -58,9 +58,9 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero page-hero">
+    <section class="page-head">
       <div class="container">
-        <h1>Ready for your export order, on clear terms</h1>
+        <h1>Ready for your export order</h1>
         <p class="lead">Everything an overseas buyer needs to plan an order: quantities, lead time, shipping, payment and paperwork.</p>
         <div class="button-row">
           <a class="button" href="quote.html">Request a quote</a>
@@ -69,24 +69,44 @@
       </div>
     </section>
 
-    <!-- Minimum order and lead time -->
-    <section class="section section-mist" id="order">
-      <div class="container split">
-        <h2>Minimum order and lead time</h2>
-        <ul class="line-list">
-          <li><img src="assets/icons/boxes.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Minimum order: agreed with you</h3><p>It depends on the product and size. We confirm it with your quote.</p></div></li>
-          <li><img src="assets/icons/clock.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Lead time: 15 to 18 days</h3><p>Counted from the day your order is confirmed. Shipping time to your country is separate.</p></div></li>
+    <!-- Minimum order, lead time and payment -->
+    <section class="band">
+      <div class="band-picture"><img class="" src="assets/images/pallet.jpg" alt="Printed cartons stacked on a wooden pallet" width="2200" height="1200"></div>
+      <div class="container band-text">
+        <div>
+          <h2>Order terms</h2>
+          <dl class="specs" id="payment">
+            <div><dt>Minimum order</dt><dd>Agreed with you. It depends on the product and size.</dd></div>
+            <div><dt>Lead time</dt><dd>15 to 18 days after your order is confirmed. Shipping time to your country is separate.</dd></div>
+            <div><dt>Payment</dt><dd>Full advance payment, or an irrevocable letter of credit (LC) at sight.</dd></div>
+          </dl>
+          <p>With an LC at sight, your bank commits to pay once the correct shipping documents are presented.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shipping terms -->
+    <section class="section" id="shipping">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shipping terms</h2>
+          <p>Pick the term that suits how you buy. Your quote will say exactly what is included.</p>
+        </div>
+        <ul class="terms">
+          <li><h3>FOB (free on board)</h3><p>We deliver the goods onto the ship at <span class="placeholder">[port for FOB orders]</span>. You arrange the sea freight and insurance.</p></li>
+          <li><h3>CIF (cost, insurance and freight)</h3><p>We arrange sea freight and insurance to your port. You handle import clearance and delivery from there.</p></li>
+          <li><h3>Door delivery</h3><p>We arrange transport to your address. We agree who pays import duty and taxes before you order.</p></li>
+          <li><h3>Ex-factory</h3><p>Your forwarder collects from our plant in Unnao and handles everything after that.</p></li>
         </ul>
       </div>
     </section>
 
     <!-- Container loading -->
-    <section class="section" id="containers">
+    <section class="section tint" id="containers">
       <div class="container split">
         <div>
           <h2>Container loading</h2>
-          <p>We can load 20 ft and 40 ft containers. Choose how you want the goods packed inside.</p>
-          <p>Tell us the size and quantity you need, and we will work out how much fits.</p>
+          <p>We can load 20 ft and 40 ft containers. Tell us the size and quantity you need, and we will work out how much fits.</p>
         </div>
         <div>
           <div class="containers">
@@ -107,36 +127,9 @@
       </div>
     </section>
 
-    <!-- Shipping terms -->
-    <section class="section section-mist" id="shipping">
-      <div class="container">
-        <div class="section-head">
-          <h2>Shipping terms</h2>
-          <p>Pick the term that suits how you buy. Your quote will say exactly what is included.</p>
-        </div>
-        <ul class="grid terms-grid">
-          <li class="card"><h3>FOB (free on board)</h3><p>We deliver the goods onto the ship at <span class="placeholder">[port for FOB orders]</span>. You arrange the sea freight and insurance.</p></li>
-          <li class="card"><h3>CIF (cost, insurance and freight)</h3><p>We arrange sea freight and insurance to your port. You handle import clearance and delivery from there.</p></li>
-          <li class="card"><h3>Door delivery</h3><p>We arrange transport to your address. We agree who pays import duty and taxes before you order.</p></li>
-          <li class="card"><h3>Ex-factory</h3><p>Your forwarder collects from our plant in Unnao and handles everything after that.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Payment -->
-    <section class="section" id="payment">
-      <div class="container split">
-        <h2>Payment terms</h2>
-        <ul class="line-list">
-          <li><img src="assets/icons/payment.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Full advance payment</h3><p>You pay the full amount up front.</p></div></li>
-          <li><img src="assets/icons/document.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Irrevocable letter of credit (LC) at sight</h3><p>Your bank commits to pay once the correct shipping documents are presented.</p></div></li>
-        </ul>
-      </div>
-    </section>
-
     <!-- Documents and sea packing -->
-    <section class="section section-mist" id="documents">
-      <div class="container split split-even">
+    <section class="section" id="documents">
+      <div class="container split split-top">
         <div>
           <h2>Export documents</h2>
           <p>Buyers usually need these papers to clear a shipment:</p>
@@ -149,21 +142,8 @@
           <p class="after-list"><span class="placeholder">[confirm which documents we provide as standard]</span></p>
           <p>Ask your customs broker what your country needs, and tell us before the goods ship.</p>
         </div>
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/packed-cartons.jpg" alt="Packed cartons ready for dispatch at the Gempack Enterprises plant" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/corrugated-cartons.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Packed cartons photo</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="sea-packing">
-      <div class="container split">
-        <h2>Packing for sea freight</h2>
-        <div>
+        <div id="sea-packing">
+          <h2>Packing for sea freight</h2>
           <p>Paper and board need protection from damp and crushing on a long sea journey. We agree the packing with you before production starts:</p>
           <ul class="check-list">
             <li>Palletised or loose</li>
@@ -177,7 +157,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section section-mist" id="faq">
+    <section class="section tint" id="faq">
       <div class="container split">
         <h2>Questions buyers ask</h2>
         <div class="faq">
@@ -226,13 +206,13 @@
     </section>
 
     <!-- Closing band -->
-    <section class="cta">
-      <div class="container cta-inner">
+    <section class="cta dark">
+      <div class="container">
+        <h2>Ready for a price?</h2>
         <div>
-          <h2>Ready for a price?</h2>
           <p>Tell us the product, size, quantity and destination. Choose a shipping term, or leave that to us.</p>
+          <a class="button" href="quote.html">Request a quote</a>
         </div>
-        <div class="button-row"><a class="button" href="quote.html">Request a quote</a></div>
       </div>
     </section>
   </main>
@@ -269,7 +249,7 @@
         </div>
       </div>
       <div class="footer-base">
-        <p>We source our paper and board from FSC-certified suppliers.</p>
+        <p>We source our paper and board from FSC-certified suppliers. Product pictures are illustrations.</p>
         <p>&copy; <span data-year>2026</span> Gempack Enterprises</p>
       </div>
     </div>

@@ -30,7 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/main.js" defer></script>
@@ -58,10 +58,15 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero page-hero">
+    <section class="page-head">
       <div class="container">
-        <h1>Packaging made to your size and design</h1>
-        <p class="lead">Eight product lines, made in India. We source our paper and board from FSC-certified suppliers.</p>
+        <h1>Made to your size and design</h1>
+        <p class="lead">Eight product lines, made in India with paper and board from FSC-certified suppliers.</p>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="container">
         <nav aria-label="Products on this page">
           <ul class="jump-links">
             <li><a href="#boxes">Boxes</a></li>
@@ -72,238 +77,212 @@
             <li><a href="#pizza-boxes">Pizza boxes</a></li>
             <li><a href="#swing-tags">Swing tags</a></li>
             <li><a href="#paper-bags">Paper bags</a></li>
+            <li><a href="#finishes">Print and finishes</a></li>
           </ul>
         </nav>
       </div>
-    </section>
+      <div class="container product-list">
 
-    <!-- Boxes -->
-    <section class="section" id="boxes">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/boxes.jpg" alt="Boxes made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/boxes.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Boxes photo</span>
+        <!-- Boxes -->
+        <section class="product" id="boxes">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/boxes.jpg" alt="Printed boxes stacked together: one white, one dark green and one with a full-colour floral design" width="1400" height="1400" loading="lazy">
           </div>
-        </div>
-        <div>
+          <div class="product-text">
           <h2>Boxes</h2>
           <p>Printed boxes for packing, presenting and protecting your goods. Send us the product or its measurements, and we size the box to fit.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Board</dt><dd><span class="placeholder">[board types and thickness]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes we offer on boxes]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Footwear, apparel, leather goods and general retail.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in HD print or UV print.</dd></div>
+            <div><dt>Finishes</dt><dd>Matt or gloss lamination, and embossing.</dd></div>
+            <div><dt>Used for</dt><dd>Footwear, apparel, leather goods and general retail.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=boxes" aria-label="Get a quote for this: boxes">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Corrugated cartons -->
-    <section class="section section-mist" id="corrugated-cartons">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/corrugated-cartons.jpg" alt="Corrugated cartons made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/corrugated-cartons.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Corrugated cartons photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Corrugated cartons -->
+        <section class="product" id="corrugated-cartons">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/corrugated-cartons.jpg" alt="Brown corrugated cartons, one open, beside a stack of board" width="1400" height="1400" loading="lazy">
+          </div>
+          <div class="product-text">
           <h2>Corrugated cartons</h2>
           <p>Strong outer cartons for transport and storage. More plies make a stronger carton, so tell us the packed weight and how high you stack.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Ply</dt><dd>3 ply, 5 ply or 7 ply</dd></div>
-            <div><dt>Printing</dt><dd>Custom printing, such as your logo and shipping marks.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes or coatings we offer on cartons]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Export shipments, warehouse storage and master cartons for smaller boxes.</dd></div>
+            <div><dt>Printing</dt><dd>Your logo, shipping marks and handling signs.</dd></div>
+            <div><dt>Used for</dt><dd>Export shipments, warehouse storage and master cartons for smaller boxes.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=corrugated-cartons" aria-label="Get a quote for this: corrugated cartons">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Rigid boxes -->
-    <section class="section" id="rigid-boxes">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/rigid-boxes.jpg" alt="Rigid boxes made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/rigid-boxes.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Rigid boxes photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Rigid boxes -->
+        <section class="product" id="rigid-boxes">
+          <div class="product-pictures">
+            <img class="pic pic-4x3" src="assets/images/rigid-boxes.jpg" alt="Open dark green rigid box beside a small embossed white rigid box" width="1400" height="1400" loading="lazy">
+            <div class="picture-single">
+              <figure><img class="pic pic-4x3" src="assets/images/handbag-boxes.jpg" alt="A navy handbag box with gold rope handles beside a smaller floral one" width="1400" height="1400" loading="lazy"><figcaption>Handbag boxes with rope handles</figcaption></figure>
+            </div>
+          </div>
+          <div class="product-text">
           <h2>Rigid boxes</h2>
           <p>Thick, sturdy boxes that arrive ready-formed and keep their shape. A good choice when the box is part of the gift.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Styles</dt><dd><span class="placeholder">[box styles, for example lid and base]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes we offer on rigid boxes]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Leather goods, belts, gift sets and premium retail.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in HD print or UV print.</dd></div>
+            <div><dt>Finishes</dt><dd>Matt or gloss lamination, and embossing.</dd></div>
+            <div><dt>Used for</dt><dd>Handbags, leather goods, belts, gift sets and premium retail.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=rigid-boxes" aria-label="Get a quote for this: rigid boxes">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cosmetics boxes -->
-    <section class="section section-mist" id="cosmetics-boxes">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/cosmetics-boxes.jpg" alt="Cosmetics boxes made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/cosmetics-boxes.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Cosmetics boxes photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Cosmetics boxes -->
+        <section class="product" id="cosmetics-boxes">
+          <div class="product-pictures">
+            <img class="pic pic-4x3" src="assets/images/cosmetics-boxes.jpg" alt="Tall printed cosmetics boxes in mint, dark green, pink and a floral design" width="1400" height="1400" loading="lazy">
+            <div class="picture-pair">
+              <figure><img class="pic pic-square" src="assets/images/perfume-boxes.jpg" alt="Three tall perfume boxes in dark green, burgundy and ivory, with a perfume bottle" width="1400" height="1400" loading="lazy"><figcaption>Perfume boxes</figcaption></figure>
+              <figure><img class="pic pic-square" src="assets/images/cream-boxes.jpg" alt="Pink and green cream boxes with a leaf pattern, beside two cream jars" width="1400" height="1400" loading="lazy"><figcaption>Cream boxes</figcaption></figure>
+            </div>
+          </div>
+          <div class="product-text">
           <h2>Cosmetics boxes</h2>
-          <p>Small printed boxes for bottles, tubes and jars. Send us a sample or the exact measurements for a close fit.</p>
+          <p>Printed boxes for perfume bottles, cream jars and tubes. Send us a sample or the exact measurements for a close fit.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Board</dt><dd><span class="placeholder">[board types and thickness]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes we offer on cosmetics boxes]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Skincare, make-up, perfume and personal care.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in HD print or UV print.</dd></div>
+            <div><dt>Finishes</dt><dd>Matt or gloss lamination, and embossing.</dd></div>
+            <div><dt>Used for</dt><dd>Perfume, creams, skincare, make-up and personal care.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=cosmetics-boxes" aria-label="Get a quote for this: cosmetics boxes">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Food boxes -->
-    <section class="section" id="food-boxes">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/food-boxes.jpg" alt="Food boxes made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/food-boxes.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Food boxes photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Food boxes -->
+        <section class="product" id="food-boxes">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/food-boxes.jpg" alt="Two brown takeaway boxes and a flat printed sweet box" width="1400" height="1400" loading="lazy">
+          </div>
+          <div class="product-text">
           <h2>Food boxes</h2>
           <p>Boxes for prepared food, bakery and sweets. Tell us what goes inside and whether it is hot, cold or oily, so we can suggest a suitable board.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Board</dt><dd><span class="placeholder">[food-contact details for our board, inks and coatings]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes or coatings we offer on food boxes]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Takeaway meals, bakery, sweets and dry foods.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in as much detail as you need.</dd></div>
+            <div><dt>Used for</dt><dd>Takeaway meals, bakery, sweets and dry foods.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=food-boxes" aria-label="Get a quote for this: food boxes">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pizza boxes -->
-    <section class="section section-mist" id="pizza-boxes">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/pizza-boxes.jpg" alt="Pizza boxes made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/pizza-boxes.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Pizza boxes photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Pizza boxes -->
+        <section class="product" id="pizza-boxes">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/pizza-boxes.jpg" alt="A stack of pizza boxes with a full-colour pizza design, beside a plain brown printed one" width="1400" height="1400" loading="lazy">
+          </div>
+          <div class="product-text">
           <h2>Pizza boxes</h2>
           <p>Boxes made to your pizza sizes and printed with your design. Tell us the diameter and depth you need.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width x height in mm.</dd></div>
             <div><dt>Board</dt><dd><span class="placeholder">[board types and food-contact details]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes or coatings we offer on pizza boxes]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Pizzerias, restaurants, delivery kitchens and food distributors.</dd></div>
+            <div><dt>Printing</dt><dd>Your logo and artwork.</dd></div>
+            <div><dt>Used for</dt><dd>Pizzerias, restaurants, delivery kitchens and food distributors.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=pizza-boxes" aria-label="Get a quote for this: pizza boxes">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Swing tags -->
-    <section class="section" id="swing-tags">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/swing-tags.jpg" alt="Swing tags made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/swing-tags.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Swing tags photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Swing tags -->
+        <section class="product" id="swing-tags">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/swing-tags.jpg" alt="Three swing tags with cord: white, dark green and embossed brown" width="1400" height="1400" loading="lazy">
+          </div>
+          <div class="product-text">
           <h2>Swing tags</h2>
           <p>Printed tags that carry your name, price, size or care details. Order them with your boxes so the whole set matches.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us length x width in mm.</dd></div>
             <div><dt>Board</dt><dd><span class="placeholder">[board types and thickness]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes, holes and strings we offer]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Apparel, footwear, bags, belts and leather goods.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in HD print or UV print.</dd></div>
+            <div><dt>Finishes</dt><dd>Matt or gloss lamination, and embossing. <span class="placeholder">[hole and string options]</span></dd></div>
+            <div><dt>Used for</dt><dd>Apparel, footwear, bags, belts and leather goods.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=swing-tags" aria-label="Get a quote for this: swing tags">Get a quote for this</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Paper bags -->
-    <section class="section section-mist" id="paper-bags">
-      <div class="container product">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/paper-bags.jpg" alt="Paper bags made by Gempack Enterprises" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/paper-bags.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Paper bags photo</span>
           </div>
-        </div>
-        <div>
+        </section>
+
+        <!-- Paper bags -->
+        <section class="product" id="paper-bags">
+          <div class="product-pictures">
+            <img class="pic pic-square" src="assets/images/paper-bags.jpg" alt="A green and a white paper carry bag with cord handles" width="1400" height="1400" loading="lazy">
+          </div>
+          <div class="product-text">
           <h2>Paper bags</h2>
           <p>Paper carry bags in your size, printed with your design. Tell us what the bag will carry and how heavy it is.</p>
           <dl class="specs">
             <div><dt>Sizes</dt><dd>Made to your size. Give us width x side depth x height in mm.</dd></div>
             <div><dt>Paper and handles</dt><dd><span class="placeholder">[paper weights and handle types]</span></dd></div>
-            <div><dt>Printing</dt><dd>Custom printing with your artwork.</dd></div>
-            <div><dt>Finishes</dt><dd><span class="placeholder">[finishes we offer on paper bags]</span></dd></div>
-            <div><dt>Typical uses</dt><dd>Clothing and shoe shops, gift shops and food takeaway.</dd></div>
+            <div><dt>Printing</dt><dd>Your artwork, in HD print.</dd></div>
+            <div><dt>Finishes</dt><dd>Matt or gloss lamination.</dd></div>
+            <div><dt>Used for</dt><dd>Clothing and shoe shops, gift shops and food takeaway.</dd></div>
           </dl>
           <a class="button" href="quote.html?product=paper-bags" aria-label="Get a quote for this: paper bags">Get a quote for this</a>
-        </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
 
-    <!-- Printing, for every product -->
-    <section class="section" id="printing">
-      <div class="container split">
-        <h2>Printing on every product</h2>
-        <div>
-          <p>Send us your artwork and we print it on your packaging. If you do not have artwork yet, tell us what you have in mind.</p>
-          <p><span class="placeholder">[print methods, number of colours and artwork file types]</span></p>
+    <!-- Print and finishes -->
+    <section class="section dark" id="finishes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Print and finishes</h2>
+          <p>Tell us how you want the box to look and feel. We will suggest the finish that suits your product.</p>
         </div>
+        <ul class="finishes">
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-uv.jpg" alt="Dark green box with a glossy fan pattern on a matt lid" width="1400" height="1050" loading="lazy">
+            <h3>UV print</h3>
+            <p>A glossy finish cured with UV light. Here it makes the pattern shine against a matt box.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-embossing.jpg" alt="White box with the logo pressed into the lid" width="1400" height="1050" loading="lazy">
+            <h3>Embossing</h3>
+            <p>The design is pressed into the board so it stands up from the surface. You can feel it.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-hd-print.jpg" alt="Box covered in a detailed full-colour floral print" width="1400" height="1050" loading="lazy">
+            <h3>HD print</h3>
+            <p>Fine detail in full colour, for illustrations, patterns and photos.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-matt-lamination.jpg" alt="Dark green box with an even matt surface" width="1400" height="1050" loading="lazy">
+            <h3>Matt lamination</h3>
+            <p>A smooth film with no shine. It protects the print and gives a soft, quiet look.</p>
+          </li>
+        </ul>
+        <p class="section-foot"><span class="placeholder">[any other finishes we offer, number of colours and artwork file types]</span></p>
+        <p>The product pictures on this website are illustrations of packaging types and print finishes. Ask us for photos of finished work.</p>
       </div>
     </section>
 
     <!-- Closing band -->
-    <section class="cta">
-      <div class="container cta-inner">
+    <section class="cta dark">
+      <div class="container">
+        <h2>Not sure which one fits?</h2>
         <div>
-          <h2>Not sure which one fits?</h2>
           <p>Tell us what you are packing and we will suggest a box, carton or bag for it.</p>
+          <a class="button" href="quote.html">Request a quote</a>
         </div>
-        <div class="button-row"><a class="button" href="quote.html">Request a quote</a></div>
       </div>
     </section>
   </main>
@@ -340,7 +319,7 @@
         </div>
       </div>
       <div class="footer-base">
-        <p>We source our paper and board from FSC-certified suppliers.</p>
+        <p>We source our paper and board from FSC-certified suppliers. Product pictures are illustrations.</p>
         <p>&copy; <span data-year>2026</span> Gempack Enterprises</p>
       </div>
     </div>

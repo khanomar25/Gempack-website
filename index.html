@@ -30,7 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/main.js" defer></script>
@@ -82,29 +82,25 @@
   <main id="main" tabindex="-1">
     <!-- Hero -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <h1>Export-ready packaging, made in India</h1>
-          <p class="lead">In business since 1998. We make boxes, corrugated cartons, paper bags and swing tags at our plant in Unnao, India, and we are ready for export orders.</p>
-          <div class="button-row">
-            <a class="button" href="quote.html">Request a quote</a>
-            <a class="button button-outline" href="products.html">See our products</a>
-          </div>
-        </div>
-        <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-             <img class="photo-img" src="assets/images/hero.jpg" alt="A range of Gempack Enterprises boxes, cartons and paper bags"> -->
-        <div class="photo">
-          <img src="assets/images/carton-drawing.svg" alt="Line drawing of a carton marked with length, width and height" width="560" height="470">
-          <span>Main product photo</span>
+      <div class="container hero-text">
+        <h1>Export-ready packaging, made in India</h1>
+        <p class="lead">Boxes, cartons, paper bags and swing tags from our plant in Unnao. In business since 1998.</p>
+        <div class="button-row">
+          <a class="button" href="quote.html">Request a quote</a>
+          <a class="button button-outline" href="products.html">See our products</a>
         </div>
       </div>
+      <picture class="hero-picture">
+        <source media="(max-width: 1099px)" srcset="assets/images/hero-phone.jpg">
+        <img src="assets/images/hero.jpg" alt="Gempack Enterprises packaging: an open carton, a green paper bag, a dark green gift box, a pizza box, cosmetics boxes and a swing tag" width="2300" height="1245" fetchpriority="high">
+      </picture>
     </section>
 
-    <!-- Stats row -->
-    <section class="stats" aria-label="Gempack Enterprises in numbers">
+    <!-- Facts -->
+    <section class="facts" aria-label="Gempack Enterprises in numbers">
       <div class="container">
         <dl>
-          <div><dt>in business</dt><dd>Since 1998</dd></div>
+          <div><dt>in the packaging business</dt><dd>Since 1998</dd></div>
           <div><dt>boxes a day, approximately</dt><dd>50,000</dd></div>
           <div><dt>plant in Unnao, approximately</dt><dd>60,000 sq ft</dd></div>
           <div><dt>lead time after order confirmation</dt><dd>15 to 18 days</dd></div>
@@ -113,103 +109,158 @@
     </section>
 
     <!-- Products -->
-    <section class="section section-mist">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <h2>What we make</h2>
-          <p>Eight product lines, each made to your size and printed with your design.</p>
+          <p>Everything is made to your size and printed with your design. <a class="more" href="products.html">See all options</a></p>
         </div>
-        <ul class="grid product-grid">
-          <li><a class="card" href="products.html#boxes">
-            <img src="assets/icons/boxes.svg" alt="" width="40" height="40" loading="lazy">
+        <ul class="tiles">
+          <li><a href="products.html#boxes">
+            <span class="frame"><img class="pic pic-square" src="assets/images/boxes.jpg" alt="Printed boxes stacked together: one white, one dark green and one with a full-colour floral design" width="1400" height="1400" loading="lazy"></span>
             <h3>Boxes</h3>
             <p>Printed boxes, made to your size.</p>
           </a></li>
-          <li><a class="card" href="products.html#corrugated-cartons">
-            <img src="assets/icons/corrugated-cartons.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#corrugated-cartons">
+            <span class="frame"><img class="pic pic-square" src="assets/images/corrugated-cartons.jpg" alt="Brown corrugated cartons, one open, beside a stack of board" width="1400" height="1400" loading="lazy"></span>
             <h3>Corrugated cartons</h3>
             <p>3, 5 and 7 ply, for shipping and storage.</p>
           </a></li>
-          <li><a class="card" href="products.html#rigid-boxes">
-            <img src="assets/icons/rigid-boxes.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#rigid-boxes">
+            <span class="frame"><img class="pic pic-square" src="assets/images/rigid-boxes.jpg" alt="Open dark green rigid box beside a small embossed white rigid box" width="1400" height="1400" loading="lazy"></span>
             <h3>Rigid boxes</h3>
             <p>Sturdy boxes that hold their shape.</p>
           </a></li>
-          <li><a class="card" href="products.html#cosmetics-boxes">
-            <img src="assets/icons/cosmetics-boxes.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#cosmetics-boxes">
+            <span class="frame"><img class="pic pic-square" src="assets/images/cosmetics-boxes.jpg" alt="Tall printed cosmetics boxes in mint, dark green, pink and a floral design" width="1400" height="1400" loading="lazy"></span>
             <h3>Cosmetics boxes</h3>
-            <p>Neat cartons for beauty and skincare.</p>
+            <p>For perfume, creams and skincare.</p>
           </a></li>
-          <li><a class="card" href="products.html#food-boxes">
-            <img src="assets/icons/food-boxes.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#food-boxes">
+            <span class="frame"><img class="pic pic-square" src="assets/images/food-boxes.jpg" alt="Two brown takeaway boxes and a flat printed sweet box" width="1400" height="1400" loading="lazy"></span>
             <h3>Food boxes</h3>
             <p>For takeaway, bakery and sweets.</p>
           </a></li>
-          <li><a class="card" href="products.html#pizza-boxes">
-            <img src="assets/icons/pizza-boxes.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#pizza-boxes">
+            <span class="frame"><img class="pic pic-square" src="assets/images/pizza-boxes.jpg" alt="A stack of pizza boxes with a full-colour pizza design, beside a plain brown printed one" width="1400" height="1400" loading="lazy"></span>
             <h3>Pizza boxes</h3>
             <p>In the sizes your kitchen uses.</p>
           </a></li>
-          <li><a class="card" href="products.html#swing-tags">
-            <img src="assets/icons/swing-tags.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#swing-tags">
+            <span class="frame"><img class="pic pic-square" src="assets/images/swing-tags.jpg" alt="Three swing tags with cord: white, dark green and embossed brown" width="1400" height="1400" loading="lazy"></span>
             <h3>Swing tags</h3>
             <p>Printed tags for retail goods.</p>
           </a></li>
-          <li><a class="card" href="products.html#paper-bags">
-            <img src="assets/icons/paper-bags.svg" alt="" width="40" height="40" loading="lazy">
+          <li><a href="products.html#paper-bags">
+            <span class="frame"><img class="pic pic-square" src="assets/images/paper-bags.jpg" alt="A green and a white paper carry bag with cord handles" width="1400" height="1400" loading="lazy"></span>
             <h3>Paper bags</h3>
             <p>Carry bags for shops and brands.</p>
           </a></li>
         </ul>
-        <p class="section-foot"><a class="text-link" href="products.html">See sizes and options for every product</a></p>
       </div>
     </section>
 
-    <!-- Export strip -->
+    <!-- Showcase -->
     <section class="section">
-      <div class="container split">
+      <div class="container">
+        <div class="section-head">
+          <h2>Boxes worth keeping</h2>
+          <p>For products that sell on looks, we combine print, lamination and texture.</p>
+        </div>
+        <div class="showcase">
+          <figure>
+            <img class="pic" src="assets/images/perfume-boxes.jpg" alt="Three tall perfume boxes in dark green, burgundy and ivory, with a perfume bottle" width="1400" height="1400" loading="lazy">
+            <figcaption><strong>Perfume boxes</strong> UV print, gloss lamination and a plain matt finish</figcaption>
+          </figure>
+          <figure>
+            <img class="pic" src="assets/images/cream-boxes.jpg" alt="Pink and green cream boxes with a leaf pattern, beside two cream jars" width="1400" height="1400" loading="lazy">
+            <figcaption><strong>Cream boxes</strong> Leaf print with matt lamination</figcaption>
+          </figure>
+          <figure>
+            <img class="pic" src="assets/images/handbag-boxes.jpg" alt="A navy handbag box with gold rope handles beside a smaller floral one" width="1400" height="1400" loading="lazy">
+            <figcaption><strong>Handbag boxes</strong> HD print, gloss lamination and rope handles</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Print and finishes -->
+    <section class="section dark" id="finishes">
+      <div class="container">
+        <div class="section-head">
+          <h2>One box, four finishes</h2>
+          <p>The finish changes how a box looks and how it feels in the hand. Here is the same box, four ways.</p>
+        </div>
+        <ul class="finishes">
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-uv.jpg" alt="Dark green box with a glossy fan pattern on a matt lid" width="1400" height="1050" loading="lazy">
+            <h3>UV print</h3>
+            <p>A glossy finish cured with UV light. Here it makes the pattern shine against a matt box.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-embossing.jpg" alt="White box with the logo pressed into the lid" width="1400" height="1050" loading="lazy">
+            <h3>Embossing</h3>
+            <p>The design is pressed into the board so it stands up from the surface. You can feel it.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-hd-print.jpg" alt="Box covered in a detailed full-colour floral print" width="1400" height="1050" loading="lazy">
+            <h3>HD print</h3>
+            <p>Fine detail in full colour, for illustrations, patterns and photos.</p>
+          </li>
+          <li>
+            <img class="pic pic-4x3" src="assets/images/finish-matt-lamination.jpg" alt="Dark green box with an even matt surface" width="1400" height="1050" loading="lazy">
+            <h3>Matt lamination</h3>
+            <p>A smooth film with no shine. It protects the print and gives a soft, quiet look.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Export -->
+    <section class="band">
+      <div class="band-picture"><img class="" src="assets/images/pallet.jpg" alt="Printed cartons stacked on a wooden pallet" width="2200" height="1200" loading="lazy"></div>
+      <div class="container band-text">
         <div>
           <h2>Ready for export orders</h2>
-          <p>Clear terms from the first email, whether you use your own freight forwarder or want delivery to your door.</p>
-          <p><a class="text-link" href="export.html">Read our export terms</a></p>
+          <dl class="specs">
+            <div><dt>Loads</dt><dd>20 ft and 40 ft containers, palletised or loose</dd></div>
+            <div><dt>Shipping</dt><dd>FOB, CIF, door delivery or ex-factory</dd></div>
+            <div><dt>Lead time</dt><dd>15 to 18 days after order confirmation</dd></div>
+            <div><dt>Payment</dt><dd>LC at sight, or full advance</dd></div>
+          </dl>
+          <p><a class="more" href="export.html">Read our export terms</a></p>
         </div>
-        <ul class="line-list line-list-2">
-          <li><img src="assets/icons/container.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Container loads</h3><p>20 ft and 40 ft, palletised or loose.</p></div></li>
-          <li><img src="assets/icons/ship.svg" alt="" width="32" height="32" loading="lazy"><div><h3>FOB, CIF or door delivery</h3><p>Ex-factory is available too.</p></div></li>
-          <li><img src="assets/icons/clock.svg" alt="" width="32" height="32" loading="lazy"><div><h3>15 to 18 day lead time</h3><p>Counted from order confirmation.</p></div></li>
-          <li><img src="assets/icons/document.svg" alt="" width="32" height="32" loading="lazy"><div><h3>LC or advance payment</h3><p>Irrevocable LC at sight, or full advance.</p></div></li>
-        </ul>
       </div>
     </section>
 
     <!-- Industries -->
-    <section class="section section-mist">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <h2>Industries we serve</h2>
         </div>
-        <ul class="grid industry-grid">
-          <li><a class="card" href="industries.html#footwear">
-            <img src="assets/icons/footwear.svg" alt="" width="40" height="40" loading="lazy">
-            <h3>Footwear</h3>
-          </a></li>
-          <li><a class="card" href="industries.html#leather-goods">
-            <img src="assets/icons/leather-goods.svg" alt="" width="40" height="40" loading="lazy">
-            <h3>Leather goods</h3>
-          </a></li>
-          <li><a class="card" href="industries.html#bags-belts">
-            <img src="assets/icons/bags-belts.svg" alt="" width="40" height="40" loading="lazy">
-            <h3>Bags and belts</h3>
-          </a></li>
-          <li><a class="card" href="industries.html#apparel">
-            <img src="assets/icons/apparel.svg" alt="" width="40" height="40" loading="lazy">
-            <h3>Apparel</h3>
-          </a></li>
-          <li><a class="card" href="industries.html#food">
-            <img src="assets/icons/food.svg" alt="" width="40" height="40" loading="lazy">
-            <h3>Food</h3>
-          </a></li>
+        <ul class="rows">
+          <li><a href="industries.html#footwear"><strong>Footwear</strong> <span>Shoe boxes, outer cartons, swing tags and carry bags</span></a></li>
+          <li><a href="industries.html#leather-goods"><strong>Leather goods</strong> <span>Rigid boxes, printed boxes and swing tags</span></a></li>
+          <li><a href="industries.html#bags-belts"><strong>Bags and belts</strong> <span>Belt boxes, large cartons and carry bags</span></a></li>
+          <li><a href="industries.html#apparel"><strong>Apparel</strong> <span>Garment boxes, swing tags and carry bags</span></a></li>
+          <li><a href="industries.html#food"><strong>Food</strong> <span>Food boxes, pizza boxes and paper bags</span></a></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- Why Gempack Enterprises -->
+    <section class="section tint">
+      <div class="container split split-even">
+        <img class="pic pic-square" src="assets/images/plies.jpg" alt="Three sheets of corrugated board showing 3, 5 and 7 ply" width="1400" height="1400" loading="lazy">
+        <div>
+          <h2>Why buyers choose us</h2>
+          <ul class="points">
+            <li><h3>Consistent supply</h3><p>Capacity for about 50,000 boxes and 4,000 cartons a day.</p></li>
+            <li><h3>Custom sizes and printing</h3><p>Made to your measurements and your artwork.</p></li>
+            <li><h3>Space to hold your stock</h3><p>We can store finished packaging until you need it.</p></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -228,36 +279,14 @@
       </div>
     </section>
 
-    <!-- Why Gempack Enterprises -->
-    <section class="section section-mist">
-      <div class="container split split-even">
-        <div>
-          <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-               <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack Enterprises plant in Unnao, India" loading="lazy"> -->
-          <div class="photo">
-            <img src="assets/icons/factory.svg" alt="" width="48" height="48" loading="lazy">
-            <span>Plant photo</span>
-          </div>
-        </div>
-        <div>
-          <h2>Why buyers choose Gempack Enterprises</h2>
-          <ul class="line-list">
-            <li><img src="assets/icons/repeat.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Consistent supply</h3><p>Capacity for about 50,000 boxes and 4,000 cartons a day.</p></div></li>
-            <li><img src="assets/icons/ruler.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Custom sizes and printing</h3><p>Made to your measurements and your artwork.</p></div></li>
-            <li><img src="assets/icons/warehouse.svg" alt="" width="32" height="32" loading="lazy"><div><h3>Space to hold your stock</h3><p>We can store finished packaging until you need it.</p></div></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <!-- Closing band -->
-    <section class="cta">
-      <div class="container cta-inner">
+    <section class="cta dark">
+      <div class="container">
+        <h2>Tell us what you need to pack</h2>
         <div>
-          <h2>Tell us what you need to pack</h2>
           <p>Send the product, size, quantity and destination. We will reply with a quote.</p>
+          <a class="button" href="quote.html">Request a quote</a>
         </div>
-        <div class="button-row"><a class="button" href="quote.html">Request a quote</a></div>
       </div>
     </section>
   </main>
@@ -294,7 +323,7 @@
         </div>
       </div>
       <div class="footer-base">
-        <p>We source our paper and board from FSC-certified suppliers.</p>
+        <p>We source our paper and board from FSC-certified suppliers. Product pictures are illustrations.</p>
         <p>&copy; <span data-year>2026</span> Gempack Enterprises</p>
       </div>
     </div>

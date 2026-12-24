@@ -59,7 +59,7 @@
       });
     }, { rootMargin: "0px 0px -8% 0px" });
 
-    document.querySelectorAll("main .section > .container, main .cta > .container").forEach(function (el) {
+    document.querySelectorAll("main .section > .container, main .product").forEach(function (el) {
       // Leave anything already on the first screen alone, so it never flickers.
       if (el.getBoundingClientRect().top > window.innerHeight) {
         el.classList.add("fade");

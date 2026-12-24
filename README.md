@@ -18,7 +18,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | `css/styles.css` | All colours, fonts and layout |
 | `js/main.js` | Mobile menu, scroll effect, quote form |
 | `assets/images/` | Logo, photos and drawings |
-| `assets/icons/` | Small line icons |
+| `assets/icons/` | WhatsApp icon for phones |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
 | `.nojekyll` | An empty file that tells GitHub to publish the files exactly as they are. Leave it. |
 
@@ -45,42 +45,29 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| Products | Board or paper types, styles and finishes for each product |
+| Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags; box styles for rigid boxes |
 | Products | Food-contact details for food boxes and pizza boxes |
-| Products | Print methods, number of colours and artwork file types |
-| Export | The port for FOB orders (in the FOB card) |
+| Products | Hole and string options for swing tags |
+| Products | Any other finishes, the number of colours and artwork file types |
+| Export | The port for FOB orders |
 | Export | Which export documents you provide as standard |
 | Export | Your standard packing for sea freight |
+| About | A photo of the plant |
 | About | What you check at each stage of quality control |
 | About | Team names, roles and a short line about each person |
 | Quote | The Formspree ID (see below) |
-| Several | Photos (see `assets/images/README.md`) |
 
-## How to add photos
+## How to change pictures
 
-`assets/images/README.md` lists the photos to take and the file name to give each one.
+The product pictures are computer-made illustrations created for this website, with your own logo on them. No other company's photos or designs are used. The footer says they are illustrations, so buyers are not misled.
 
-1. Upload the photo to `assets/images/` using the exact file name in the list.
-2. In the page file, search for `PHOTO:`. You will find a note like this:
+**To swap a picture for a real photo:** save your photo with the same file name, for example `boxes.jpg`, and upload it to `assets/images/` over the old one. It changes on every page that uses it. The site crops it to fit. `assets/images/README.md` lists every file and its best size.
 
-   ```html
-   <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-        <img class="photo-img" src="assets/images/plant.jpg" alt="..." loading="lazy"> -->
-   <div class="photo">
-     <img src="assets/icons/factory.svg" alt="" width="48" height="48" loading="lazy">
-     <span>Plant photo</span>
-   </div>
-   ```
+If your new photo shows something different, also update its description: search the HTML files for the file name and edit the words inside `alt="..."`.
 
-3. Delete the two lines inside the `<div>` and put the `<img class="photo-img" ...>` line there instead:
+**To add the photo of your plant:** upload it as `assets/images/plant.jpg`. Then open `about.html`, search for `PHOTO:` and follow the note there.
 
-   ```html
-   <div class="photo">
-     <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack Enterprises plant in Unnao, India" loading="lazy">
-   </div>
-   ```
-
-The photo is cropped to fit the box. The `alt` text describes the photo for people who cannot see it, so make sure it matches your picture.
+Once every picture is a real photo of your own work, remove the words "Product pictures are illustrations." from the footer of each page, and the similar sentence near the end of `products.html`.
 
 ## How to change the logo
 
@@ -97,7 +84,7 @@ If it looks too small or too large, change the `height` under `.logo img` in `cs
 
 ## How to change colours
 
-Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons and drawings are separate files with their own green inside.
+Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons, drawings and pictures are separate files with their own colours inside.
 
 ## How to switch on the quote form
 
