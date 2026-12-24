@@ -342,18 +342,23 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 .finishes .pic { margin-bottom: var(--space-2); }
 .finishes h3 { font-size: 1.375rem; font-weight: 400; letter-spacing: -0.02em; }
 .finishes p { max-width: 44ch; font-size: 1rem; }
+.finishes .box-style { margin-top: var(--space-1); color: var(--sage); font-size: 0.9375rem; }
 @media (min-width: 700px) { .finishes { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1000px) { .finishes { grid-template-columns: repeat(3, 1fr); } }
 .section-foot { margin-top: var(--space-5); }
 
+.nowrap { white-space: nowrap; }
+
 /* Home: one large picture beside two smaller ones */
 .showcase { display: grid; gap: var(--space-4) var(--space-3); }
 .showcase .pic { aspect-ratio: 4 / 3; }
+.showcase .pic-tall { object-position: 50% 32%; }
 .showcase figcaption, .product-pictures figcaption { margin-top: 12px; font-size: 1rem; line-height: 1.5; }
 .showcase strong { display: block; color: var(--forest); font: 400 1.375rem/1.35 var(--font-heading); letter-spacing: -0.02em; }
 @media (min-width: 900px) {
-  .showcase { grid-template-columns: 8fr 5fr; grid-template-rows: auto auto; }
+  .showcase { grid-template-columns: 17fr 10fr; grid-template-rows: auto auto; }
   .showcase .pic { aspect-ratio: 3 / 2; }
+  .showcase .pic-tall { aspect-ratio: 4 / 3; }
   .showcase figure:first-child { grid-row: span 2; display: flex; flex-direction: column; }
   .showcase figure:first-child .pic { flex: 1; min-height: 0; aspect-ratio: auto; }
 }

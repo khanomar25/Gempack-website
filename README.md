@@ -45,7 +45,7 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags; box styles for rigid boxes |
+| Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags |
 | Products | Food-contact details for food boxes and pizza boxes |
 | Products | Hole and string options for swing tags |
 | Products | The number of colours and artwork file types |

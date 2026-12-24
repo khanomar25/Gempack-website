@@ -8,9 +8,9 @@ These are illustrations made for this website. Upload a real photo with the same
 | --- | --- | --- | --- |
 | `hero.jpg` | A group of products, with empty space on the left for the headline | Home, large screens | 2300 x 1245 |
 | `hero-phone.jpg` | The same group, cropped closer | Home, phones and tablets | 1200 x 960 |
-| `boxes.jpg` | Printed boxes | Home, Products, Industries | 1400 x 1400 |
+| `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Industries | 1400 x 1400 |
 | `corrugated-cartons.jpg` | Cartons and board | Home, Products | 1400 x 1400 |
-| `rigid-boxes.jpg` | Rigid boxes | Home, Products, Industries | 1400 x 1400 |
+| `rigid-boxes.jpg` | Double door, magnetic flap and drawer boxes | Home, Products, Industries | 1400 x 1400 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products | 1400 x 1400 |
 | `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
 | `pizza-boxes.jpg` | Pizza boxes | Home, Products | 1400 x 1400 |
@@ -20,12 +20,12 @@ These are illustrations made for this website. Upload a real photo with the same
 | `cream-boxes.jpg` | Cream boxes | Home, Products | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Home, Products, Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | Home, About | 1400 x 1400 |
-| `finish-foil-stamping.jpg` | Foil stamping | Home, Products | 1400 x 1050 |
-| `finish-uv.jpg` | UV print | Home, Products | 1400 x 1050 |
-| `finish-embossing.jpg` | Embossing | Home, Products | 1400 x 1050 |
-| `finish-hd-print.jpg` | HD print | Home, Products | 1400 x 1050 |
-| `finish-matt-lamination.jpg` | Matt lamination | Home, Products | 1400 x 1050 |
-| `finish-gloss-lamination.jpg` | Gloss lamination | Home, Products | 1400 x 1050 |
+| `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products | 1400 x 1050 |
+| `finish-uv.jpg` | UV print, on a drawer box | Home, Products | 1400 x 1050 |
+| `finish-embossing.jpg` | Embossing, on a lid and base box | Home, Products | 1400 x 1050 |
+| `finish-hd-print.jpg` | HD print, on tuck flap boxes | Home, Products | 1400 x 1050 |
+| `finish-matt-lamination.jpg` | Matt lamination, on a mailer box | Home, Products | 1400 x 1050 |
+| `finish-gloss-lamination.jpg` | Gloss lamination, on pillow boxes | Home, Products | 1400 x 1050 |
 | `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home, Export | 2200 x 1200 |
 
 ## Photos to take
