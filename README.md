@@ -38,7 +38,7 @@ To write the `&` sign in a page, type `&amp;`.
 Placeholders show on the site in a dashed box with [square brackets]. In the files they look like this:
 
 ```html
-<span class="placeholder">[countries we ship to]</span>
+<span class="placeholder">[board types and thickness]</span>
 ```
 
 Replace the whole line, from `<span` to `</span>`, with your own words.
@@ -48,8 +48,7 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 | Products | Board or paper types, styles and finishes for each product |
 | Products | Food-contact details for food boxes and pizza boxes |
 | Products | Print methods, number of colours and artwork file types |
-| Export | Countries you ship to |
-| Export | The port you ship from (in the FOB card) |
+| Export | The port for FOB orders (in the FOB card) |
 | Export | Which export documents you provide as standard |
 | Export | Your standard packing for sea freight |
 | About | What you check at each stage of quality control |

@@ -14,7 +14,7 @@ Use your own photos only. Show plain or Gempack-branded packaging. **Never show 
 | `pizza-boxes.jpg` | A pizza box, open and closed | Products |
 | `swing-tags.jpg` | A few swing tags laid flat | Products |
 | `paper-bags.jpg` | One or two standing paper bags | Products |
-| `container-loading.jpg` | Cartons being loaded into a container | Export |
+| `packed-cartons.jpg` | Packed cartons, stacked and ready for dispatch | Export |
 | `quality-check.jpg` | Someone measuring or checking a box | About |
 | `team.jpg` | The team, with everyone's permission | About |
 
