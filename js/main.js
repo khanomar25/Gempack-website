@@ -1,4 +1,4 @@
-/* Gempack website script. Every page loads this one file.
+/* Gempack Enterprises website script. Every page loads this one file.
    1. Mobile menu   2. Footer year   3. Fade-up on scroll   4. Quote form */
 
 (function () {
@@ -155,7 +155,7 @@
       ["WhatsApp", value("whatsapp")],
       ["Message", value("message")]
     ];
-    return "Hello Gempack, I would like a quote for packaging.\n\n" + lines
+    return "Hello Gempack Enterprises, I would like a quote for packaging.\n\n" + lines
       .filter(function (line) { return line[1]; })
       .map(function (line) { return line[0] + ": " + line[1]; })
       .join("\n");

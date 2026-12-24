@@ -1,6 +1,6 @@
 # Photos to take
 
-Use your own photos only. Show plain or Gempack-branded packaging. **Never show a client's name, logo or printed box**, including in the background.
+Use your own photos only. Show plain or Gempack Enterprises-branded packaging. **Never show a client's name, logo or printed box**, including in the background.
 
 | Save as | What to photograph | Used on |
 | --- | --- | --- |
@@ -30,4 +30,4 @@ The main README explains how to put each photo on its page.
 
 ## Files already here
 
-`logo.svg` (header and footer logo), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `carton-drawing.svg`, `container-20ft.svg` and `container-40ft.svg` (drawings).
+`logo.svg` (header and footer: your round logo with the company name beside it), `logo-badge.svg` (your round logo alone, used on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `carton-drawing.svg`, `container-20ft.svg` and `container-40ft.svg` (drawings).

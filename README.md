@@ -1,4 +1,4 @@
-# Gempack website
+# Gempack Enterprises website
 
 The website for Gempack Enterprises. It is plain HTML, CSS and a little JavaScript. There is nothing to install and nothing to build: the files you see here are the website.
 
@@ -76,7 +76,7 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 
    ```html
    <div class="photo">
-     <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack plant in Unnao, India" loading="lazy">
+     <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack Enterprises plant in Unnao, India" loading="lazy">
    </div>
    ```
 
@@ -84,16 +84,20 @@ The photo is cropped to fit the box. The `alt` text describes the photo for peop
 
 ## How to change the logo
 
-The header and footer on every page use one file: `assets/images/logo.svg`.
+Your round logo is already in place. It is saved in two files:
 
-- **If your logo is an SVG:** name it `logo.svg` and upload it over the old one. That is all.
-- **If your logo is a PNG:** upload it as `logo.png`, then use Replace in Files to change `assets/images/logo.svg` to `assets/images/logo.png` in every HTML file.
+| File | Where it shows |
+| --- | --- |
+| `assets/images/logo.svg` | Header and footer of every page: the round logo with the company name beside it |
+| `assets/images/logo-badge.svg` | About page, and in the company details for Google: the round logo alone |
+
+To change a logo later, upload an SVG with the same file name over the old one, and it changes everywhere. If your new logo is a PNG, upload it as `logo.png`, then use Replace in Files to change `assets/images/logo.svg` to `assets/images/logo.png` in every HTML file.
 
 If it looks too small or too large, change the `height` under `.logo img` in `css/styles.css`. The small icon in the browser tab is separate: `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png`. The picture shown when someone shares a link is `share-card.jpg`.
 
 ## How to change colours
 
-Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The icons and drawings are separate files with their own green inside.
+Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons and drawings are separate files with their own green inside.
 
 ## How to switch on the quote form
 

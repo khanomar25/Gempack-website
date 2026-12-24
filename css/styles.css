@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Gempack website styles
+   Gempack Enterprises website styles
    Change the values in section 1 and the whole site follows.
 
    1. Colours, fonts, spacing     6. Page sections
@@ -202,8 +202,8 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 }
 
 /* The logo: change the height here if your own logo needs more room. */
-.logo { display: block; padding-block: 4px; }
-.logo img { width: auto; height: 34px; }
+.logo { display: block; }
+.logo img { width: auto; height: 52px; }
 
 .nav-links { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: center; }
 .nav-links a:not(.button) {
@@ -526,6 +526,7 @@ a.card:focus-visible { border-radius: var(--radius); }
 }
 
 /* About page */
+.about-logo { width: 176px; margin-top: var(--space-4); }
 .timeline { display: grid; gap: var(--space-4); }
 .timeline li { padding-left: var(--space-3); border-left: 2px solid var(--sage); }
 .timeline strong { display: block; color: var(--forest); font: 300 2rem/1.2 var(--font-heading); letter-spacing: -0.03em; }
