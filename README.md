@@ -1,1 +1,139 @@
-# Gempack-website
+# Gempack website
+
+The website for Gempack Enterprises. It is plain HTML, CSS and a little JavaScript. There is nothing to install and nothing to build: the files you see here are the website.
+
+To preview it on your computer, download the files and double-click `index.html`.
+
+## What is where
+
+| File or folder | What it is |
+| --- | --- |
+| `index.html` | Home page |
+| `products.html` | The eight products |
+| `export.html` | Export terms and FAQ |
+| `industries.html` | The five industries |
+| `about.html` | Story, plant, quality, team |
+| `quote.html` | Quote form and contact details |
+| `404.html` | Shown when someone opens a wrong address |
+| `css/styles.css` | All colours, fonts and layout |
+| `js/main.js` | Mobile menu, scroll effect, quote form |
+| `assets/images/` | Logo, photos and drawings |
+| `assets/icons/` | Small line icons |
+| `sitemap.xml`, `robots.txt` | Help Google find the pages |
+| `.nojekyll` | An empty file that tells GitHub to publish the files exactly as they are. Leave it. |
+
+## How to edit text
+
+1. Open the page file on GitHub, for example `about.html`.
+2. Click the pencil icon (Edit).
+3. Find the words you want to change. Change only the words, not the parts inside `<` and `>`.
+4. Click **Commit changes**. The live site updates within a few minutes.
+
+To write the `&` sign in a page, type `&amp;`.
+
+**The header and footer are repeated in all seven HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
+
+## Placeholders you still need to fill
+
+Placeholders show on the site in a dashed box with [square brackets]. In the files they look like this:
+
+```html
+<span class="placeholder">[board types and thickness]</span>
+```
+
+Replace the whole line, from `<span` to `</span>`, with your own words.
+
+| Page | What is needed |
+| --- | --- |
+| Products | Board or paper types, styles and finishes for each product |
+| Products | Food-contact details for food boxes and pizza boxes |
+| Products | Print methods, number of colours and artwork file types |
+| Export | The port for FOB orders (in the FOB card) |
+| Export | Which export documents you provide as standard |
+| Export | Your standard packing for sea freight |
+| About | What you check at each stage of quality control |
+| About | Team names, roles and a short line about each person |
+| Quote | The Formspree ID (see below) |
+| Several | Photos (see `assets/images/README.md`) |
+
+## How to add photos
+
+`assets/images/README.md` lists the photos to take and the file name to give each one.
+
+1. Upload the photo to `assets/images/` using the exact file name in the list.
+2. In the page file, search for `PHOTO:`. You will find a note like this:
+
+   ```html
+   <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
+        <img class="photo-img" src="assets/images/plant.jpg" alt="..." loading="lazy"> -->
+   <div class="photo">
+     <img src="assets/icons/factory.svg" alt="" width="48" height="48" loading="lazy">
+     <span>Plant photo</span>
+   </div>
+   ```
+
+3. Delete the two lines inside the `<div>` and put the `<img class="photo-img" ...>` line there instead:
+
+   ```html
+   <div class="photo">
+     <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack plant in Unnao, India" loading="lazy">
+   </div>
+   ```
+
+The photo is cropped to fit the box. The `alt` text describes the photo for people who cannot see it, so make sure it matches your picture.
+
+## How to change the logo
+
+The header and footer on every page use one file: `assets/images/logo.svg`.
+
+- **If your logo is an SVG:** name it `logo.svg` and upload it over the old one. That is all.
+- **If your logo is a PNG:** upload it as `logo.png`, then use Replace in Files to change `assets/images/logo.svg` to `assets/images/logo.png` in every HTML file.
+
+If it looks too small or too large, change the `height` under `.logo img` in `css/styles.css`. The small icon in the browser tab is separate: `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png`. The picture shown when someone shares a link is `share-card.jpg`.
+
+## How to change colours
+
+Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The icons and drawings are separate files with their own green inside.
+
+## How to switch on the quote form
+
+The form uses [Formspree](https://formspree.io), which emails you each enquiry. Until you set it up, **the form does not send**. It asks visitors to use WhatsApp or email instead, with their answers already filled in.
+
+1. Create an account at formspree.io with the email address that should receive enquiries.
+2. Click **New form** and give it a name, such as "Website quotes".
+3. Formspree shows an address such as `https://formspree.io/f/abcdwxyz`. Copy the last part (`abcdwxyz`).
+4. In `quote.html`, find `YOUR_FORM_ID` in the line starting `<form class="quote-form"` and replace it with that part.
+5. Save, wait for the site to update, then send yourself a test enquiry. Check your spam folder the first time.
+
+Formspree's free plan limits how many enquiries you can receive each month. Check the current limit on their website.
+
+## How to publish with GitHub Pages
+
+1. Make sure the website files are on the `main` branch.
+2. In this repository on GitHub, click **Settings**, then **Pages** in the left menu.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Under **Branch**, choose **main** and **/ (root)**, then click **Save**.
+5. Wait a few minutes and refresh the page. GitHub shows the address of your live site: `https://khanomar25.github.io/Gempack-website/`
+
+From then on, every change on `main` goes live by itself.
+
+## How to connect gempack.in later
+
+Do this after the site is live on the GitHub address. You need the login for the company where you bought gempack.in.
+
+1. On GitHub, go to **Settings > Pages**. Under **Custom domain**, type `gempack.in` and click **Save**. GitHub adds a file called `CNAME` to the repository. Leave it there.
+2. At your domain company, open the DNS settings for gempack.in and add these records:
+
+   | Type | Name | Value |
+   | --- | --- | --- |
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | CNAME | www | khanomar25.github.io |
+
+3. Remove any other **A** record for `@` and any other record for `www`, because they point to an old website. **Do not touch MX or TXT records.** They are usually for email.
+4. Wait. It can take up to a day.
+5. Back in **Settings > Pages**, tick **Enforce HTTPS** when it becomes available.
+
+The pages already tell Google that their address is `https://gempack.in`, and the picture for shared links loads from there too. Both start working properly once the domain is connected. After that, add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://gempack.in/sitemap.xml`.

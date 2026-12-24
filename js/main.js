@@ -1,0 +1,208 @@
+/* Gempack website script. Every page loads this one file.
+   1. Mobile menu   2. Footer year   3. Fade-up on scroll   4. Quote form */
+
+(function () {
+  "use strict";
+
+  /* 1. Mobile menu --------------------------------------------------------- */
+  var menuButton = document.querySelector(".menu-button");
+  var nav = document.querySelector(".site-nav");
+
+  function setMenu(open) {
+    menuButton.setAttribute("aria-expanded", String(open));
+    nav.classList.toggle("is-open", open);
+  }
+
+  if (menuButton && nav) {
+    menuButton.addEventListener("click", function () {
+      setMenu(menuButton.getAttribute("aria-expanded") !== "true");
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        setMenu(false);
+        menuButton.focus();
+      }
+    });
+    // Close the menu after choosing a link, or when tabbing past the end of it.
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setMenu(false);
+    });
+    nav.addEventListener("focusout", function (event) {
+      if (event.relatedTarget && !event.relatedTarget.closest(".site-header")) setMenu(false);
+    });
+  }
+
+  // "Skip to content" link for keyboard users.
+  var skipLink = document.querySelector(".skip-link");
+  if (skipLink) {
+    skipLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      document.getElementById("main").focus();
+    });
+  }
+
+  /* 2. Footer year --------------------------------------------------------- */
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+
+  /* 3. Fade-up on scroll --------------------------------------------------- */
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+
+    document.querySelectorAll("main .section > .container, main .cta > .container").forEach(function (el) {
+      // Leave anything already on the first screen alone, so it never flickers.
+      if (el.getBoundingClientRect().top > window.innerHeight) {
+        el.classList.add("fade");
+        observer.observe(el);
+      }
+    });
+  }
+
+  /* 4. Quote form ---------------------------------------------------------- */
+  var form = document.getElementById("quote-form");
+  if (!form) return;
+
+  var WHATSAPP_NUMBER = "919559993664";
+  var EMAIL = "hamza.gempack@gmail.com";
+
+  var submitButton = form.querySelector("[type=submit]");
+  var problemBox = document.getElementById("form-problem");
+  var thanksBox = document.getElementById("form-thanks");
+  var hasTriedToSend = false;
+
+  // Choose the product when the address ends with, for example, ?product=rigid-boxes
+  var wanted = new URLSearchParams(window.location.search).get("product");
+  if (wanted) {
+    Array.prototype.forEach.call(form.elements.product.options, function (option) {
+      if (option.dataset.product === wanted) form.elements.product.value = option.value;
+    });
+  }
+
+  form.noValidate = true; // Use the messages below instead of the browser's own.
+
+  function digitsIn(text) { return text.replace(/\D/g, ""); }
+
+  function checkSize(value) {
+    if (!value) return "";
+    return /^\d+([.,]\d+)?$/.test(value) && parseFloat(value.replace(",", ".")) > 0
+      ? "" : "Use numbers only, in mm.";
+  }
+
+  // One rule per field. Each returns an error message, or "" when all is well.
+  var rules = {
+    product: function (v) { return v ? "" : "Choose a product."; },
+    length_mm: checkSize,
+    width_mm: checkSize,
+    height_mm: checkSize,
+    quantity: function (v) {
+      if (!v) return "Enter the quantity you need. A rough number is fine.";
+      return /^[\d\s,.]+$/.test(v) && Number(digitsIn(v)) > 0 ? "" : "Enter the quantity as a number, for example 5000.";
+    },
+    country: function (v) { return v ? "" : "Enter the country we would ship to."; },
+    name: function (v) { return v ? "" : "Enter your name."; },
+    email: function (v) {
+      if (!v) return "Enter your email address so we can reply.";
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "" : "Check the email address. It should look like name@company.com.";
+    },
+    whatsapp: function (v) {
+      if (!v) return "";
+      var count = digitsIn(v).length;
+      return /^[+\d\s().-]+$/.test(v) && count >= 8 && count <= 15
+        ? "" : "Check the number. Include the country code, for example +44 7700 900123.";
+    }
+  };
+
+  function validate(name) {
+    var field = form.elements[name];
+    var message = rules[name](field.value.trim());
+    document.getElementById(field.id + "-error").textContent = message;
+    if (message) field.setAttribute("aria-invalid", "true");
+    else field.removeAttribute("aria-invalid");
+    return !message;
+  }
+
+  Object.keys(rules).forEach(function (name) {
+    // After the first attempt, messages update as the visitor corrects a field.
+    form.elements[name].addEventListener("input", function () {
+      if (hasTriedToSend) validate(name);
+    });
+  });
+
+  // The enquiry as plain text, for the WhatsApp and email fallback.
+  function enquiryText() {
+    var value = function (name) { return form.elements[name].value.trim(); };
+    var size = [value("length_mm"), value("width_mm"), value("height_mm")];
+    var lines = [
+      ["Product", value("product")],
+      ["Size L x W x H (mm)", size.some(Boolean) ? size.map(function (s) { return s || "?"; }).join(" x ") : ""],
+      ["Ply", value("ply")],
+      ["Quantity", value("quantity")],
+      ["Destination country", value("country")],
+      ["Shipping term", value("shipping_term")],
+      ["Name", value("name")],
+      ["Company", value("company")],
+      ["Email", value("email")],
+      ["WhatsApp", value("whatsapp")],
+      ["Message", value("message")]
+    ];
+    return "Hello Gempack, I would like a quote for packaging.\n\n" + lines
+      .filter(function (line) { return line[1]; })
+      .map(function (line) { return line[0] + ": " + line[1]; })
+      .join("\n");
+  }
+
+  function showProblem() {
+    var text = encodeURIComponent(enquiryText());
+    document.getElementById("problem-whatsapp").href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text;
+    document.getElementById("problem-email").href =
+      "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Quote request") + "&body=" + text;
+    problemBox.hidden = false;
+    problemBox.focus();
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    hasTriedToSend = true;
+    problemBox.hidden = true;
+
+    var invalid = Object.keys(rules).filter(function (name) { return !validate(name); });
+    if (invalid.length) {
+      form.elements[invalid[0]].focus();
+      return;
+    }
+
+    // Until a real Formspree ID is added in quote.html, offer WhatsApp and email.
+    if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
+      showProblem();
+      return;
+    }
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending…";
+
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    }).then(function (response) {
+      if (!response.ok) throw new Error("Form service replied " + response.status);
+      form.hidden = true;
+      thanksBox.hidden = false;
+      thanksBox.focus();
+      thanksBox.scrollIntoView({ block: "center" });
+    }).catch(showProblem).finally(function () {
+      submitButton.disabled = false;
+      submitButton.textContent = "Send my request";
+    });
+  });
+})();
