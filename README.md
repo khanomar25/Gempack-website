@@ -49,7 +49,6 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 | --- | --- |
 | About | A photo of the plant |
 | About | Team names, roles and a short line about each person |
-| Quote | The Formspree ID (see below) |
 
 ## How to change pictures
 
@@ -80,15 +79,15 @@ If it looks too small or too large, change the `height` under `.logo img` in `cs
 
 Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons, drawings and pictures are separate files with their own colours inside.
 
-## How to switch on the quote form
+## How the quote form works
 
-The form uses [Formspree](https://formspree.io), which emails you each enquiry. Until you set it up, **the form does not send**. It asks visitors to use WhatsApp or email instead, with their answers already filled in.
+The form is connected to [Formspree](https://formspree.io), which saves each enquiry and emails it to you. If a message cannot be sent, the page offers WhatsApp and email instead, with the visitor's answers already filled in.
 
-1. Create an account at formspree.io with the email address that should receive enquiries.
-2. Click **New form** and give it a name, such as "Website quotes".
-3. Formspree shows an address such as `https://formspree.io/f/abcdwxyz`. Copy the last part (`abcdwxyz`).
-4. In `quote.html`, find `YOUR_FORM_ID` in the line starting `<form class="quote-form"` and replace it with that part.
-5. Save, wait for the site to update, then send yourself a test enquiry. Check your spam folder the first time.
+**Test it once after you publish.** Fill in the form on the live site and send it. Then check your email, your spam folder and the Formspree dashboard. Formspree may ask you to confirm your email address first.
+
+- **To change which email gets the enquiries:** change it in your Formspree account, in the settings of the form.
+- **To use a different form:** in `quote.html`, find the line starting `<form class="quote-form"` and change the address in `action="..."`.
+- **If you rename or add questions:** keep each `name="..."` in `quote.html` the same as the field name in Formspree.
 
 Formspree's free plan limits how many enquiries you can receive each month. Check the current limit on their website.
 

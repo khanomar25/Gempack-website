@@ -181,12 +181,6 @@
       return;
     }
 
-    // Until a real Formspree ID is added in quote.html, offer WhatsApp and email.
-    if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
-      showProblem();
-      return;
-    }
-
     submitButton.disabled = true;
     submitButton.textContent = "Sending…";
 

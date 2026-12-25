@@ -73,14 +73,10 @@
 
           <!-- QUOTE FORM
                The form is sent by Formspree, a service that emails you each enquiry.
-               To switch it on:
-                 1. Create a free account at https://formspree.io using hamza.gempack@gmail.com
-                 2. Click "New form" and give it a name, such as "Website quotes".
-                 3. Formspree shows an address like https://formspree.io/f/abcdwxyz
-                 4. Copy the last part (abcdwxyz) and put it in place of YOUR_FORM_ID below.
-                 5. Save, publish, then send yourself a test enquiry.
-               Until you do this, the form asks visitors to use WhatsApp or email instead. -->
-          <form class="quote-form" id="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+               It is connected to the Gempack Enterprises form at formspree.io.
+               To use a different form, change the address in action="..." below.
+               If a message cannot be sent, the page offers WhatsApp and email instead. -->
+          <form class="quote-form" id="quote-form" action="https://formspree.io/f/myejlklb" method="post">
             <input type="hidden" name="_subject" value="New quote request from gempack.in">
             <!-- Hidden trap for spam robots. Leave it empty. -->
             <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
