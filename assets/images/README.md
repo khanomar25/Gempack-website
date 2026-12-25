@@ -41,7 +41,7 @@ These are illustrations made for this website. Upload a real photo with the same
 | `printed-mailer.jpg` | Mailer box | Printed boxes | 1200 x 900 |
 | `printed-drawer.jpg` | Drawer box | Printed boxes | 1200 x 900 |
 | `printed-sleeve.jpg` | Box with a sleeve | Printed boxes | 1200 x 900 |
-| `printed-window.jpg` | Window box | Printed boxes | 1200 x 900 |
+| `printed-window.jpg` | Open window box | Printed boxes | 1200 x 900 |
 | `printed-pillow.jpg` | Pillow boxes | Printed boxes | 1200 x 900 |
 | `printed-carry.jpg` | Carry box | Printed boxes | 1200 x 900 |
 | `printed-display.jpg` | Counter display box | Printed boxes | 1200 x 900 |

@@ -33,25 +33,20 @@ To preview it on your computer, download the files and double-click `index.html`
 
 To write the `&` sign in a page, type `&amp;`.
 
-**The header and footer are repeated in all seven HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
+**The header and footer are repeated in all nine HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
 
 ## Placeholders you still need to fill
 
 Placeholders show on the site in a dashed box with [square brackets]. In the files they look like this:
 
 ```html
-<span class="placeholder">[board types and thickness]</span>
+<span class="placeholder">[names, roles and a short line about each team member]</span>
 ```
 
 Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| Products | Board types and thickness for boxes, cosmetics boxes and swing tags, and paper weights and handles for paper bags |
-| Printed boxes | Board types and thickness |
-| Export | The port for FOB orders |
-| Export | Which export documents you provide as standard |
-| Export | Your standard packing for sea freight |
 | About | A photo of the plant |
 | About | Team names, roles and a short line about each person |
 | Quote | The Formspree ID (see below) |
