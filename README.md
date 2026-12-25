@@ -10,18 +10,19 @@ To preview it on your computer, download the files and double-click `index.html`
 | --- | --- |
 | `index.html` | Home page |
 | `products.html` | All products in three groups, with details of those that have no page of their own yet |
-| `corrugated-cartons.html` | Shipping cartons: styles, fruit boxes, ply, flutes, paper, printing |
+| `corrugated-cartons.html` | Shipping cartons: styles, ply, fruit boxes, key facts, questions |
 | `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
-| `printed-boxes.html` | Printed boxes: styles, printing, finishes, board, artwork |
-| `paper-bags.html` | Paper bags: handles, shapes, how to measure, paper weight |
+| `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
+| `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
-| `about.html` | Story, plant, quality, team |
+| `about.html` | Numbers, history, quality, plant, team |
 | `quote.html` | Quote form and contact details |
 | `404.html` | Shown when someone opens a wrong address |
 | `css/styles.css` | All colours, fonts and layout |
-| `js/main.js` | Mobile menu, products menu, scroll effect, quote form |
+| `js/main.js` | Menus, moving pictures, finishes row, quote form |
 | `assets/images/` | Logo, photos and drawings |
+| `assets/film/` | The moving 3D pictures, as numbered frames |
 | `assets/icons/` | WhatsApp icon for phones |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
 | `.nojekyll` | An empty file that tells GitHub to publish the files exactly as they are. Leave it. |
@@ -62,7 +63,27 @@ If your new photo shows something different, also update its description: search
 
 **To add the photo of your plant:** upload it as `assets/images/plant.jpg`. Then open `about.html`, search for `PHOTO:` and follow the note there.
 
-Once every picture is a real photo of your own work, remove the words "Product pictures are illustrations." from the footer of each page, and the similar sentence near the end of `products.html`.
+Once every picture is a real photo of your own work, remove the words "Product pictures are illustrations." from the footer of each page.
+
+## How the moving 3D pictures work
+
+At the top of the home page and the product pages, a 3D picture moves as you scroll. Each one is a set of numbered still pictures in `assets/film/`, shown one after another like a flip book.
+
+| Folder | What moves | Page |
+| --- | --- | --- |
+| `hero` | A carton opens and products rise out | Home |
+| `board` | A sheet of 7 ply board comes apart in layers | Home, Corrugated cartons |
+| `mailer` | A mailer box opens | Corrugated boxes |
+| `drawer` | A drawer box slides open | Printed boxes |
+| `bag` | A paper bag turns. You can also drag it. | Paper bags |
+
+Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
+
+Do not rename or delete single files in these folders. To replace a set, keep the same number of pictures and the same file names.
+
+## Keep it short
+
+The site is written to be read in seconds. When you add text, aim for one short line under each heading. Longer answers belong under **Good to know** on each page, where they stay closed until someone taps them.
 
 ## How to change the logo
 
@@ -79,7 +100,7 @@ If it looks too small or too large, change the `height` under `.logo img` in `cs
 
 ## How to change colours
 
-Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons, drawings and pictures are separate files with their own colours inside.
+Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons, drawings and pictures are separate files with their own colours inside. Leave `--film` as it is: it matches the background of the moving pictures.
 
 ## How the quote form works
 

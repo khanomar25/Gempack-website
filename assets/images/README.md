@@ -2,30 +2,28 @@
 
 ## In use now
 
-These are illustrations made for this website. Upload a real photo with the same file name to replace one.
+These are illustrations made for this website. Upload a real photo with the same file name to replace one. The moving pictures are in `assets/film/`: see the main README.
 
 | File | What it shows | Used on | Best size |
 | --- | --- | --- | --- |
-| `hero.jpg` | A group of products, with empty space on the left for the headline | Home, large screens | 2300 x 1245 |
-| `hero-phone.jpg` | The same group, cropped closer | Home, phones and tablets | 1200 x 960 |
-| `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Industries | 1400 x 1400 |
-| `corrugated-cartons.jpg` | Cartons and board | Home, Products | 1400 x 1400 |
-| `rigid-boxes.jpg` | Double door, magnetic flap and drawer boxes | Home, Products, Industries | 1400 x 1400 |
-| `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products | 1400 x 1400 |
+| `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Corrugated cartons, Paper bags | 1400 x 1400 |
+| `corrugated-cartons.jpg` | Cartons and board | Home, Products, Corrugated boxes | 1400 x 1400 |
+| `rigid-boxes.jpg` | Double door, magnetic flap and drawer boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
 | `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
-| `pizza-boxes.jpg` | Pizza boxes | Home, Products | 1400 x 1400 |
-| `swing-tags.jpg` | Swing tags | Home, Products, Industries | 1400 x 1400 |
-| `paper-bags.jpg` | Paper bags | Home, Products | 1400 x 1400 |
-| `perfume-boxes.jpg` | Perfume boxes | Home, Products | 1400 x 1400 |
-| `cream-boxes.jpg` | Cream boxes | Home, Products | 1400 x 1400 |
-| `handbag-boxes.jpg` | Handbag boxes with rope handles | Home, Products, Industries | 1400 x 1400 |
-| `plies.jpg` | Board edges showing 3, 5 and 7 ply | Home, About | 1400 x 1400 |
-| `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products | 1400 x 1050 |
-| `finish-uv.jpg` | UV print, on a drawer box | Home, Products | 1400 x 1050 |
-| `finish-embossing.jpg` | Embossing, on a lid and base box | Home, Products | 1400 x 1050 |
-| `finish-hd-print.jpg` | HD print, on tuck flap boxes | Home, Products | 1400 x 1050 |
-| `finish-matt-lamination.jpg` | Matt lamination, on a mailer box | Home, Products | 1400 x 1050 |
-| `finish-gloss-lamination.jpg` | Gloss lamination, on pillow boxes | Home, Products | 1400 x 1050 |
+| `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
+| `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
+| `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
+| `perfume-boxes.jpg` | Perfume boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
+| `cream-boxes.jpg` | Cream boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
+| `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
+| `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |
+| `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-uv.jpg` | UV print, on a drawer box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-embossing.jpg` | Embossing, on a lid and base box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-hd-print.jpg` | HD print, on tuck flap boxes | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-matt-lamination.jpg` | Matt lamination, on a mailer box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-gloss-lamination.jpg` | Gloss lamination, on pillow boxes | Home, Products, Printed boxes | 1400 x 1050 |
 | `style-regular.jpg` | Regular cartons | Corrugated cartons | 1200 x 900 |
 | `style-overlap.jpg` | Full overlap carton | Corrugated cartons | 1200 x 900 |
 | `style-lid-base.jpg` | Lid and base carton | Corrugated cartons | 1200 x 900 |
@@ -45,9 +43,9 @@ These are illustrations made for this website. Upload a real photo with the same
 | `printed-pillow.jpg` | Pillow boxes | Printed boxes | 1200 x 900 |
 | `printed-carry.jpg` | Carry box | Printed boxes | 1200 x 900 |
 | `printed-display.jpg` | Counter display box | Printed boxes | 1200 x 900 |
-| `corrugated-boxes.jpg` | Group of corrugated boxes | Home, Products, Corrugated boxes | 1400 x 1400 |
-| `pulp-moulded.jpg` | Group of pulp moulded products | Home, Products | 1400 x 1400 |
-| `style-shoe.jpg` | Shoe boxes | Corrugated boxes | 1200 x 900 |
+| `corrugated-boxes.jpg` | Group of corrugated boxes | Home, Products, Corrugated cartons | 1400 x 1400 |
+| `pulp-moulded.jpg` | Group of pulp moulded products | Home, Products, Corrugated cartons, Corrugated boxes | 1400 x 1400 |
+| `style-shoe.jpg` | Shoe boxes | Corrugated boxes, Industries | 1200 x 900 |
 | `style-display.jpg` | Shelf display box | Corrugated boxes | 1200 x 900 |
 | `bag-rope.jpg` | Rope handle bags | Paper bags | 1200 x 900 |
 | `bag-ribbon.jpg` | Ribbon handle bags | Paper bags | 1200 x 900 |
@@ -72,4 +70,4 @@ Use your own photos only. **Never show a client's name, logo or printed box**, i
 
 ## Other files
 
-`logo.svg` (header and footer), `logo-badge.svg` (round logo alone, on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `flute-a.svg` to `flute-f.svg` and `ply-3.svg`, `ply-5.svg`, `ply-7.svg` (drawings on the two corrugated pages), `style-own.svg` (Corrugated boxes page), `bag-measure.svg` (Paper bags page), `board-solid.svg`, `board-f.svg`, `board-e.svg` (drawings on the Printed boxes page), `container-20ft.svg` and `container-40ft.svg` (drawings).
+`logo.svg` (header and footer), `logo-badge.svg` (round logo alone, on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `flute-a.svg` to `flute-f.svg` and `ply-3.svg`, `ply-5.svg`, `ply-7.svg` (drawings on the two corrugated pages), `style-own.svg` (Corrugated boxes page), `bag-measure.svg` (Paper bags page), `container-20ft.svg` and `container-40ft.svg` (drawings).

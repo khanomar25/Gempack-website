@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Printed Boxes: Styles, Print and Finishes | Gempack Enterprises</title>
-  <meta name="description" content="Custom printed boxes in nine styles, in up to six colours, with foil, embossing, UV print and lamination. Made to your size by Gempack Enterprises, India.">
+  <meta name="description" content="Custom printed boxes made in India: nine styles, up to six colours, foil stamping, embossing, UV print and lamination. Ask Gempack Enterprises for a quote.">
   <link rel="canonical" href="https://gempack.in/printed-boxes.html">
 
   <!-- How the page looks when shared on WhatsApp, LinkedIn and so on -->
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Gempack Enterprises">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Printed Boxes: Styles, Print and Finishes | Gempack Enterprises">
-  <meta property="og:description" content="Custom printed boxes in nine styles, in up to six colours, with foil, embossing, UV print and lamination. Made to your size by Gempack Enterprises, India.">
+  <meta property="og:description" content="Custom printed boxes made in India: nine styles, up to six colours, foil stamping, embossing, UV print and lamination. Ask Gempack Enterprises for a quote.">
   <meta property="og:url" content="https://gempack.in/printed-boxes.html">
   <meta property="og:image" content="https://gempack.in/assets/images/share-card.jpg">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Gempack Enterprises: export-ready packaging, made in India. In business since 1998.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Printed Boxes: Styles, Print and Finishes | Gempack Enterprises">
-  <meta name="twitter:description" content="Custom printed boxes in nine styles, in up to six colours, with foil, embossing, UV print and lamination. Made to your size by Gempack Enterprises, India.">
+  <meta name="twitter:description" content="Custom printed boxes made in India: nine styles, up to six colours, foil stamping, embossing, UV print and lamination. Ask Gempack Enterprises for a quote.">
   <meta name="twitter:image" content="https://gempack.in/assets/images/share-card.jpg">
 
   <meta name="theme-color" content="#FFFFFF">
@@ -30,9 +30,13 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    // "js": scripts work. "motion": this visitor is happy with moving pictures.
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection || {}).saveData) document.documentElement.classList.add("motion");
+  </script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -87,306 +91,190 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="page-head page-head-split">
-      <div class="container">
-        <div>
-          <p class="crumbs"><a href="products.html">Products</a> <span aria-hidden="true">/</span> Printed boxes</p>
+    <!-- Opening picture: it moves as you scroll -->
+    <section class="stage stage-product">
+      <div class="stage-pin">
+        <div class="caption caption-top" data-from="0" data-to="1">
+          <p class="crumbs"><a href="products.html">Products</a></p>
           <h1>Printed boxes</h1>
-          <p class="lead">Boxes that sell what is inside. Choose the style, the print and the finish, and we make it in Unnao to your size.</p>
-          <div class="button-row">
-            <a class="button" href="quote.html?product=boxes">Request a quote</a>
-            <a class="button button-outline" href="#details">See the details</a>
-          </div>
+          <p class="lead">Made to be noticed.</p>
+          <div class="button-row"><a class="button" href="quote.html?product=boxes">Request a quote</a></div>
         </div>
-        <img class="pic pic-4x3" src="assets/images/boxes.jpg" alt="A mailer box with a floral print inside the lid, a tall box with a tuck flap and a small drawer box" width="1400" height="1400">
+        <div class="film" data-film="drawer" data-frames="22">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/film/drawer/21.webp">
+            <source media="(max-width: 700px)" srcset="assets/film/drawer/small/00.webp">
+            <img src="assets/film/drawer/00.webp" alt="A dark green drawer box with a gold foil logo. As you scroll, the drawer slides open" width="1040" height="867">
+          </picture>
+        </div>
       </div>
     </section>
 
-    <div class="container">
-      <nav aria-label="On this page">
-        <ul class="jump-links">
-          <li><a href="#styles">Box styles</a></li>
-          <li><a href="#printing">Printing</a></li>
-          <li><a href="#finishes">Finishes</a></li>
-          <li><a href="#board">Board</a></li>
-          <li><a href="#artwork">Artwork</a></li>
-          <li><a href="#details">Our details</a></li>
-          <li><a href="#questions">Questions</a></li>
-          <li><a href="#more">More packaging</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <!-- Styles -->
-    <section class="section section-first" id="styles">
+    <section class="section" id="styles">
       <div class="container">
-        <div class="section-head">
-          <h2>Box styles</h2>
-          <p>Nine ways to open a box. Want something different? If it can be <span class="nowrap">die-cut</span>, we can make it.</p>
+        <div class="center">
+          <h2>Nine ways to open</h2>
+
         </div>
-        <ul class="finishes styles">
+        <ul class="looks">
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-tuck.jpg" alt="A tall mint box and a shorter dark green one, both with open tuck flaps" width="1200" height="900" loading="lazy">
-            <h3>Tuck flap box</h3>
-            <p>The classic upright box. Flaps tuck in at the top and bottom, and it ships flat to save space.</p>
-            <p class="good-for"><strong>Good for:</strong> Perfume, creams, tubes and small retail goods</p>
+            <h3>Tuck flap</h3>
+            <p>The classic. Ships flat.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-lid-base.jpg" alt="An open red base beside a red box with a wavy printed lid" width="1200" height="900" loading="lazy">
-            <h3>Lid and base box</h3>
-            <p>A separate lid lifts off the base. It opens slowly and sits well on a shelf.</p>
-            <p class="good-for"><strong>Good for:</strong> Shoes, garments, belts and gifts</p>
+            <h3>Lid and base</h3>
+            <p>Lifts off slowly.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-mailer.jpg" alt="An open pink mailer box with leaf print inside the lid" width="1200" height="900" loading="lazy">
-            <h3>Mailer box</h3>
-            <p>The lid is joined at the back and tucks in at the front. You can print inside it as well as outside.</p>
-            <p class="good-for"><strong>Good for:</strong> Online orders, samples and gift packs</p>
+            <h3>Mailer</h3>
+            <p>Printed inside and out.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-drawer.jpg" alt="A pink drawer sliding out of a green printed sleeve" width="1200" height="900" loading="lazy">
-            <h3>Drawer box</h3>
-            <p>An inner tray slides out of a printed sleeve, with a ribbon to pull it.</p>
-            <p class="good-for"><strong>Good for:</strong> Jewellery, wallets, creams and small gifts</p>
+            <h3>Drawer</h3>
+            <p>Slides out on a ribbon.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-sleeve.jpg" alt="A navy sleeve with a gold design around a cream box" width="1200" height="900" loading="lazy">
-            <h3>Box with a sleeve</h3>
-            <p>A printed band slides over a plain box. Change the band and you have a new design.</p>
-            <p class="good-for"><strong>Good for:</strong> Ranges, seasons and limited editions</p>
+            <h3>Sleeve</h3>
+            <p>Change the band, change the look.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-window.jpg" alt="A dark green box with a window showing coloured soaps inside" width="1200" height="900" loading="lazy">
-            <h3>Open window box</h3>
-            <p>A shape cut out of the front and left open, so people can see and touch the product.</p>
-            <p class="good-for"><strong>Good for:</strong> Soaps, candles, toys and gifts</p>
+            <h3>Open window</h3>
+            <p>See it. Touch it.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-pillow.jpg" alt="Two pillow boxes covered in a floral print" width="1200" height="900" loading="lazy">
-            <h3>Pillow box</h3>
-            <p>Two curved ends fold in to close it. It uses little board and needs no tape.</p>
-            <p class="good-for"><strong>Good for:</strong> Scarves, socks, accessories and favours</p>
+            <h3>Pillow</h3>
+            <p>Curved, and needs no tape.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-carry.jpg" alt="A floral box with a green roof and a carry handle" width="1200" height="900" loading="lazy">
             <h3>Carry box</h3>
-            <p>The top folds up into a handle, so the box is also the bag.</p>
-            <p class="good-for"><strong>Good for:</strong> Takeaway, cakes, gifts and party packs</p>
+            <p>The box is the bag.</p>
           </li>
           <li>
             <img class="pic pic-4x3" src="assets/images/printed-display.jpg" alt="A dark green counter display box holding twelve small boxes" width="1200" height="900" loading="lazy">
-            <h3>Counter display box</h3>
-            <p>Holds a set of smaller packs on a shop counter, with a panel at the back for your name.</p>
-            <p class="good-for"><strong>Good for:</strong> Lip care, sachets, samples and small packs</p>
+            <h3>Counter display</h3>
+            <p>Sells beside the till.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Printing -->
-    <section class="section tint" id="printing">
-      <div class="container">
-        <div class="section-head">
-          <h2>Printing, in up to six colours</h2>
-          <p>Each method has its strengths. If you need one that is not listed, ask us.</p>
-        </div>
-        <ul class="terms">
-          <li><h3>Flexo printing</h3><p>Flexible raised plates print straight onto the board. Quick and economical for logos, text and solid colours in larger quantities.</p></li>
-          <li><h3>Block printing</h3><p>The design is made as a raised block, inked and pressed onto the surface. Suits bold logos, marks and simple patterns.</p></li>
-          <li><h3>UV printing</h3><p>The ink is set at once with UV light, so it stays sharp and bright. Suits rich colour and fine detail.</p></li>
-          <li><h3>Screen printing</h3><p>Ink is pushed through a fine mesh in a thick layer. Suits strong single colours, and light ink on dark board.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Finishes -->
     <section class="section dark" id="finishes">
-      <div class="container">
-        <div class="section-head">
-          <h2>Finishes</h2>
-          <p>The last layer decides how the box looks in the light and feels in the hand. We offer all types of foil stamping and embossing.</p>
-        </div>
-        <ul class="finishes">
+      <div class="container"><h2 class="center">The finishing touch</h2></div>
+        <ul class="shelf" tabindex="0" aria-label="Six finishes. Scroll sideways to see them all.">
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-foil-stamping.jpg" alt="Open navy box with magnets on the front and a gold foil design inside the lid" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-foil-stamping.jpg" alt="Open navy box with magnets on the front and a gold foil design inside the lid" width="1400" height="1050" loading="lazy">
             <h3>Foil stamping</h3>
-            <p>Metallic foil pressed on with heat. It catches the light, so logos and fine lines stand out.</p>
-            <p class="box-style">Shown on a magnetic flap box, available to order</p>
+            <p>Metal shine, pressed on. <span>Magnetic box available to order.</span></p>
           </li>
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-uv.jpg" alt="Dark green box with a glossy fan pattern on top and its drawer pulled out" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-uv.jpg" alt="Dark green box with a glossy fan pattern on top and its drawer pulled out" width="1400" height="1050" loading="lazy">
             <h3>UV print</h3>
-            <p>A glossy finish cured with UV light. Here it makes the pattern shine against a matt box.</p>
-            <p class="box-style">Shown on a drawer box</p>
+            <p>Gloss that stands out on matt.</p>
           </li>
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-embossing.jpg" alt="White box with the logo pressed into the lid" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-embossing.jpg" alt="White box with the logo pressed into the lid" width="1400" height="1050" loading="lazy">
             <h3>Embossing</h3>
-            <p>The design is pressed into the board so it stands up from the surface. You can feel it.</p>
-            <p class="box-style">Shown on a lid and base box</p>
+            <p>A logo you can feel.</p>
           </li>
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-hd-print.jpg" alt="Two upright boxes with a full-colour floral print and open tuck flaps" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-hd-print.jpg" alt="Two upright boxes with a full-colour floral print and open tuck flaps" width="1400" height="1050" loading="lazy">
             <h3>HD print</h3>
-            <p>Fine detail in full colour, for illustrations, patterns and photos.</p>
-            <p class="box-style">Shown on a tuck flap box</p>
+            <p>Fine detail, full colour.</p>
           </li>
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-matt-lamination.jpg" alt="Open dark green mailer box with an even matt surface" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-matt-lamination.jpg" alt="Open dark green mailer box with an even matt surface" width="1400" height="1050" loading="lazy">
             <h3>Matt lamination</h3>
-            <p>A smooth film with no shine. It protects the print and gives a soft, quiet look.</p>
-            <p class="box-style">Shown on a mailer box</p>
+            <p>Soft, with no shine.</p>
           </li>
           <li>
-            <img class="pic pic-4x3" src="assets/images/finish-gloss-lamination.jpg" alt="Two curved pillow boxes in glossy red and orange" width="1400" height="1050" loading="lazy">
+            <img src="assets/images/finish-gloss-lamination.jpg" alt="Two curved pillow boxes in glossy red and orange" width="1400" height="1050" loading="lazy">
             <h3>Gloss lamination</h3>
-            <p>A clear, shiny film. It makes colours look brighter and protects the print.</p>
-            <p class="box-style">Shown on a pillow box</p>
+            <p>Bright and protected.</p>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- Board -->
-    <section class="section" id="board">
-      <div class="container">
-        <div class="section-head">
-          <h2>Board: what the box is made of</h2>
-          <p>Heavier goods and longer trips need more than card. The drawings show each board from the side.</p>
+        <div class="shelf-buttons">
+          <button type="button" data-shelf="-1" aria-label="Previous finish"></button>
+          <button type="button" data-shelf="1" aria-label="Next finish"></button>
         </div>
-        <ul class="plies">
-          <li>
-            <img src="assets/images/board-solid.svg" alt="Side view of solid board" width="400" height="44" loading="lazy">
-            <h3>Solid board <span>card</span></h3>
-            <p>One solid sheet, with no wavy layer. Folds crisply and prints beautifully.</p>
-            <p class="good-for"><strong>Good for:</strong> Cosmetics, garments and light retail goods</p>
-          </li>
-          <li>
-            <img src="assets/images/board-f.svg" alt="Side view of F flute board" width="400" height="44" loading="lazy">
-            <h3>F flute board <span>very thin corrugated</span></h3>
-            <p>A tiny wave between two sheets. Almost as slim as card, but stiffer.</p>
-            <p class="good-for"><strong>Good for:</strong> Small boxes that need more protection</p>
-          </li>
-          <li>
-            <img src="assets/images/board-e.svg" alt="Side view of E flute board" width="400" height="44" loading="lazy">
-            <h3>E flute board <span>thin corrugated</span></h3>
-            <p>A slightly taller wave. Stronger in the post, and still smooth enough for fine print.</p>
-            <p class="good-for"><strong>Good for:</strong> Mailers, shoe boxes and pizza boxes</p>
-          </li>
-        </ul>
-      </div>
     </section>
 
-    <!-- Artwork -->
-    <section class="section tint" id="artwork">
-      <div class="container">
-        <div class="section-head">
-          <h2>Getting your artwork ready</h2>
-          <p>We accept CDR, AI and PDF files. These four checks save time.</p>
-        </div>
-        <ol class="steps">
-          <li><h3>Outline the text</h3><p>Turn fonts into shapes, so your words look the same on our screen as on yours.</p></li>
-          <li><h3>Use sharp pictures</h3><p>Photos need 300 dpi at the size they will print. Pictures saved from a website are usually too small.</p></li>
-          <li><h3>Name your colours</h3><p>Give Pantone numbers for brand colours. A phone or laptop screen never shows ink exactly.</p></li>
-          <li><h3>Mark the finishes</h3><p>Put foil, UV or embossed areas on their own layer, and label each one.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- What we offer -->
+    <!-- At a glance -->
     <section class="section" id="details">
       <div class="container">
-        <div class="section-head">
-          <h2>What we offer</h2>
-          <p>The details buyers ask for most. For export terms in full, <a class="more" href="export.html">see the export page</a>.</p>
-        </div>
-        <div class="spec-columns">
-          <dl class="specs">
-            <div><dt>Styles</dt><dd>All the styles above, or die-cut to your design</dd></div>
-            <div><dt>Size</dt><dd>Made to your size, in mm</dd></div>
-            <div><dt>Board</dt><dd>Solid board, F flute or E flute</dd></div>
-            <div><dt>Paper weight</dt><dd>100 to 400 GSM, chosen to suit your product</dd></div>
-            <div><dt>Colours</dt><dd>Up to 6 colours</dd></div>
-            <div><dt>Printing</dt><dd>Flexo, block, UV and screen printing. Ask us if you need another method.</dd></div>
-            <div><dt>Artwork files</dt><dd>CDR, AI and PDF</dd></div>
-            <div><dt>Finishes</dt><dd>Foil stamping, embossing, UV print, and matt or gloss lamination</dd></div>
-          </dl>
-          <dl class="specs">
-            <div><dt>Daily capacity</dt><dd>About 50,000 boxes</dd></div>
-            <div><dt>Minimum order</dt><dd>Agreed with you for each product and size</dd></div>
-            <div><dt>Lead time</dt><dd>15 to 18 days after order confirmation</dd></div>
-            <div><dt>Shipping terms</dt><dd>FOB, CIF, door delivery or ex-factory</dd></div>
-            <div><dt>Loading</dt><dd>20 ft and 40 ft containers, palletised or loose</dd></div>
-            <div><dt>Board source</dt><dd>FSC-certified suppliers</dd></div>
-          </dl>
-        </div>
+        <h2 class="center">At a glance</h2>
+        <dl class="glance">
+          <div><dt>Colours</dt><dd>Up to 6</dd></div>
+          <div><dt>Paper weight</dt><dd>100 to 400 GSM</dd></div>
+          <div><dt>Board</dt><dd>Solid, E or F flute</dd></div>
+          <div><dt>Print</dt><dd>Flexo, block, UV, screen</dd></div>
+          <div><dt>Artwork</dt><dd>CDR, AI or PDF</dd></div>
+          <div><dt>Size</dt><dd>Made to yours</dd></div>
+          <div><dt>Lead time</dt><dd>15 to 18 days</dd></div>
+          <div><dt>Daily capacity</dt><dd>About 50,000</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Questions -->
-    <section class="section tint" id="questions">
-      <div class="container split">
-        <h2>Common questions</h2>
+    <!-- Extra detail, closed until someone opens it -->
+    <section class="section section-tight" id="questions">
+      <div class="container narrow">
+        <h2 class="center">Good to know</h2>
         <div class="faq">
-            <details>
-              <summary>Which artwork files can I send?</summary>
-              <p>CDR, AI or PDF. Turn your text into outlines, or send the fonts with the file. Any photos inside should be 300 dpi at print size.</p>
-            </details>
-            <details>
-              <summary>How many colours can you print?</summary>
-              <p>Up to six colours. If your brand uses exact colours, send us the Pantone numbers with your artwork.</p>
-            </details>
-            <details>
-              <summary>Which printing method should I choose?</summary>
-              <p>You do not have to. Send the design and the quantity, and we will suggest a method that suits both.</p>
-            </details>
-            <details>
-              <summary>How do I give you the size?</summary>
-              <p>Measure the product, not an old box, as length x width x height in mm. Or send us a sample and we will size the box to fit.</p>
-            </details>
-            <details>
-              <summary>Can I combine finishes?</summary>
-              <p>Yes. Matt lamination with foil or UV print is a popular mix: the soft surface makes the shiny part stand out.</p>
-            </details>
-            <details>
-              <summary>How do you check quality?</summary>
-              <p>We check the paper, the glue, the printing and the die-cut edges, then make sure the order is stored, packed and shipped properly. <a href="about.html#quality">See what we check</a>.</p>
-            </details>
-            <details>
-              <summary>Can the outer cartons come from you too?</summary>
-              <p>Yes. We make corrugated cartons in 3, 5 and 7 ply, sized to hold your printed boxes. <a href="corrugated-cartons.html">See corrugated cartons</a>.</p>
-            </details>
+          <details>
+            <summary>How should I prepare my artwork?</summary>
+            <div>CDR, AI or PDF. Outline your fonts, and keep photos at 300 dpi.</div>
+          </details>
+          <details>
+            <summary>Which printing method is best?</summary>
+            <div>Send the design and quantity. We will suggest one. Other methods are available on request.</div>
+          </details>
+          <details>
+            <summary>Which board suits my product?</summary>
+            <div><table class="mini"><thead><tr><th scope="col">Board</th><th scope="col">Good for</th></tr></thead><tbody><tr><th scope="row">Solid board</th><td>Cosmetics, garments, light goods</td></tr><tr><th scope="row">F flute</th><td>Small boxes that need more protection</td></tr><tr><th scope="row">E flute</th><td>Mailers and shoe boxes</td></tr></tbody></table></div>
+          </details>
+          <details>
+            <summary>Can I combine finishes?</summary>
+            <div>Yes. Matt lamination with foil or UV is a favourite.</div>
+          </details>
+          <details>
+            <summary>How do I give you the size?</summary>
+            <div>Length x width x height of the product, in mm. Or send us a sample.</div>
+          </details>
+          <details>
+            <summary>What do you check?</summary>
+            <div>Paper, glue, print, die-cut edges, packing and storage. <a href="about.html#quality">See our checks</a>.</div>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- Other products -->
-    <section class="section" id="more">
+    <!-- More products -->
+    <section class="section section-tight">
       <div class="container">
-        <div class="section-head">
-          <h2>More packaging</h2>
-          <p>Complete the set, from the tag on the product to the carton it ships in.</p>
-        </div>
-        <ul class="tiles">
-          <li><a href="products.html#cosmetics-boxes">
-            <span class="frame"><img class="pic pic-square" src="assets/images/cosmetics-boxes.jpg" alt="Printed cosmetics boxes, two with open tuck flaps, and a small floral drawer box" width="1400" height="1400" loading="lazy"></span>
+        <h2 class="center">Goes well with</h2>
+        <ul class="cards cards-3">
+          <li class="card" style="--bg: #DDCEC2"><a href="products.html#cosmetics-boxes">
             <h3>Cosmetics boxes</h3>
-            <p>For perfume, creams and skincare.</p>
+            <p>Perfume, creams, skincare.</p>
+            <img src="assets/images/cosmetics-boxes.jpg" alt="Printed cosmetics boxes, two with open tuck flaps, and a small floral drawer box" width="1400" height="1400" loading="lazy">
           </a></li>
-          <li><a href="products.html#rigid-boxes">
-            <span class="frame"><img class="pic pic-square" src="assets/images/rigid-boxes.jpg" alt="Three rigid boxes: one with double doors, one with a magnetic flap and one with a drawer" width="1400" height="1400" loading="lazy"></span>
+          <li class="card" style="--bg: #C4D8CC"><a href="products.html#rigid-boxes">
             <h3>Rigid boxes</h3>
-            <p>Sturdy presentation boxes, available to order.</p>
+            <p>Available to order.</p>
+            <img src="assets/images/rigid-boxes.jpg" alt="Three rigid boxes: one with double doors, one with a magnetic flap and one with a drawer" width="1400" height="1400" loading="lazy">
           </a></li>
-          <li><a href="corrugated-cartons.html">
-            <span class="frame"><img class="pic pic-square" src="assets/images/corrugated-cartons.jpg" alt="Brown corrugated cartons, one open, beside a stack of board" width="1400" height="1400" loading="lazy"></span>
-            <h3>Corrugated cartons</h3>
-            <p>Strong 3, 5 and 7 ply cartons for shipping.</p>
-          </a></li>
-          <li><a href="paper-bags.html">
-            <span class="frame"><img class="pic pic-square" src="assets/images/paper-bags.jpg" alt="A green and a white paper carry bag with cord handles" width="1400" height="1400" loading="lazy"></span>
+          <li class="card" style="--bg: #D2DFD6"><a href="paper-bags.html">
             <h3>Paper bags</h3>
-            <p>Carry bags for shops and brands.</p>
+            <p>Your brand, carried.</p>
+            <img src="assets/images/paper-bags.jpg" alt="A green and a white paper carry bag with cord handles" width="1400" height="1400" loading="lazy">
           </a></li>
         </ul>
       </div>
@@ -395,11 +283,8 @@
     <!-- Closing band -->
     <section class="cta dark">
       <div class="container">
-        <h2>Show us your product</h2>
-        <div>
-          <p>Send the size, the quantity and your design if you have one. We will suggest a box and reply with a quote.</p>
-          <a class="button" href="quote.html?product=boxes">Request a quote</a>
-        </div>
+        <h2>What are you packing?</h2>
+        <a class="button" href="quote.html?product=boxes">Request a quote</a>
       </div>
     </section>
   </main>
@@ -410,7 +295,7 @@
       <div class="footer-grid">
         <div>
           <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Gempack Enterprises, home" width="185" height="56" loading="lazy"></a>
-          <p>Gempack Enterprises makes cartons, boxes, paper bags, swing tags and pulp moulded products in Unnao, India. In business since 1998.</p>
+          <p>Packaging made in Unnao, India. In business since 1998.</p>
         </div>
         <nav aria-label="Products">
           <h2>Products</h2>
@@ -449,7 +334,7 @@
         </div>
       </div>
       <div class="footer-base">
-        <p>We source our paper and board from FSC-certified suppliers. Product pictures are illustrations.</p>
+        <p>Paper and board from FSC-certified suppliers. Product pictures are illustrations.</p>
         <p>&copy; <span data-year>2026</span> Gempack Enterprises</p>
       </div>
     </div>
