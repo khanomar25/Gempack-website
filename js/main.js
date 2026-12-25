@@ -1,10 +1,10 @@
 /* Gempack Enterprises website script. Every page loads this one file.
-   1. Mobile menu   2. Footer year   3. Fade-up on scroll   4. Quote form */
+   1. Menus   2. Footer year   3. Fade-up on scroll   4. Quote form */
 
 (function () {
   "use strict";
 
-  /* 1. Mobile menu --------------------------------------------------------- */
+  /* 1. Menus --------------------------------------------------------------- */
   var menuButton = document.querySelector(".menu-button");
   var nav = document.querySelector(".site-nav");
 
@@ -29,6 +29,41 @@
     });
     nav.addEventListener("focusout", function (event) {
       if (event.relatedTarget && !event.relatedTarget.closest(".site-header")) setMenu(false);
+    });
+  }
+
+  // The list of products under "Products": opens on click, or when a mouse is over it.
+  var menuItem = document.querySelector(".has-menu");
+  if (menuItem) {
+    var subButton = menuItem.querySelector(".sub-button");
+    var wide = window.matchMedia("(min-width: 900px)");
+    var setSubMenu = function (open) {
+      menuItem.classList.toggle("is-open", open);
+      subButton.setAttribute("aria-expanded", String(open));
+    };
+    subButton.addEventListener("click", function () {
+      setSubMenu(!menuItem.classList.contains("is-open"));
+    });
+    menuItem.addEventListener("pointerenter", function (event) {
+      if (event.pointerType === "mouse" && wide.matches) setSubMenu(true);
+    });
+    menuItem.addEventListener("pointerleave", function (event) {
+      if (event.pointerType === "mouse" && wide.matches) setSubMenu(false);
+    });
+    menuItem.addEventListener("click", function (event) {
+      if (event.target.closest(".sub-menu a")) setSubMenu(false);
+    });
+    menuItem.addEventListener("focusout", function (event) {
+      if (wide.matches && event.relatedTarget && !menuItem.contains(event.relatedTarget)) setSubMenu(false);
+    });
+    document.addEventListener("click", function (event) {
+      if (wide.matches && !menuItem.contains(event.target)) setSubMenu(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && wide.matches && menuItem.classList.contains("is-open")) {
+        if (menuItem.contains(document.activeElement)) subButton.focus();
+        setSubMenu(false);
+      }
     });
   }
 

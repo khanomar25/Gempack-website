@@ -46,7 +46,36 @@
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-lines" aria-hidden="true"></span>Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul class="nav-links">
-          <li><a href="products.html">Products</a></li>
+          <li class="has-menu">
+            <a href="products.html">Products</a>
+            <button class="sub-button" type="button" aria-expanded="false" aria-controls="products-menu" aria-label="Show the list of products"></button>
+            <div class="sub-menu" id="products-menu">
+              <div>
+                <p>Ship and protect</p>
+                <ul>
+                  <li><a href="corrugated-cartons.html">Corrugated cartons</a></li>
+                  <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+                  <li><a href="products.html#pulp-moulded">Pulp moulded products</a></li>
+                </ul>
+              </div>
+              <div>
+                <p>Present and sell</p>
+                <ul>
+                  <li><a href="printed-boxes.html">Printed boxes</a></li>
+                  <li><a href="products.html#rigid-boxes">Rigid boxes</a></li>
+                  <li><a href="products.html#cosmetics-boxes">Cosmetics boxes</a></li>
+                  <li><a href="products.html#food-boxes">Food and pizza boxes</a></li>
+                </ul>
+              </div>
+              <div>
+                <p>Carry and label</p>
+                <ul>
+                  <li><a href="paper-bags.html">Paper bags</a></li>
+                  <li><a href="products.html#swing-tags">Swing tags</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
           <li><a href="export.html" aria-current="page">Export</a></li>
           <li><a href="industries.html">Industries</a></li>
           <li><a href="about.html">About</a></li>
@@ -235,14 +264,27 @@
       <div class="footer-grid">
         <div>
           <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Gempack Enterprises, home" width="185" height="56" loading="lazy"></a>
-          <p>Gempack Enterprises makes boxes, cartons, paper bags and swing tags in Unnao, India. In business since 1998.</p>
+          <p>Gempack Enterprises makes cartons, boxes, paper bags, swing tags and pulp moulded products in Unnao, India. In business since 1998.</p>
         </div>
+        <nav aria-label="Products">
+          <h2>Products</h2>
+          <ul>
+            <li><a href="corrugated-cartons.html">Corrugated cartons</a></li>
+            <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+            <li><a href="products.html#pulp-moulded">Pulp moulded products</a></li>
+            <li><a href="printed-boxes.html">Printed boxes</a></li>
+            <li><a href="products.html#rigid-boxes">Rigid boxes</a></li>
+            <li><a href="products.html#cosmetics-boxes">Cosmetics boxes</a></li>
+            <li><a href="products.html#food-boxes">Food and pizza boxes</a></li>
+            <li><a href="paper-bags.html">Paper bags</a></li>
+            <li><a href="products.html#swing-tags">Swing tags</a></li>
+          </ul>
+        </nav>
         <nav aria-label="Footer">
           <h2>Pages</h2>
           <ul>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="printed-boxes.html">Printed boxes</a></li>
-            <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All products</a></li>
             <li><a href="export.html">Export</a></li>
             <li><a href="industries.html">Industries</a></li>
             <li><a href="about.html">About</a></li>
@@ -256,9 +298,7 @@
             <li><a href="tel:+919559993664">Phone: +91 95599 93664</a></li>
             <li><a href="https://wa.me/919559993664?text=Hello%20Gempack%20Enterprises%2C%20I%20would%20like%20a%20quote%20for%20packaging." target="_blank" rel="noopener">WhatsApp: +91 95599 93664</a></li>
           </ul>
-        </div>
-        <div>
-          <h2>Factory</h2>
+          <h2 class="footer-second">Factory</h2>
           <address>Plot No. 5A, 5B, 5C &amp; 5D, Gate No. 03, Nehru Bagh, Sahjani, Unnao, Uttar Pradesh, India</address>
         </div>
       </div>

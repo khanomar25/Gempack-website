@@ -9,16 +9,18 @@ To preview it on your computer, download the files and double-click `index.html`
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | Home page |
-| `products.html` | The eight products |
-| `printed-boxes.html` | Full guide to printed boxes: styles, printing, finishes, board, artwork |
-| `corrugated-boxes.html` | Full guide to corrugated boxes: styles, ply, flutes, paper, printing |
+| `products.html` | All products in three groups, with details of those that have no page of their own yet |
+| `corrugated-cartons.html` | Shipping cartons: styles, fruit boxes, ply, flutes, paper, printing |
+| `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
+| `printed-boxes.html` | Printed boxes: styles, printing, finishes, board, artwork |
+| `paper-bags.html` | Paper bags: handles, shapes, how to measure, paper weight |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
 | `about.html` | Story, plant, quality, team |
 | `quote.html` | Quote form and contact details |
 | `404.html` | Shown when someone opens a wrong address |
 | `css/styles.css` | All colours, fonts and layout |
-| `js/main.js` | Mobile menu, scroll effect, quote form |
+| `js/main.js` | Mobile menu, products menu, scroll effect, quote form |
 | `assets/images/` | Logo, photos and drawings |
 | `assets/icons/` | WhatsApp icon for phones |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
@@ -33,7 +35,7 @@ To preview it on your computer, download the files and double-click `index.html`
 
 To write the `&` sign in a page, type `&amp;`.
 
-**The header and footer are repeated in all nine HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
+**The header and footer are repeated in all eleven HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
 
 ## Placeholders you still need to fill
 

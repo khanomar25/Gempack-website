@@ -46,7 +46,36 @@
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-lines" aria-hidden="true"></span>Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul class="nav-links">
-          <li><a href="products.html">Products</a></li>
+          <li class="has-menu">
+            <a href="products.html">Products</a>
+            <button class="sub-button" type="button" aria-expanded="false" aria-controls="products-menu" aria-label="Show the list of products"></button>
+            <div class="sub-menu" id="products-menu">
+              <div>
+                <p>Ship and protect</p>
+                <ul>
+                  <li><a href="corrugated-cartons.html">Corrugated cartons</a></li>
+                  <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+                  <li><a href="products.html#pulp-moulded">Pulp moulded products</a></li>
+                </ul>
+              </div>
+              <div>
+                <p>Present and sell</p>
+                <ul>
+                  <li><a href="printed-boxes.html">Printed boxes</a></li>
+                  <li><a href="products.html#rigid-boxes">Rigid boxes</a></li>
+                  <li><a href="products.html#cosmetics-boxes">Cosmetics boxes</a></li>
+                  <li><a href="products.html#food-boxes">Food and pizza boxes</a></li>
+                </ul>
+              </div>
+              <div>
+                <p>Carry and label</p>
+                <ul>
+                  <li><a href="paper-bags.html">Paper bags</a></li>
+                  <li><a href="products.html#swing-tags">Swing tags</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
           <li><a href="export.html">Export</a></li>
           <li><a href="industries.html" aria-current="page">Industries</a></li>
           <li><a href="about.html">About</a></li>
@@ -75,10 +104,11 @@
           <div>
             <h3>What we supply for it</h3>
             <ul>
-              <li><a href="products.html#boxes">Boxes</a>: printed shoe boxes in your sizes</li>
-              <li><a href="products.html#corrugated-cartons">Corrugated cartons</a>: outer cartons for packed pairs</li>
+              <li><a href="corrugated-boxes.html">Corrugated boxes</a>: shoe boxes in your sizes, plain or printed</li>
+              <li><a href="products.html#pulp-moulded">Pulp moulded products</a>: shoe shapers that hold the toe in shape</li>
+              <li><a href="corrugated-cartons.html">Corrugated cartons</a>: outer cartons for packed pairs</li>
               <li><a href="products.html#swing-tags">Swing tags</a>: tags for price, size and style</li>
-              <li><a href="products.html#paper-bags">Paper bags</a>: carry bags for the shop</li>
+              <li><a href="paper-bags.html">Paper bags</a>: carry bags for the shop</li>
             </ul>
           </div>
           <img class="pic pic-4x3" src="assets/images/boxes.jpg" alt="A mailer box with a floral print inside the lid, a tall box with a tuck flap and a small drawer box" width="1400" height="1400" loading="lazy">
@@ -93,9 +123,9 @@
             <h3>What we supply for it</h3>
             <ul>
               <li><a href="products.html#rigid-boxes">Rigid boxes</a>: sturdy presentation boxes</li>
-              <li><a href="products.html#boxes">Boxes</a>: printed boxes for everyday lines</li>
+              <li><a href="printed-boxes.html">Printed boxes</a>: printed boxes for everyday lines</li>
               <li><a href="products.html#swing-tags">Swing tags</a>: tags for brand and care details</li>
-              <li><a href="products.html#corrugated-cartons">Corrugated cartons</a>: outer cartons for shipping</li>
+              <li><a href="corrugated-cartons.html">Corrugated cartons</a>: outer cartons for shipping</li>
             </ul>
           </div>
           <img class="pic pic-4x3" src="assets/images/rigid-boxes.jpg" alt="Three rigid boxes: one with double doors, one with a magnetic flap and one with a drawer" width="1400" height="1400" loading="lazy">
@@ -110,9 +140,9 @@
             <h3>What we supply for it</h3>
             <ul>
               <li><a href="products.html#rigid-boxes">Rigid boxes</a>: belt boxes and gift sets</li>
-              <li><a href="products.html#corrugated-cartons">Corrugated cartons</a>: cartons sized for bulky bags</li>
+              <li><a href="corrugated-cartons.html">Corrugated cartons</a>: cartons sized for bulky bags</li>
               <li><a href="products.html#swing-tags">Swing tags</a>: tags for retail display</li>
-              <li><a href="products.html#paper-bags">Paper bags</a>: carry bags for the shop</li>
+              <li><a href="paper-bags.html">Paper bags</a>: carry bags for the shop</li>
             </ul>
           </div>
           <img class="pic pic-4x3" src="assets/images/handbag-boxes.jpg" alt="A navy handbag box with gold foil and gold rope handles, beside a smaller floral one" width="1400" height="1400" loading="lazy">
@@ -127,9 +157,9 @@
             <h3>What we supply for it</h3>
             <ul>
               <li><a href="products.html#swing-tags">Swing tags</a>: tags for price, size and care</li>
-              <li><a href="products.html#boxes">Boxes</a>: printed garment boxes</li>
-              <li><a href="products.html#paper-bags">Paper bags</a>: carry bags for the shop</li>
-              <li><a href="products.html#corrugated-cartons">Corrugated cartons</a>: outer cartons for shipping</li>
+              <li><a href="printed-boxes.html">Printed boxes</a>: printed garment boxes</li>
+              <li><a href="paper-bags.html">Paper bags</a>: carry bags for the shop</li>
+              <li><a href="corrugated-cartons.html">Corrugated cartons</a>: outer cartons for shipping</li>
             </ul>
           </div>
           <img class="pic pic-4x3" src="assets/images/swing-tags.jpg" alt="Three swing tags with cord: white, dark green and embossed brown" width="1400" height="1400" loading="lazy">
@@ -145,8 +175,9 @@
             <ul>
               <li><a href="products.html#food-boxes">Food boxes</a>: takeaway, bakery and sweet boxes</li>
               <li><a href="products.html#pizza-boxes">Pizza boxes</a>: made to your pizza sizes</li>
-              <li><a href="products.html#paper-bags">Paper bags</a>: bags for takeaway orders</li>
-              <li><a href="products.html#corrugated-cartons">Corrugated cartons</a>: outer cartons for packed food, and boxes for fruit</li>
+              <li><a href="paper-bags.html">Paper bags</a>: bags for takeaway orders</li>
+              <li><a href="products.html#pulp-moulded">Pulp moulded products</a>: egg trays, egg cartons and cup carriers</li>
+              <li><a href="corrugated-cartons.html">Corrugated cartons</a>: outer cartons for packed food, and boxes for fruit</li>
             </ul>
           </div>
           <img class="pic pic-4x3" src="assets/images/food-boxes.jpg" alt="Two brown takeaway boxes and a flat printed sweet box" width="1400" height="1400" loading="lazy">
@@ -172,14 +203,27 @@
       <div class="footer-grid">
         <div>
           <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Gempack Enterprises, home" width="185" height="56" loading="lazy"></a>
-          <p>Gempack Enterprises makes boxes, cartons, paper bags and swing tags in Unnao, India. In business since 1998.</p>
+          <p>Gempack Enterprises makes cartons, boxes, paper bags, swing tags and pulp moulded products in Unnao, India. In business since 1998.</p>
         </div>
+        <nav aria-label="Products">
+          <h2>Products</h2>
+          <ul>
+            <li><a href="corrugated-cartons.html">Corrugated cartons</a></li>
+            <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+            <li><a href="products.html#pulp-moulded">Pulp moulded products</a></li>
+            <li><a href="printed-boxes.html">Printed boxes</a></li>
+            <li><a href="products.html#rigid-boxes">Rigid boxes</a></li>
+            <li><a href="products.html#cosmetics-boxes">Cosmetics boxes</a></li>
+            <li><a href="products.html#food-boxes">Food and pizza boxes</a></li>
+            <li><a href="paper-bags.html">Paper bags</a></li>
+            <li><a href="products.html#swing-tags">Swing tags</a></li>
+          </ul>
+        </nav>
         <nav aria-label="Footer">
           <h2>Pages</h2>
           <ul>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="printed-boxes.html">Printed boxes</a></li>
-            <li><a href="corrugated-boxes.html">Corrugated boxes</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All products</a></li>
             <li><a href="export.html">Export</a></li>
             <li><a href="industries.html">Industries</a></li>
             <li><a href="about.html">About</a></li>
@@ -193,9 +237,7 @@
             <li><a href="tel:+919559993664">Phone: +91 95599 93664</a></li>
             <li><a href="https://wa.me/919559993664?text=Hello%20Gempack%20Enterprises%2C%20I%20would%20like%20a%20quote%20for%20packaging." target="_blank" rel="noopener">WhatsApp: +91 95599 93664</a></li>
           </ul>
-        </div>
-        <div>
-          <h2>Factory</h2>
+          <h2 class="footer-second">Factory</h2>
           <address>Plot No. 5A, 5B, 5C &amp; 5D, Gate No. 03, Nehru Bagh, Sahjani, Unnao, Uttar Pradesh, India</address>
         </div>
       </div>

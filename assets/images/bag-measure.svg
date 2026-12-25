@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="520" viewBox="0 0 560 520">
+<g fill="none" stroke="#12352A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M196 132C190 30 306 30 302 132" stroke="#A9D4BC" stroke-width="7"/>
+<path d="M90 150H340V440H90Z" fill="#F5FAF7"/>
+<path d="M340 150L450 98V388L340 440Z" fill="#E4F3EA"/>
+<path d="M90 150L200 98H450"/>
+<path d="M395.0 124.0V350L340 440M395.0 350L450 388" stroke="#A9D4BC" stroke-dasharray="6 6"/>
+<path d="M162 188C156 62 274 62 268 188" stroke="#2E7D5B" stroke-width="7"/>
+</g>
+<path d="M90 468L340 468M101.0 474.0L90 468L101.0 462.0M329.0 474.0L340 468L329.0 462.0" fill="none" stroke="#2E7D5B" stroke-width="2"/><path d="M354 466L464 414M366.5 466.7L354 466L361.4 455.9M456.6 424.1L464 414L451.5 413.3" fill="none" stroke="#2E7D5B" stroke-width="2"/><path d="M60 150L60 440M54.0 161.0L60 150L66.0 161.0M54.0 429.0L60 440L66.0 429.0" fill="none" stroke="#2E7D5B" stroke-width="2"/>
+<g transform="translate(215.0 468)"><circle r="21" fill="#E4F3EA"/><path d="M-8 10L0 -10L8 10M-5 3H5" fill="none" stroke="#12352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(417.0 448.0)"><circle r="21" fill="#E4F3EA"/><path d="M-6 -10V10H2A5.5 5.5 0 0 0 2 -1H-6M-6 -10H1A4.5 4.5 0 0 1 1 -1" fill="none" stroke="#12352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(60 295.0)"><circle r="21" fill="#E4F3EA"/><path d="M8 -6A10 10 0 1 0 8 6" fill="none" stroke="#12352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
