@@ -10,6 +10,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | --- | --- |
 | `index.html` | Home page |
 | `products.html` | The eight products |
+| `corrugated-boxes.html` | Full guide to corrugated boxes: styles, ply, flutes, paper, printing |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
 | `about.html` | Story, plant, quality, team |
@@ -48,6 +49,7 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 | Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags |
 | Products | Hole and string options for swing tags |
 | Products | The number of colours and artwork file types |
+| Corrugated boxes | Which flutes you run, the GSM and BF range, and whether joints are stitched or glued |
 | Export | The port for FOB orders |
 | Export | Which export documents you provide as standard |
 | Export | Your standard packing for sea freight |

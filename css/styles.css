@@ -499,6 +499,49 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 .drawing { padding: var(--space-4); border-radius: var(--radius); background: var(--mint); }
 .drawing img { width: 100%; max-width: 440px; height: auto; margin-inline: auto; }
 
+/* Corrugated boxes page */
+.crumbs { margin-bottom: var(--space-3); font-size: 1rem; }
+.crumbs a { color: var(--green); }
+.guide-link { margin-top: var(--space-2); }
+.page-head-split .container { display: grid; gap: var(--space-5); }
+@media (min-width: 900px) { .page-head-split .container { grid-template-columns: 1fr 1fr; align-items: center; } }
+.section-first, .section-first.section { padding-top: var(--space-6); }
+
+.good-for { margin-top: var(--space-1); }
+.good-for strong { color: var(--forest); font-weight: 500; }
+
+.plies { display: grid; gap: var(--space-5) var(--space-4); }
+.plies li { padding-top: var(--space-3); border-top: 1px solid var(--forest); }
+.plies img { width: 100%; height: auto; margin-bottom: var(--space-3); }
+.plies h3 span { margin-left: 6px; color: var(--slate); font-weight: 400; }
+.plies p { max-width: 44ch; font-size: 1rem; }
+@media (min-width: 900px) { .plies { grid-template-columns: repeat(3, 1fr); } }
+
+.flutes { width: 100%; border-collapse: collapse; text-align: left; }
+.flutes th { color: var(--forest); font-weight: 500; }
+.flutes tbody th { font: 400 1.375rem/1.35 var(--font-heading); letter-spacing: -0.02em; white-space: nowrap; }
+.flute { width: 100%; max-width: 320px; height: auto; }
+.table-note { max-width: 72ch; margin-top: var(--space-3); font-size: 1rem; }
+@media (max-width: 899px) {
+  .flutes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .flutes, .flutes tbody, .flutes tr, .flutes th, .flutes td { display: block; }
+  .flutes tr { padding-block: var(--space-3); border-top: var(--line); }
+  .flutes tbody tr:last-child { border-bottom: var(--line); }
+  .flutes td { margin-top: var(--space-1); }
+  .flutes td[data-label]::before { content: attr(data-label) ": "; color: var(--forest); font-weight: 500; }
+}
+@media (min-width: 900px) {
+  .flutes th, .flutes td { padding: 20px var(--space-3) 20px 0; border-bottom: var(--line); font-size: 1rem; vertical-align: middle; }
+  .flutes thead th { padding-block: 12px; border-bottom: 1px solid var(--forest); }
+  .flutes td:nth-child(2) { width: 27%; }
+  .flutes td:nth-child(3) { white-space: nowrap; }
+}
+
+.spec-columns { display: grid; gap: 0 var(--space-6); }
+.spec-columns .specs { margin: 0; }
+@media (max-width: 899px) { .spec-columns .specs + .specs > div:first-child { border-top: 0; } }
+@media (min-width: 900px) { .spec-columns { grid-template-columns: 1fr 1fr; align-items: start; } }
+
 /* 8. Quote form --------------------------------------------------------------- */
 .quote-layout { display: grid; gap: var(--space-6); align-items: start; }
 .quote-panel h2, .contact-panel h2 { font-size: 1.75rem; }

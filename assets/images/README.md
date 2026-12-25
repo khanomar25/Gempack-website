@@ -26,6 +26,15 @@ These are illustrations made for this website. Upload a real photo with the same
 | `finish-hd-print.jpg` | HD print, on tuck flap boxes | Home, Products | 1400 x 1050 |
 | `finish-matt-lamination.jpg` | Matt lamination, on a mailer box | Home, Products | 1400 x 1050 |
 | `finish-gloss-lamination.jpg` | Gloss lamination, on pillow boxes | Home, Products | 1400 x 1050 |
+| `style-regular.jpg` | Regular cartons | Corrugated boxes | 1200 x 900 |
+| `style-overlap.jpg` | Full overlap carton | Corrugated boxes | 1200 x 900 |
+| `style-lid-base.jpg` | Lid and base carton | Corrugated boxes | 1200 x 900 |
+| `style-mailer.jpg` | Mailer box | Corrugated boxes | 1200 x 900 |
+| `style-pizza.jpg` | Pizza boxes | Corrugated boxes | 1200 x 900 |
+| `style-tray.jpg` | Trays | Corrugated boxes | 1200 x 900 |
+| `style-handle.jpg` | Box with hand holes | Corrugated boxes | 1200 x 900 |
+| `style-dividers.jpg` | Box with dividers | Corrugated boxes | 1200 x 900 |
+| `style-sheets.jpg` | Corrugated sheets | Corrugated boxes | 1200 x 900 |
 | `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home, Export | 2200 x 1200 |
 
 ## Photos to take
@@ -43,4 +52,4 @@ Use your own photos only. **Never show a client's name, logo or printed box**, i
 
 ## Other files
 
-`logo.svg` (header and footer), `logo-badge.svg` (round logo alone, on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `carton-drawing.svg`, `container-20ft.svg` and `container-40ft.svg` (drawings).
+`logo.svg` (header and footer), `logo-badge.svg` (round logo alone, on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `flute-a.svg` to `flute-f.svg` and `ply-3.svg`, `ply-5.svg`, `ply-7.svg` (drawings on the Corrugated boxes page), `carton-drawing.svg`, `container-20ft.svg` and `container-40ft.svg` (drawings).
