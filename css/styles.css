@@ -496,8 +496,6 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 .timeline { display: grid; gap: var(--space-4); }
 .timeline li { padding-top: var(--space-2); border-top: 1px solid var(--forest); }
 .timeline strong { display: block; margin-bottom: 4px; color: var(--forest); font: 300 clamp(2rem, 1.5rem + 1.8vw, 3rem)/1.15 var(--font-heading); letter-spacing: -0.035em; }
-.drawing { padding: var(--space-4); border-radius: var(--radius); background: var(--mint); }
-.drawing img { width: 100%; max-width: 440px; height: auto; margin-inline: auto; }
 
 /* Corrugated boxes page */
 .crumbs { margin-bottom: var(--space-3); font-size: 1rem; }
@@ -509,6 +507,8 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 
 .good-for { margin-top: var(--space-1); }
 .good-for strong { color: var(--forest); font-weight: 500; }
+
+@media (min-width: 900px) { .points-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 var(--space-4); } .points-grid > li:last-child { border-bottom: 0; } }
 
 .plies { display: grid; gap: var(--space-5) var(--space-4); }
 .plies li { padding-top: var(--space-3); border-top: 1px solid var(--forest); }

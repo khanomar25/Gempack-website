@@ -10,6 +10,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | --- | --- |
 | `index.html` | Home page |
 | `products.html` | The eight products |
+| `printed-boxes.html` | Full guide to printed boxes: styles, printing, finishes, board, artwork |
 | `corrugated-boxes.html` | Full guide to corrugated boxes: styles, ply, flutes, paper, printing |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
@@ -46,15 +47,12 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| Products | Board or paper types for boxes, cosmetics boxes, swing tags and paper bags |
-| Products | Hole and string options for swing tags |
-| Products | The number of colours and artwork file types |
-| Corrugated boxes | Which flutes you run, the GSM and BF range, and whether joints are stitched or glued |
+| Products | Board types and thickness for boxes, cosmetics boxes and swing tags, and paper weights and handles for paper bags |
+| Printed boxes | Board types and thickness |
 | Export | The port for FOB orders |
 | Export | Which export documents you provide as standard |
 | Export | Your standard packing for sea freight |
 | About | A photo of the plant |
-| About | What you check at each stage of quality control |
 | About | Team names, roles and a short line about each person |
 | Quote | The Formspree ID (see below) |
 
