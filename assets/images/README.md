@@ -19,6 +19,7 @@ These are illustrations made for this website. Upload a real photo with the same
 | `pulp-shaper.jpg` | Shoe shapers in a shoe box | Pulp moulded products | 1200 x 900 |
 | `pulp-fitted.jpg` | Fitted tray | Pulp moulded products | 1200 x 900 |
 | `pulp-box.jpg` | Box with a lid | Pulp moulded products | 1200 x 900 |
+| `pulp-logo.jpg` | Close view of a logo pressed into moulded pulp | Pulp moulded products | 1800 x 1000 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
 | `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
 | `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
