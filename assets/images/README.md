@@ -8,7 +8,11 @@ These are illustrations made for this website. Upload a real photo with the same
 | --- | --- | --- | --- |
 | `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Corrugated cartons, Paper bags | 1400 x 1400 |
 | `corrugated-cartons.jpg` | Cartons and board | Home, Products, Corrugated boxes | 1400 x 1400 |
-| `rigid-boxes.jpg` | Double door, magnetic flap and drawer boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `rigid-boxes.jpg` | Double door, magnetic flap, and lid and base boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `rigid-magnetic.jpg` | Magnetic flap box | Rigid boxes | 1200 x 900 |
+| `rigid-lid-base.jpg` | Lid and base box | Rigid boxes | 1200 x 900 |
+| `rigid-doors.jpg` | Double door box | Rigid boxes | 1200 x 900 |
+| `rigid-handbag.jpg` | Handbag boxes with rope handles | Rigid boxes | 1200 x 900 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
 | `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
 | `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |

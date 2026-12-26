@@ -496,6 +496,7 @@ html:not(.motion) .caption-extra { display: none; }
   .looks { grid-template-columns: repeat(3, 1fr); gap: var(--space-5) 20px; }
   .looks h3 { font-size: 1.375rem; }
   .looks p { font-size: 1.0625rem; }
+  .looks-2 { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 899px) {
   .looks li:nth-child(odd):last-child { grid-column: span 2; }

@@ -13,6 +13,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | `corrugated-cartons.html` | Shipping cartons: styles, ply, fruit boxes, key facts, questions |
 | `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
 | `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
+| `rigid-boxes.html` | Rigid boxes: four styles, key facts, questions |
 | `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
@@ -75,6 +76,7 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 | `board` | A sheet of 7 ply board comes apart in layers | Home, Corrugated cartons |
 | `mailer` | A mailer box opens | Corrugated boxes |
 | `drawer` | A drawer box slides open | Printed boxes |
+| `magnet` | A magnetic lid opens | Rigid boxes |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
