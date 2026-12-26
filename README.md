@@ -84,7 +84,7 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 | `press` | A flat sheet is pressed into an egg tray | Pulp moulded products |
 | `cream` | A cream box opens and the jar rises out | Cosmetics boxes |
 | `burger` | A burger box opens and a burger stacks up inside | Food packaging |
-| `tags` | One swing tag fans out into five | Swing tags |
+| `tags` | Swing tags fall and land flat, seen from above | Swing tags |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
