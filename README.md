@@ -15,11 +15,12 @@ To preview it on your computer, download the files and double-click `index.html`
 | `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
 | `rigid-boxes.html` | Rigid boxes: four styles, key facts, questions |
 | `cosmetics-boxes.html` | Cosmetics boxes: perfume, creams, tubes and serums, styles, finishes, questions |
+| `food-packaging.html` | Food packaging: burgers, pizza, takeaway, cakes, sweets, fruit, drinks, questions |
 | `pulp-moulded.html` | Pulp moulded products: the range, your own shape, key facts, questions |
 | `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
-| `about.html` | Numbers, history, quality, plant, team |
+| `about.html` | Numbers, history, quality, plant, owner |
 | `quote.html` | Quote form and contact details |
 | `404.html` | Shown when someone opens a wrong address |
 | `css/styles.css` | All colours, fonts and layout |
@@ -46,15 +47,15 @@ To write the `&` sign in a page, type `&amp;`.
 Placeholders show on the site in a dashed box with [square brackets]. In the files they look like this:
 
 ```html
-<span class="placeholder">[names, roles and a short line about each team member]</span>
+<span class="placeholder">[her name and role]</span>
 ```
 
 Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| About | A photo of the plant |
-| About | Team names, roles and a short line about each person |
+| About | A drone photo of the plant |
+| About | The owner's photo, name, role and a few short lines about her |
 
 ## How to change pictures
 
@@ -64,7 +65,7 @@ The product pictures are computer-made illustrations created for this website, w
 
 If your new photo shows something different, also update its description: search the HTML files for the file name and edit the words inside `alt="..."`.
 
-**To add the photo of your plant:** upload it as `assets/images/plant.jpg`. Then open `about.html`, search for `PHOTO:` and follow the note there.
+**To add the photo of your plant:** upload it as `assets/images/plant.jpg`. Then open `about.html`, search for `PHOTO:` and follow the note there. The owner's photo works the same way: save it as `owner.jpg`.
 
 Once every picture is a real photo of your own work, remove the words "Product pictures are illustrations." from the footer of each page.
 
@@ -81,6 +82,7 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 | `magnet` | A magnetic lid opens | Rigid boxes |
 | `press` | A flat sheet is pressed into an egg tray | Pulp moulded products |
 | `cream` | A cream box opens and the jar rises out | Cosmetics boxes |
+| `burger` | A burger box opens and a burger stacks up inside | Food packaging |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.

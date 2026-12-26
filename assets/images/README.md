@@ -24,8 +24,13 @@ These are illustrations made for this website. Upload a real photo with the same
 | `pulp-box.jpg` | Box with a lid | Pulp moulded products | 1200 x 900 |
 | `pulp-logo.jpg` | Close view of a logo pressed into moulded pulp | Pulp moulded products | 1800 x 1000 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
-| `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
-| `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
+| `food-boxes.jpg` | A burger box, a fries box and pizza boxes | Home, Products, Industries | 1400 x 1400 |
+| `food-burger.jpg` | Burger boxes | Food packaging | 1200 x 900 |
+| `food-takeaway.jpg` | Takeaway boxes | Food packaging | 1200 x 900 |
+| `food-pizza.jpg` | Pizza boxes | Food packaging | 1200 x 900 |
+| `food-fries.jpg` | Boxes of fries | Food packaging | 1200 x 900 |
+| `food-cake.jpg` | Cake box | Food packaging | 1200 x 900 |
+| `food-sweets.jpg` | Box of sweets | Food packaging | 1200 x 900 |
 | `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
 | `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
@@ -69,8 +74,9 @@ These are illustrations made for this website. Upload a real photo with the same
 
 ## Photos to take
 
-1. **The plant.** A wide view inside, clean and well lit. Save it as `plant.jpg`. This is the only empty picture on the site.
-2. **Your own products.** One good photo for each file above, starting with the products you most want to export. Real photos build more trust with buyers than illustrations.
+1. **The plant.** A wide drone view, clear and bright, about 2200 x 1200. Save it as `plant.jpg`.
+2. **The owner.** An upright portrait, about 1000 x 1250. Save it as `owner.jpg`.
+3. **Your own products.** One good photo for each file above, starting with the products you most want to export. Real photos build more trust with buyers than illustrations.
 
 Use your own photos only. **Never show a client's name, logo or printed box**, including in the background.
 

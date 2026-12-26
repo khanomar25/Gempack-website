@@ -596,6 +596,8 @@ html:not(.motion) .caption-extra { display: none; }
 .wide-pic { aspect-ratio: 11 / 6; border-radius: calc(var(--radius) * 1.4); }
 @media (max-width: 699px) { .wide-pic { aspect-ratio: 4 / 3; object-position: 78% center; } }
 #logo .wide-pic { margin-top: var(--space-4); object-position: center; }
+.photo-needed.wide-pic { margin-top: var(--space-4); }
+.owner-pic { aspect-ratio: 4 / 5; width: 100%; max-width: 440px; margin-inline: auto; }
 .containers { display: flex; flex-wrap: wrap; justify-content: center; align-items: end; gap: var(--space-4) var(--space-6); margin-bottom: var(--space-4); }
 .containers figcaption { margin-top: 12px; color: var(--forest); font: 500 1.375rem/1.3 var(--font-heading); text-align: center; }
 
