@@ -396,7 +396,7 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 .motion .caption-right { bottom: 28px; font-size: 1.25rem; }
 .caption-right .button { display: table; margin: 14px auto 0; }
 .motion .stage-hero .film { height: 421px; transform: translate(-50%, calc(8% - 36% * var(--p, 0))); }
-@media (max-width: 899px) { .motion .stage-hero .button-outline { display: none; } .motion .stage-product .film { height: calc(100% - 236px); } .motion .film[data-turn] { bottom: 32px; height: calc(100% - 268px); } }
+@media (max-width: 899px) { .motion .stage-hero .button-outline { display: none; } .motion .stage-product .film { height: calc(100% - 236px); } .motion .film[data-turn] { bottom: 32px; height: calc(100% - 268px); } .motion .film[data-film="press"] { height: calc(100% - 284px); } }
 @media (max-height: 639px) and (max-width: 899px) { .motion .stage-hero .caption-top .lead { display: none; } }
 .motion .stage-board .film { height: 80%; }
 
