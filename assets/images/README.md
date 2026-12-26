@@ -32,6 +32,10 @@ These are illustrations made for this website. Upload a real photo with the same
 | `food-cake.jpg` | Cake box | Food packaging | 1200 x 900 |
 | `food-sweets.jpg` | Box of sweets | Food packaging | 1200 x 900 |
 | `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
+| `tag-classic.jpg` | Square and cut-corner tags | Swing tags | 1200 x 900 |
+| `tag-round.jpg` | Round and arched tags | Swing tags | 1200 x 900 |
+| `tag-own.jpg` | Tags in your own shape | Swing tags | 1200 x 900 |
+| `tag-sides.jpg` | Front and back of a tag | Swing tags | 1800 x 1000 |
 | `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |

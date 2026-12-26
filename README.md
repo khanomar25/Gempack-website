@@ -9,7 +9,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | Home page |
-| `products.html` | All products in three groups, with details of those that have no page of their own yet |
+| `products.html` | All products in three groups, each linking to its own page, and the finishes |
 | `corrugated-cartons.html` | Shipping cartons: styles, ply, fruit boxes, key facts, questions |
 | `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
 | `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
@@ -18,6 +18,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | `food-packaging.html` | Food packaging: burgers, pizza, takeaway, cakes, sweets, fruit, drinks, questions |
 | `pulp-moulded.html` | Pulp moulded products: the range, your own shape, key facts, questions |
 | `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
+| `swing-tags.html` | Swing tags: shapes, both sides, finishes, key facts, questions |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
 | `about.html` | Numbers, history, quality, plant, owner |
@@ -83,6 +84,7 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 | `press` | A flat sheet is pressed into an egg tray | Pulp moulded products |
 | `cream` | A cream box opens and the jar rises out | Cosmetics boxes |
 | `burger` | A burger box opens and a burger stacks up inside | Food packaging |
+| `tags` | One swing tag fans out into five | Swing tags |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
