@@ -76,15 +76,15 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 
 | Folder | What moves | Page |
 | --- | --- | --- |
-| `hero` | A carton opens and products rise out | Home |
-| `board` | A sheet of 7 ply board comes apart in layers | Home, Corrugated cartons |
-| `mailer` | A mailer box opens | Corrugated boxes |
+| `hero` | A carton opens and products drop in | Home |
+| `board` | Sheets fall and stack up into 7 ply board | Home, Corrugated cartons |
+| `mailer` | A mailer box opens to show the products inside | Corrugated boxes |
 | `drawer` | A drawer box slides open | Printed boxes |
 | `magnet` | A magnetic lid opens | Rigid boxes |
-| `press` | A flat sheet is pressed into an egg tray | Pulp moulded products |
-| `cream` | A cream box opens and the jar rises out | Cosmetics boxes |
-| `burger` | A burger box opens and a burger stacks up inside | Food packaging |
-| `tags` | Swing tags fall and land flat, seen from above | Swing tags |
+| `press` | Eggs drop into an egg tray until it is full | Pulp moulded products |
+| `cream` | A cream box opens to show the jar inside | Cosmetics boxes |
+| `burger` | A burger box opens and the burger drops in, layer by layer | Food packaging |
+| `tags` | Swing tags drop onto a table and land flat, seen from above | Swing tags |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
