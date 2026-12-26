@@ -13,6 +13,12 @@ These are illustrations made for this website. Upload a real photo with the same
 | `rigid-lid-base.jpg` | Lid and base box | Rigid boxes | 1200 x 900 |
 | `rigid-doors.jpg` | Double door box | Rigid boxes | 1200 x 900 |
 | `rigid-handbag.jpg` | Handbag boxes with rope handles | Rigid boxes | 1200 x 900 |
+| `pulp-egg-tray.jpg` | Egg tray | Pulp moulded products | 1200 x 900 |
+| `pulp-egg-carton.jpg` | Egg carton | Pulp moulded products | 1200 x 900 |
+| `pulp-carrier.jpg` | Cup carrier with cups | Pulp moulded products | 1200 x 900 |
+| `pulp-shaper.jpg` | Shoe shapers in a shoe box | Pulp moulded products | 1200 x 900 |
+| `pulp-fitted.jpg` | Fitted tray | Pulp moulded products | 1200 x 900 |
+| `pulp-box.jpg` | Box with a lid | Pulp moulded products | 1200 x 900 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
 | `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
 | `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |

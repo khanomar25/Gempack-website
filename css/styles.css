@@ -413,8 +413,8 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 @media (min-width: 900px) {
   .motion .stage-product .film { left: auto; right: 0; bottom: 0; width: 60%; height: 100%; transform: none; }
   .motion .stage-product .caption { inset: 0 auto 0 max(var(--space-3), calc(50vw - 600px)); display: flex; flex-direction: column; justify-content: center; width: 40%; max-width: 520px; text-align: left; }
-  .stage-product .caption .lead { margin-inline: 0; }
-  .stage-product .caption h1 { margin-inline: 0; }
+  .motion .stage-product .caption .lead { margin-inline: 0; }
+  .motion .stage-product .caption h1 { margin-inline: 0; }
   .motion .stage-product .button-row { justify-content: flex-start; }
 }
 
