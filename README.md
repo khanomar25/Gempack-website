@@ -14,6 +14,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
 | `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
 | `rigid-boxes.html` | Rigid boxes: four styles, key facts, questions |
+| `cosmetics-boxes.html` | Cosmetics boxes: perfume, creams, tubes and serums, styles, finishes, questions |
 | `pulp-moulded.html` | Pulp moulded products: the range, your own shape, key facts, questions |
 | `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
 | `export.html` | Export terms and FAQ |
@@ -79,6 +80,7 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 | `drawer` | A drawer box slides open | Printed boxes |
 | `magnet` | A magnetic lid opens | Rigid boxes |
 | `press` | A flat sheet is pressed into an egg tray | Pulp moulded products |
+| `cream` | A cream box opens and the jar rises out | Cosmetics boxes |
 | `bag` | A paper bag turns. You can also drag it. | Paper bags |
 
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.

@@ -9,6 +9,9 @@ These are illustrations made for this website. Upload a real photo with the same
 | `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Corrugated cartons, Paper bags | 1400 x 1400 |
 | `corrugated-cartons.jpg` | Cartons and board | Home, Products, Corrugated boxes | 1400 x 1400 |
 | `rigid-boxes.jpg` | Double door, magnetic flap, and lid and base boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `cosmetics-perfume.jpg` | Perfume boxes and a bottle | Cosmetics boxes | 1200 x 900 |
+| `cosmetics-cream.jpg` | Cream boxes and jars | Cosmetics boxes | 1200 x 900 |
+| `cosmetics-serum.jpg` | Boxes with a serum bottle and a tube | Cosmetics boxes | 1200 x 900 |
 | `rigid-magnetic.jpg` | Magnetic flap box | Rigid boxes | 1200 x 900 |
 | `rigid-lid-base.jpg` | Lid and base box | Rigid boxes | 1200 x 900 |
 | `rigid-doors.jpg` | Double door box | Rigid boxes | 1200 x 900 |
@@ -25,8 +28,6 @@ These are illustrations made for this website. Upload a real photo with the same
 | `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
 | `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
 | `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
-| `perfume-boxes.jpg` | Perfume boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
-| `cream-boxes.jpg` | Cream boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |
 | `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products, Printed boxes | 1400 x 1050 |
