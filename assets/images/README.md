@@ -1,33 +1,77 @@
-# Photos to take
+# Pictures
 
-Use your own photos only. Show plain or Gempack-branded packaging. **Never show a client's name, logo or printed box**, including in the background.
+## In use now
 
-| Save as | What to photograph | Used on |
-| --- | --- | --- |
-| `hero.jpg` | A tidy group of your boxes, cartons and a paper bag. Square. | Home, top |
-| `plant.jpg` | A wide view inside the plant, clean and well lit | Home and About |
-| `boxes.jpg` | Boxes, one open and one closed | Products |
-| `corrugated-cartons.jpg` | Cartons, with the ply visible on one edge | Products |
-| `rigid-boxes.jpg` | A rigid box | Products |
-| `cosmetics-boxes.jpg` | Two or three small cosmetics boxes | Products |
-| `food-boxes.jpg` | Food boxes, one open | Products |
-| `pizza-boxes.jpg` | A pizza box, open and closed | Products |
-| `swing-tags.jpg` | A few swing tags laid flat | Products |
-| `paper-bags.jpg` | One or two standing paper bags | Products |
-| `packed-cartons.jpg` | Packed cartons, stacked and ready for dispatch | Export |
-| `quality-check.jpg` | Someone measuring or checking a box | About |
-| `team.jpg` | The team, with everyone's permission | About |
+These are illustrations made for this website. Upload a real photo with the same file name to replace one. The moving pictures are in `assets/film/`: see the main README.
+
+| File | What it shows | Used on | Best size |
+| --- | --- | --- | --- |
+| `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Corrugated cartons, Paper bags | 1400 x 1400 |
+| `corrugated-cartons.jpg` | Cartons and board | Home, Products, Corrugated boxes | 1400 x 1400 |
+| `rigid-boxes.jpg` | Double door, magnetic flap, and lid and base boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `rigid-magnetic.jpg` | Magnetic flap box | Rigid boxes | 1200 x 900 |
+| `rigid-lid-base.jpg` | Lid and base box | Rigid boxes | 1200 x 900 |
+| `rigid-doors.jpg` | Double door box | Rigid boxes | 1200 x 900 |
+| `rigid-handbag.jpg` | Handbag boxes with rope handles | Rigid boxes | 1200 x 900 |
+| `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
+| `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
+| `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
+| `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
+| `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
+| `perfume-boxes.jpg` | Perfume boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
+| `cream-boxes.jpg` | Cream boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
+| `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
+| `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |
+| `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-uv.jpg` | UV print, on a drawer box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-embossing.jpg` | Embossing, on a lid and base box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-hd-print.jpg` | HD print, on tuck flap boxes | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-matt-lamination.jpg` | Matt lamination, on a mailer box | Home, Products, Printed boxes | 1400 x 1050 |
+| `finish-gloss-lamination.jpg` | Gloss lamination, on pillow boxes | Home, Products, Printed boxes | 1400 x 1050 |
+| `style-regular.jpg` | Regular cartons | Corrugated cartons | 1200 x 900 |
+| `style-overlap.jpg` | Full overlap carton | Corrugated cartons | 1200 x 900 |
+| `style-lid-base.jpg` | Lid and base carton | Corrugated cartons | 1200 x 900 |
+| `style-mailer.jpg` | Mailer box | Corrugated boxes | 1200 x 900 |
+| `style-pizza.jpg` | Pizza boxes | Corrugated boxes | 1200 x 900 |
+| `style-tray.jpg` | Trays | Corrugated boxes | 1200 x 900 |
+| `style-handle.jpg` | Box with hand holes | Corrugated cartons | 1200 x 900 |
+| `style-dividers.jpg` | Box with dividers | Corrugated cartons | 1200 x 900 |
+| `style-sheets.jpg` | Corrugated sheets | Corrugated cartons | 1200 x 900 |
+| `style-fruit.jpg` | Box for fruit | Corrugated cartons | 1200 x 900 |
+| `printed-tuck.jpg` | Tuck flap boxes | Printed boxes | 1200 x 900 |
+| `printed-lid-base.jpg` | Lid and base box | Printed boxes | 1200 x 900 |
+| `printed-mailer.jpg` | Mailer box | Printed boxes | 1200 x 900 |
+| `printed-drawer.jpg` | Drawer box | Printed boxes | 1200 x 900 |
+| `printed-sleeve.jpg` | Box with a sleeve | Printed boxes | 1200 x 900 |
+| `printed-window.jpg` | Open window box | Printed boxes | 1200 x 900 |
+| `printed-pillow.jpg` | Pillow boxes | Printed boxes | 1200 x 900 |
+| `printed-carry.jpg` | Carry box | Printed boxes | 1200 x 900 |
+| `printed-display.jpg` | Counter display box | Printed boxes | 1200 x 900 |
+| `corrugated-boxes.jpg` | Group of corrugated boxes | Home, Products, Corrugated cartons | 1400 x 1400 |
+| `pulp-moulded.jpg` | Group of pulp moulded products | Home, Products, Corrugated cartons, Corrugated boxes | 1400 x 1400 |
+| `style-shoe.jpg` | Shoe boxes | Corrugated boxes, Industries | 1200 x 900 |
+| `style-display.jpg` | Shelf display box | Corrugated boxes | 1200 x 900 |
+| `bag-rope.jpg` | Rope handle bags | Paper bags | 1200 x 900 |
+| `bag-ribbon.jpg` | Ribbon handle bags | Paper bags | 1200 x 900 |
+| `bag-twist.jpg` | Twisted paper handle bags | Paper bags | 1200 x 900 |
+| `bag-tall.jpg` | Tall narrow bags | Paper bags | 1200 x 900 |
+| `bag-wide.jpg` | Wide bag | Paper bags | 1200 x 900 |
+| `bag-small.jpg` | Small gift bags | Paper bags | 1200 x 900 |
+| `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home, Export | 2200 x 1200 |
+
+## Photos to take
+
+1. **The plant.** A wide view inside, clean and well lit. Save it as `plant.jpg`. This is the only empty picture on the site.
+2. **Your own products.** One good photo for each file above, starting with the products you most want to export. Real photos build more trust with buyers than illustrations.
+
+Use your own photos only. **Never show a client's name, logo or printed box**, including in the background.
 
 ## Tips
 
-- Take photos sideways (landscape), at a 4:3 shape. Only `hero.jpg` is square.
-- Leave some space around the product, because the edges may be cropped.
-- Use daylight and a plain white or pale background for products. Keep the same background for all eight.
-- Resize to about 1600 pixels wide and keep each file under 300 KB so pages load quickly. [squoosh.app](https://squoosh.app) does this for free.
-- Use small letters and hyphens in file names, exactly as in the list.
+- Use daylight and a plain, pale background. Keep the same background for every product.
+- Leave space around the product, because the edges may be cropped.
+- Keep each file under 300 KB so pages load quickly. [squoosh.app](https://squoosh.app) does this for free.
 
-The main README explains how to put each photo on its page.
+## Other files
 
-## Files already here
-
-`logo.svg` (header and footer logo), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `carton-drawing.svg`, `container-20ft.svg` and `container-40ft.svg` (drawings).
+`logo.svg` (header and footer), `logo-badge.svg` (round logo alone, on the About page), `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png` (browser and phone icons), `share-card.jpg` (picture for shared links), `flute-a.svg` to `flute-f.svg` and `ply-3.svg`, `ply-5.svg`, `ply-7.svg` (drawings on the two corrugated pages), `style-own.svg` (Corrugated boxes page), `bag-measure.svg` (Paper bags page), `container-20ft.svg` and `container-40ft.svg` (drawings).

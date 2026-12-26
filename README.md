@@ -1,4 +1,4 @@
-# Gempack website
+# Gempack Enterprises website
 
 The website for Gempack Enterprises. It is plain HTML, CSS and a little JavaScript. There is nothing to install and nothing to build: the files you see here are the website.
 
@@ -9,16 +9,22 @@ To preview it on your computer, download the files and double-click `index.html`
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | Home page |
-| `products.html` | The eight products |
+| `products.html` | All products in three groups, with details of those that have no page of their own yet |
+| `corrugated-cartons.html` | Shipping cartons: styles, ply, fruit boxes, key facts, questions |
+| `corrugated-boxes.html` | Die-cut boxes: shoe boxes, mailers, pizza boxes, trays, displays |
+| `printed-boxes.html` | Printed boxes: styles, finishes, key facts, questions |
+| `rigid-boxes.html` | Rigid boxes: four styles, key facts, questions |
+| `paper-bags.html` | Paper bags: handles, shapes, how to measure, key facts, questions |
 | `export.html` | Export terms and FAQ |
 | `industries.html` | The five industries |
-| `about.html` | Story, plant, quality, team |
+| `about.html` | Numbers, history, quality, plant, team |
 | `quote.html` | Quote form and contact details |
 | `404.html` | Shown when someone opens a wrong address |
 | `css/styles.css` | All colours, fonts and layout |
-| `js/main.js` | Mobile menu, scroll effect, quote form |
+| `js/main.js` | Menus, moving pictures, finishes row, quote form |
 | `assets/images/` | Logo, photos and drawings |
-| `assets/icons/` | Small line icons |
+| `assets/film/` | The moving 3D pictures, as numbered frames |
+| `assets/icons/` | WhatsApp icon for phones |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
 | `.nojekyll` | An empty file that tells GitHub to publish the files exactly as they are. Leave it. |
 
@@ -31,79 +37,82 @@ To preview it on your computer, download the files and double-click `index.html`
 
 To write the `&` sign in a page, type `&amp;`.
 
-**The header and footer are repeated in all seven HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
+**The header and footer are repeated in all eleven HTML files.** If you change the phone number, email, address or menu, change it in every file. The easiest way is a free editor such as VS Code: open the whole folder and use *Edit > Replace in Files*. The phone number and email are also in `js/main.js`, near the words `WHATSAPP_NUMBER` and `EMAIL`. In links the number is written without spaces, as `919559993664`.
 
 ## Placeholders you still need to fill
 
 Placeholders show on the site in a dashed box with [square brackets]. In the files they look like this:
 
 ```html
-<span class="placeholder">[board types and thickness]</span>
+<span class="placeholder">[names, roles and a short line about each team member]</span>
 ```
 
 Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| Products | Board or paper types, styles and finishes for each product |
-| Products | Food-contact details for food boxes and pizza boxes |
-| Products | Print methods, number of colours and artwork file types |
-| Export | The port for FOB orders (in the FOB card) |
-| Export | Which export documents you provide as standard |
-| Export | Your standard packing for sea freight |
-| About | What you check at each stage of quality control |
+| About | A photo of the plant |
 | About | Team names, roles and a short line about each person |
-| Quote | The Formspree ID (see below) |
-| Several | Photos (see `assets/images/README.md`) |
 
-## How to add photos
+## How to change pictures
 
-`assets/images/README.md` lists the photos to take and the file name to give each one.
+The product pictures are computer-made illustrations created for this website, with your own logo on them. No other company's photos or designs are used. The footer says they are illustrations, so buyers are not misled.
 
-1. Upload the photo to `assets/images/` using the exact file name in the list.
-2. In the page file, search for `PHOTO:`. You will find a note like this:
+**To swap a picture for a real photo:** save your photo with the same file name, for example `boxes.jpg`, and upload it to `assets/images/` over the old one. It changes on every page that uses it. The site crops it to fit. `assets/images/README.md` lists every file and its best size.
 
-   ```html
-   <!-- PHOTO: to use a real photo, replace the two lines inside this div with:
-        <img class="photo-img" src="assets/images/plant.jpg" alt="..." loading="lazy"> -->
-   <div class="photo">
-     <img src="assets/icons/factory.svg" alt="" width="48" height="48" loading="lazy">
-     <span>Plant photo</span>
-   </div>
-   ```
+If your new photo shows something different, also update its description: search the HTML files for the file name and edit the words inside `alt="..."`.
 
-3. Delete the two lines inside the `<div>` and put the `<img class="photo-img" ...>` line there instead:
+**To add the photo of your plant:** upload it as `assets/images/plant.jpg`. Then open `about.html`, search for `PHOTO:` and follow the note there.
 
-   ```html
-   <div class="photo">
-     <img class="photo-img" src="assets/images/plant.jpg" alt="Inside the Gempack plant in Unnao, India" loading="lazy">
-   </div>
-   ```
+Once every picture is a real photo of your own work, remove the words "Product pictures are illustrations." from the footer of each page.
 
-The photo is cropped to fit the box. The `alt` text describes the photo for people who cannot see it, so make sure it matches your picture.
+## How the moving 3D pictures work
+
+At the top of the home page and the product pages, a 3D picture moves as you scroll. Each one is a set of numbered still pictures in `assets/film/`, shown one after another like a flip book.
+
+| Folder | What moves | Page |
+| --- | --- | --- |
+| `hero` | A carton opens and products rise out | Home |
+| `board` | A sheet of 7 ply board comes apart in layers | Home, Corrugated cartons |
+| `mailer` | A mailer box opens | Corrugated boxes |
+| `drawer` | A drawer box slides open | Printed boxes |
+| `magnet` | A magnetic lid opens | Rigid boxes |
+| `bag` | A paper bag turns. You can also drag it. | Paper bags |
+
+Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
+
+Do not rename or delete single files in these folders. To replace a set, keep the same number of pictures and the same file names.
+
+## Keep it short
+
+The site is written to be read in seconds. When you add text, aim for one short line under each heading. Longer answers belong under **Good to know** on each page, where they stay closed until someone taps them.
 
 ## How to change the logo
 
-The header and footer on every page use one file: `assets/images/logo.svg`.
+Your round logo is already in place. It is saved in two files:
 
-- **If your logo is an SVG:** name it `logo.svg` and upload it over the old one. That is all.
-- **If your logo is a PNG:** upload it as `logo.png`, then use Replace in Files to change `assets/images/logo.svg` to `assets/images/logo.png` in every HTML file.
+| File | Where it shows |
+| --- | --- |
+| `assets/images/logo.svg` | Header and footer of every page: the round logo with the company name beside it |
+| `assets/images/logo-badge.svg` | About page, and in the company details for Google: the round logo alone |
+
+To change a logo later, upload an SVG with the same file name over the old one, and it changes everywhere. If your new logo is a PNG, upload it as `logo.png`, then use Replace in Files to change `assets/images/logo.svg` to `assets/images/logo.png` in every HTML file.
 
 If it looks too small or too large, change the `height` under `.logo img` in `css/styles.css`. The small icon in the browser tab is separate: `favicon.svg`, `favicon-48.png` and `apple-touch-icon.png`. The picture shown when someone shares a link is `share-card.jpg`.
 
 ## How to change colours
 
-Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The icons and drawings are separate files with their own green inside.
+Open `css/styles.css`. The colours are listed at the top, for example `--green: #2E7D5B;`. Change the code there and the whole site follows. The logo, icons, drawings and pictures are separate files with their own colours inside. Leave `--film` as it is: it matches the background of the moving pictures.
 
-## How to switch on the quote form
+## How the quote form works
 
-The form uses [Formspree](https://formspree.io), which emails you each enquiry. Until you set it up, **the form does not send**. It asks visitors to use WhatsApp or email instead, with their answers already filled in.
+The form is connected to [Formspree](https://formspree.io), which saves each enquiry and emails it to you. If a message cannot be sent, the page offers WhatsApp and email instead, with the visitor's answers already filled in.
 
-1. Create an account at formspree.io with the email address that should receive enquiries.
-2. Click **New form** and give it a name, such as "Website quotes".
-3. Formspree shows an address such as `https://formspree.io/f/abcdwxyz`. Copy the last part (`abcdwxyz`).
-4. In `quote.html`, find `YOUR_FORM_ID` in the line starting `<form class="quote-form"` and replace it with that part.
-5. Save, wait for the site to update, then send yourself a test enquiry. Check your spam folder the first time.
+**Test it once after you publish.** Fill in the form on the live site and send it. Then check your email, your spam folder and the Formspree dashboard. Formspree may ask you to confirm your email address first.
+
+- **To change which email gets the enquiries:** change it in your Formspree account, in the settings of the form.
+- **To use a different form:** in `quote.html`, find the line starting `<form class="quote-form"` and change the address in `action="..."`.
+- **If you rename or add questions:** keep each `name="..."` in `quote.html` the same as the field name in Formspree.
 
 Formspree's free plan limits how many enquiries you can receive each month. Check the current limit on their website.
 
