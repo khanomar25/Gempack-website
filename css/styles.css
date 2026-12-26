@@ -401,17 +401,21 @@ main:focus, [tabindex="-1"]:focus { outline: none; }
 .motion .caption-left { top: 5vh; }
 .motion .caption-right { bottom: 28px; font-size: 1.25rem; }
 .caption-right .button { display: table; margin: 14px auto 0; }
-.motion .stage-hero .film { --h: 421px; width: calc(var(--h) * 4 / 3); height: calc(var(--h) * 1.4); transform: translate(-50%, calc(var(--h) * (0.08 - 0.36 * var(--p, 0)))); }
+.motion .stage-hero .film { --h: max(421px, var(--room) / 1.95); width: calc(var(--h) * 4 / 3); height: calc(var(--h) * 2); transform: translate(-50%, calc(var(--h) * (0.08 - 0.36 * var(--p, 0)))); }
 @media (max-width: 899px) { .motion .stage-hero .button-outline { display: none; } .motion .stage-product .film { height: calc(100% - 236px); } .motion .film[data-turn] { bottom: 32px; height: calc(100% - 268px); } .motion .film[data-film="press"] { height: calc(100% - 284px); } }
 @media (max-height: 639px) and (max-width: 899px) { .motion .stage-hero .caption-top .lead { display: none; } }
 .motion .stage-product:has(.film-tall) { height: 290vh; }
-.motion .stage-product .film-tall, .motion .stage-board .film-tall { --text: 236px; width: min(max(100%, min(150vw, 620px)), (var(--room) - var(--text)) * 1.2); height: 100%; }
-.motion .stage-product .film-tall[data-film="press"] { --text: 284px; height: 100%; }
-.motion .stage-board .film-tall { --text: 150px; }
+.motion .stage-product .film-tall, .motion .stage-board .film-tall { --text: 236px; --wide: 150vw; width: min(max(100%, min(var(--wide), 620px)), (var(--room) - var(--text)) * 1.2); height: 100%; }
+.motion .stage-product .film-tall[data-film="press"] { --text: 284px; --wide: 130vw; height: 100%; }
+.motion .stage-product .film-tall[data-film="tags"] { --wide: 122vw; } /* so the outer tags fit on a phone */
+/* Cardboard layers: the words sit under the stack, so no sheet falls across them */
+.motion .stage-board .film-tall { --text: 150px; --wide: 128vw; bottom: 150px; height: calc(100% - 150px); }
+.motion .stage-board .caption-top { top: calc(100% - 184px); }
+.motion .stage-product .film-tall[data-film="board"] { --wide: 128vw; }
 
 @media (min-width: 900px) {
   .motion .film { width: 100%; height: 78%; }
-  .motion .stage-hero .film { --h: min(var(--room), 54vw, 760px); width: calc(var(--h) * 4 / 3); height: calc(var(--h) * 1.4); transform: translate(-50%, calc(var(--h) * (0.11 - 0.11 * var(--p, 0)))); }
+  .motion .stage-hero .film { --h: min(var(--room), 54vw, 760px); width: calc(var(--h) * 4 / 3); height: calc(var(--h) * 2); transform: translate(-50%, calc(var(--h) * (0.11 - 0.11 * var(--p, 0)))); }
   .motion .caption-left, .motion .caption-right { inset: auto; top: 38%; width: 23vw; max-width: 330px; font-size: clamp(1.5rem, 2.5vw, 2.5rem); text-align: left; }
   .motion .caption-left { left: max(var(--space-4), calc(50vw - 700px)); }
   .motion .caption-right { right: max(var(--space-4), calc(50vw - 700px)); }
