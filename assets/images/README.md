@@ -9,17 +9,34 @@ These are illustrations made for this website. Upload a real photo with the same
 | `boxes.jpg` | A mailer box, a tuck flap box and a drawer box | Home, Products, Corrugated cartons, Paper bags | 1400 x 1400 |
 | `corrugated-cartons.jpg` | Cartons and board | Home, Products, Corrugated boxes | 1400 x 1400 |
 | `rigid-boxes.jpg` | Double door, magnetic flap, and lid and base boxes | Home, Products, Printed boxes, Industries | 1400 x 1400 |
+| `cosmetics-perfume.jpg` | Perfume boxes and a bottle | Cosmetics boxes | 1200 x 900 |
+| `cosmetics-cream.jpg` | Cream boxes and jars | Cosmetics boxes | 1200 x 900 |
+| `cosmetics-serum.jpg` | Boxes with a serum bottle and a tube | Cosmetics boxes | 1200 x 900 |
 | `rigid-magnetic.jpg` | Magnetic flap box | Rigid boxes | 1200 x 900 |
 | `rigid-lid-base.jpg` | Lid and base box | Rigid boxes | 1200 x 900 |
 | `rigid-doors.jpg` | Double door box | Rigid boxes | 1200 x 900 |
 | `rigid-handbag.jpg` | Handbag boxes with rope handles | Rigid boxes | 1200 x 900 |
+| `pulp-egg-tray.jpg` | Egg tray | Pulp moulded products | 1200 x 900 |
+| `pulp-egg-carton.jpg` | Egg carton | Pulp moulded products | 1200 x 900 |
+| `pulp-carrier.jpg` | Cup carrier with cups | Pulp moulded products | 1200 x 900 |
+| `pulp-shaper.jpg` | Shoe shapers in a shoe box | Pulp moulded products | 1200 x 900 |
+| `pulp-fitted.jpg` | Fitted tray | Pulp moulded products | 1200 x 900 |
+| `pulp-box.jpg` | Box with a lid | Pulp moulded products | 1200 x 900 |
+| `pulp-logo.jpg` | Close view of a logo pressed into moulded pulp | Pulp moulded products | 1800 x 1000 |
 | `cosmetics-boxes.jpg` | Cosmetics boxes | Home, Products, Printed boxes, Paper bags | 1400 x 1400 |
-| `food-boxes.jpg` | Food boxes | Home, Products, Industries | 1400 x 1400 |
-| `pizza-boxes.jpg` | Pizza boxes | Products | 1400 x 1400 |
+| `food-boxes.jpg` | A burger box, a fries box and pizza boxes | Home, Products, Industries | 1400 x 1400 |
+| `food-burger.jpg` | Burger boxes | Food packaging | 1200 x 900 |
+| `food-takeaway.jpg` | Takeaway boxes | Food packaging | 1200 x 900 |
+| `food-pizza.jpg` | Pizza boxes | Food packaging | 1200 x 900 |
+| `food-fries.jpg` | Boxes of fries | Food packaging | 1200 x 900 |
+| `food-cake.jpg` | Cake box | Food packaging | 1200 x 900 |
+| `food-sweets.jpg` | Box of sweets | Food packaging | 1200 x 900 |
 | `swing-tags.jpg` | Swing tags | Products, Corrugated boxes, Paper bags, Industries | 1400 x 1400 |
+| `tag-classic.jpg` | Square and cut-corner tags | Swing tags | 1200 x 900 |
+| `tag-round.jpg` | Round and arched tags | Swing tags | 1200 x 900 |
+| `tag-own.jpg` | Tags in your own shape | Swing tags | 1200 x 900 |
+| `tag-sides.jpg` | Front and back of a tag | Swing tags | 1800 x 1000 |
 | `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
-| `perfume-boxes.jpg` | Perfume boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
-| `cream-boxes.jpg` | Cream boxes | Not used yet. Saved for a cosmetics boxes page. | 1400 x 1400 |
 | `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |
 | `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products, Printed boxes | 1400 x 1050 |
@@ -61,8 +78,9 @@ These are illustrations made for this website. Upload a real photo with the same
 
 ## Photos to take
 
-1. **The plant.** A wide view inside, clean and well lit. Save it as `plant.jpg`. This is the only empty picture on the site.
-2. **Your own products.** One good photo for each file above, starting with the products you most want to export. Real photos build more trust with buyers than illustrations.
+1. **The plant.** A wide drone view, clear and bright, about 2200 x 1200. Save it as `plant.jpg`.
+2. **The owner.** An upright portrait, about 1000 x 1250. Save it as `owner.jpg`.
+3. **Your own products.** One good photo for each file above, starting with the products you most want to export. Real photos build more trust with buyers than illustrations.
 
 Use your own photos only. **Never show a client's name, logo or printed box**, including in the background.
 

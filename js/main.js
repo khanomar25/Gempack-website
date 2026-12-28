@@ -158,6 +158,7 @@
           caption.classList.toggle("is-on", p >= Number(caption.dataset.from) && p <= Number(caption.dataset.to));
         });
         film.style.setProperty("--p", p.toFixed(3));
+        stage.classList.toggle("is-moving", p > 0.06 && p < 0.94);
         goal = p * (turns ? count * 0.75 : count - 1) + dragged;
         if (!running) { running = true; requestAnimationFrame(tick); }
       }
