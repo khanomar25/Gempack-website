@@ -37,7 +37,7 @@ These are illustrations made for this website. Upload a real photo with the same
 | `tag-own.jpg` | Tags in your own shape | Swing tags | 1200 x 900 |
 | `tag-sides.jpg` | Front and back of a tag | Swing tags | 1800 x 1000 |
 | `paper-bags.jpg` | Paper bags | Home, Products, Printed boxes | 1400 x 1400 |
-| `handbag-boxes.jpg` | Handbag boxes with rope handles | Products, Industries | 1400 x 1400 |
+| `handbag-boxes.jpg` | Handbag boxes with rope handles | Industries | 1400 x 1400 |
 | `plies.jpg` | Board edges showing 3, 5 and 7 ply | About | 1400 x 1400 |
 | `finish-foil-stamping.jpg` | Foil stamping, on a magnetic flap box | Home, Products, Printed boxes | 1400 x 1050 |
 | `finish-uv.jpg` | UV print, on a drawer box | Home, Products, Printed boxes | 1400 x 1050 |
