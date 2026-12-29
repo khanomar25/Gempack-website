@@ -146,7 +146,8 @@
         film.classList.add("is-ready");
       }
       function tick() {
-        now += (goal - now) * 0.16;
+        // Catch up smoothly, but never so fast that a fall or a bounce is skipped.
+        now += Math.max(-1.3, Math.min(1.3, (goal - now) * 0.16));
         if (Math.abs(goal - now) < 0.05) now = goal;
         draw();
         running = now !== goal;
