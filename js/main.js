@@ -106,7 +106,9 @@
 
   /* 4. Moving pictures -----------------------------------------------------
      Each .film has numbered pictures in assets/film/<name>/. The further you
-     scroll through its .stage, the later the picture. Phones load small ones. */
+     scroll through its .stage, the later the picture. Phones load small ones.
+     With data-hd there is also an extra sharp set in hd/: when the scrolling
+     stops, the one picture on the screen is swapped for its sharp version. */
   if (document.documentElement.classList.contains("motion")) {
     document.querySelectorAll(".film").forEach(function (film) {
       var stage = film.closest(".stage");
@@ -119,6 +121,7 @@
       var pen = canvas.getContext("2d");
       var frames = [];
       var shown = -1, now = 0, goal = 0, dragged = 0, running = false, started = false;
+      var hd = film.hasAttribute("data-hd") ? [] : null, pause;
       canvas.setAttribute("aria-hidden", "true");
 
       function progress() {
@@ -133,9 +136,12 @@
         }
         return -1;
       }
-      function draw() {
+      function wanted() {
         var n = Math.round(now);
-        n = nearest(turns ? ((n % count) + count) % count : Math.min(count - 1, Math.max(0, n)));
+        return turns ? ((n % count) + count) % count : Math.min(count - 1, Math.max(0, n));
+      }
+      function draw() {
+        var n = nearest(wanted());
         if (n < 0 || n === shown) return;
         if (!canvas.width || canvas.width !== frames[n].naturalWidth) {
           canvas.width = frames[n].naturalWidth;
@@ -145,6 +151,25 @@
         pen.drawImage(frames[n], 0, 0);
         shown = n;
         film.classList.add("is-ready");
+        rest();
+      }
+      // The scrolling has stopped: fetch the sharp version of the picture on the screen.
+      function rest() {
+        clearTimeout(pause);
+        if (!hd || running || shown !== wanted() || film.clientWidth * (window.devicePixelRatio || 1) <= canvas.width) return;
+        pause = setTimeout(function () {
+          var n = shown;
+          if (!hd[n]) {
+            hd[n] = new Image();
+            hd[n].src = "assets/film/" + film.dataset.film + "/hd/" + (n < 10 ? "0" : "") + n + ".webp";
+          }
+          hd[n].decode().then(function () {
+            if (running || shown !== n) return;
+            canvas.width = hd[n].naturalWidth;
+            canvas.height = hd[n].naturalHeight;
+            pen.drawImage(hd[n], 0, 0);
+          }, function () { hd[n] = undefined; }); // so it is tried again next time
+        }, 150);
       }
       function tick() {
         // Catch up smoothly, but never so fast that a fall or a bounce is skipped.
@@ -153,6 +178,7 @@
         draw();
         running = now !== goal;
         if (running) requestAnimationFrame(tick);
+        else rest();
       }
       function update() {
         var p = progress();
@@ -177,7 +203,7 @@
           if (!order.length) return;
           var i = order.shift();
           var picture = new Image();
-          picture.onload = function () { frames[i] = picture; shown = -1; draw(); next(); };
+          picture.onload = function () { frames[i] = picture; draw(); next(); };
           picture.onerror = next;
           picture.src = folder + (i < 10 ? "0" : "") + i + ".webp";
         };

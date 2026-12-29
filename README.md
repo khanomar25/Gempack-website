@@ -73,7 +73,7 @@ Once every picture is a real photo of your own work, remove the words "Product p
 
 ## How the moving 3D pictures work
 
-At the top of the home page and the product pages, a 3D picture moves as you scroll. Each one is a set of numbered still pictures in `assets/film/`, shown one after another like a flip book.
+At the top of the home page and the product pages, a 3D picture moves as you scroll. Each one is a set of numbered still pictures in `assets/film/`, shown one after another like a flip book. Phones use the smaller set in `small/`. Some also have an extra sharp set in `hd/`: when the scrolling stops, the page swaps in the sharp version of the picture you are looking at.
 
 | Folder | What moves | Page |
 | --- | --- | --- |
