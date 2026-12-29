@@ -546,7 +546,11 @@
     ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
     ["What does GSM tell you?", ["How heavy the paper is", "How big the box is", "How many colours are printed"], "Grams per square metre. A higher number means heavier paper."],
     ["What does an ISPM 15 stamp on a wooden pallet mean?", ["The wood was treated against pests", "The pallet is waterproof", "The load has been weighed"], "Many countries ask for it on wooden packaging from abroad."],
-    ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."]
+    ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."],
+    ["What does embossing do?", ["Raises the design", "Makes the paper shiny", "Cuts a window"], "The paper is pressed between two shaped plates, so you can feel the design."],
+    ["What is a dieline?", ["A flat outline of the box", "A strip of glue", "A row of test colours"], "It shows where the board is cut and where it folds."],
+    ["In which order are box sizes usually written?", ["Length, width, height", "Height, length, width", "Width, height, length"], "Length is the longer side of the opening. Height always comes last."],
+    ["Where does kraft paper get its brown colour?", ["Unbleached wood fibres", "Brown ink", "Baking in an oven"], "Wood pulp is naturally brown. White paper has been bleached."]
   ];
 
   var step = quiz.querySelector("[data-step]");
