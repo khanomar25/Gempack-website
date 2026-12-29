@@ -1,0 +1,6 @@
+fonts/
+out/
+seq_*/
+q_*/
+sheet*
+__pycache__/
