@@ -132,33 +132,30 @@ The form is connected to [Formspree](https://formspree.io), which saves each enq
 
 Formspree's free plan limits how many enquiries you can receive each month. Check the current limit on their website.
 
-## How to publish with GitHub Pages
+## How to put the full website online
 
-1. Make sure the website files are on the `main` branch.
+The address `gempackenterprises.com` shows the "coming soon" page for now. That page is on its own branch, `coming-soon`. To switch to the full website:
+
+1. Make sure the finished website files are on the `main` branch, including the file called `CNAME`. It holds the website address, so leave it as it is.
 2. In this repository on GitHub, click **Settings**, then **Pages** in the left menu.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Under **Branch**, choose **main** and **/ (root)**, then click **Save**.
-5. Wait a few minutes and refresh the page. GitHub shows the address of your live site: `https://khanomar25.github.io/Gempack-website/`
+3. Under **Branch**, change `coming-soon` to **main**, keep **/ (root)**, then click **Save**.
+4. Check that **Custom domain** still says `gempackenterprises.com`, and that **Enforce HTTPS** is ticked.
+5. Wait a few minutes, then open the website.
 
-From then on, every change on `main` goes live by itself.
+From then on, every change on `main` goes live by itself. To go back to the "coming soon" page, choose `coming-soon` again in step 3.
 
-## How to connect gempack.in later
+Once the full website is online, add it to [Google Search Console](https://search.google.com/search-console) and submit `https://gempackenterprises.com/sitemap.xml`.
 
-Do this after the site is live on the GitHub address. You need the login for the company where you bought gempack.in.
+## How the address is connected
 
-1. On GitHub, go to **Settings > Pages**. Under **Custom domain**, type `gempack.in` and click **Save**. GitHub adds a file called `CNAME` to the repository. Leave it there.
-2. At your domain company, open the DNS settings for gempack.in and add these records:
+The address was bought at GoDaddy. Its DNS settings there need these records:
 
-   | Type | Name | Value |
-   | --- | --- | --- |
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
-   | CNAME | www | khanomar25.github.io |
+| Type | Name | Value |
+| --- | --- | --- |
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | khanomar25.github.io |
 
-3. Remove any other **A** record for `@` and any other record for `www`, because they point to an old website. **Do not touch MX or TXT records.** They are usually for email.
-4. Wait. It can take up to a day.
-5. Back in **Settings > Pages**, tick **Enforce HTTPS** when it becomes available.
-
-The pages already tell Google that their address is `https://gempack.in`, and the picture for shared links loads from there too. Both start working properly once the domain is connected. After that, add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://gempack.in/sitemap.xml`.
+Remove any other **A** record for `@` and any other record for `www`. **Do not touch MX or TXT records.** They are usually for email. Changes can take up to a day to work.
