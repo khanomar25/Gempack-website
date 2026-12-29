@@ -15,22 +15,84 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Manrope:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@500&display=swap">
   <style>
     * { box-sizing: border-box; margin: 0; }
+    [hidden] { display: none !important; }
     body {
       min-height: 100vh;
       min-height: 100svh;
       display: grid;
       place-items: center;
-      padding: 32px 24px;
+      padding: 28px 24px;
       background: radial-gradient(circle at 50% 42%, #FFFFFF, #F5FAF7 45%, #E4F3EA);
       color: #12352A;
       text-align: center;
+      font: 400 1.0625rem/1.5 Inter, system-ui, sans-serif;
+      overflow-x: hidden;
     }
-    img { display: block; width: clamp(136px, 30vw, 200px); height: auto; margin: 0 auto 40px; }
-    h1 { font: 500 clamp(2.25rem, 8vw, 4.5rem)/1.05 Manrope, system-ui, sans-serif; letter-spacing: -.04em; text-wrap: balance; }
-    p { margin-top: 24px; font: 400 clamp(1.0625rem, 2.6vw, 1.375rem)/1.5 Inter, system-ui, sans-serif; color: #4B5B54; }
+    main { width: 100%; max-width: 720px; }
+    .logo { display: block; width: clamp(64px, 10vh, 88px); height: auto; margin: 0 auto 16px; }
+    h1, h2 { font-family: Manrope, system-ui, sans-serif; font-weight: 500; text-wrap: balance; }
+    h1 { font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.05; letter-spacing: -.04em; }
+    p { color: #4B5B54; text-wrap: balance; }
+    .soon { text-wrap: wrap; margin-top: 12px; font-size: clamp(1.0625rem, 2.4vw, 1.25rem); }
+
+    /* the box: every tap plays one fold */
+    .fold { display: grid; justify-items: center; margin: 0 -24px; padding: 0; }
+    canvas {
+      display: block;
+      --w: min(100vw, 62vh, 620px);
+      width: var(--w);
+      min-width: 280px;
+      aspect-ratio: 9 / 8;
+      margin: calc(var(--w) * -.01) 0 calc(var(--w) * -.11); /* the pictures fade out at the edges */
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    .say { position: relative; min-height: 5.5rem; padding: 0 24px; }
+    h2 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.02em; }
+    .say p { max-width: 30rem; margin: 6px auto 0; }
+    .fold > button, .quiz > button {
+      min-width: 13rem;
+      min-height: 52px;
+      margin-top: 14px;
+      padding: 0 28px;
+      border: 0;
+      border-radius: 999px;
+      background: #2E7D5B;
+      color: #FFFFFF;
+      font: 500 1.0625rem/1 Manrope, system-ui, sans-serif;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: background .2s;
+    }
+    .fold > button:hover, .quiz > button:hover { background: #12352A; }
+    button:focus-visible { outline: 3px solid #12352A; outline-offset: 3px; }
+
+    /* the quiz */
+    .quiz { max-width: 480px; margin: clamp(48px, 9vh, 88px) auto 24px; padding-top: clamp(40px, 7vh, 64px); border-top: 1px solid #CFE3D7; }
+    .quiz h2 { margin-top: 8px; font-size: clamp(1.5rem, 4vw, 1.875rem); outline: 0; }
+    .quiz ul { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+    .quiz li button {
+      width: 100%;
+      min-height: 52px;
+      position: relative;
+      padding: 12px 44px;
+      border: 1px solid #74877D;
+      border-radius: 14px;
+      background: #FFFFFF;
+      color: #12352A;
+      font: inherit;
+      cursor: pointer;
+    }
+    .quiz li button:not([aria-disabled]):hover { border-color: #2E7D5B; background: #E4F3EA; }
+    .quiz li button[aria-disabled] { border-color: #CFE3D7; cursor: default; color: #4B5B54; }
+    .quiz li .is-right { border-color: #2E7D5B !important; background: #E4F3EA; color: #12352A !important; font-weight: 500; }
+    .quiz li .is-right::after { content: "\2713"; position: absolute; right: 18px; color: #2E7D5B; }
+    .quiz li .is-wrong { text-decoration: line-through; }
+    .quiz .say { min-height: 3.2rem; margin: 18px auto 0; padding: 0; }
     @media (prefers-reduced-motion: no-preference) {
       main { animation: arrive 1s ease-out both; }
       @keyframes arrive { from { opacity: 0; transform: translateY(12px); } }
@@ -39,9 +101,22 @@
 </head>
 <body>
   <main>
-    <img src="assets/logo-badge.svg" alt="" width="200" height="200">
+    <img class="logo" src="assets/logo-badge.svg" alt="" width="200" height="200">
     <h1>Gempack Enterprises</h1>
-    <p>Our new website is coming soon.</p>
+    <p class="soon">Our new website is coming soon.</p>
+    <section class="fold" data-fold aria-label="Fold a box" hidden>
+      <canvas width="900" height="800" role="img" aria-label=""></canvas>
+      <div class="say" aria-live="polite"><h2 data-title></h2><p data-text></p></div>
+      <button type="button"></button>
+    </section>
+    <section class="quiz" data-quiz aria-label="Packaging quiz" hidden>
+      <p class="step" data-step></p>
+      <h2 data-title tabindex="-1"></h2>
+      <ul></ul>
+      <p class="say" data-text aria-live="polite"></p>
+      <button type="button" data-next hidden></button>
+    </section>
   </main>
+  <script src="play.js"></script>
 </body>
 </html>
