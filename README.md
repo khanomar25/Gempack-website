@@ -94,7 +94,7 @@ Do not rename or delete single files in these folders. To replace a set, keep th
 
 ## Fold a box, and the quiz
 
-Near the end of the home page, visitors can fold a flat box step by step and answer three packaging questions at a time, picked from 15. The box is a different one on each visit.
+Near the end of the home page, visitors can fold a flat box step by step and answer three packaging questions at a time, picked from 21. The box is a different one on each visit.
 
 - **To change the words:** open `js/main.js` and look for "7. Fold a box" and "8. Quiz". The words and questions are in the lists at the top of each part. In the quiz, always write the right answer first. The page mixes the order.
 - **To take the section out:** open `index.html` and delete everything from `<!-- Try it` down to the line before `<!-- Closing band -->`.
