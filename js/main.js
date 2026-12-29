@@ -539,18 +539,24 @@
 
   var ROUND = 3;
   var QUESTIONS = [
+    // Board and paper
     ["What makes corrugated board strong?", ["The wavy layer inside", "Extra glue", "A plastic film"], "The waves, called flutes, work like small arches and take the knocks."],
     ["How many wavy layers are in 5 ply board?", ["Two", "Three", "Five"], "Three flat sheets, with two wavy ones between them."],
-    ["Which of these flutes is the thinnest?", ["F flute", "B flute", "E flute"], "F flute is about 0.8 mm high, thin enough for small retail boxes."],
-    ["Which four inks print a full-colour photo?", ["Cyan, magenta, yellow, black", "Red, green, blue, white", "Red, yellow, green, black"], "Tiny dots of the four inks mix to make almost any colour."],
-    ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
+    ["What was corrugated paper first used for?", ["Lining tall hats", "Wrapping fish", "Building walls"], "It was patented in England in 1856. Boxes came years later."],
+    ["What does the BF of paper tell you?", ["How strong it is for its weight", "How bright it is", "How thick it is"], "BF is burst factor: the pressure needed to burst the paper, compared with its weight. Higher is stronger."],
     ["What does GSM tell you?", ["How heavy the paper is", "How big the box is", "How many colours are printed"], "Grams per square metre. A higher number means heavier paper."],
-    ["What does an ISPM 15 stamp on a wooden pallet mean?", ["The wood was treated against pests", "The pallet is waterproof", "The load has been weighed"], "Many countries ask for it on wooden packaging from abroad."],
+    ["What does the word kraft mean in kraft paper?", ["Strength, in German", "Brown, in Dutch", "Handmade, in English"], "The kraft process keeps the wood fibres long, and long fibres make strong paper."],
+    ["Where was paper invented, about 2,000 years ago?", ["China", "Egypt", "Italy"], "Egypt had papyrus, which is strips of reed pressed together. Paper is made from loose fibres."],
     ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."],
-    ["What does embossing do?", ["Raises the design", "Makes the paper shiny", "Cuts a window"], "The paper is pressed between two shaped plates, so you can feel the design."],
-    ["What is a dieline?", ["A flat outline of the box", "A strip of glue", "A row of test colours"], "It shows where the board is cut and where it folds."],
-    ["In which order are box sizes usually written?", ["Length, width, height", "Height, length, width", "Width, height, length"], "Length is the longer side of the opening. Height always comes last."],
-    ["Where does kraft paper get its brown colour?", ["Unbleached wood fibres", "Brown ink", "Baking in an oven"], "Wood pulp is naturally brown. White paper has been bleached."]
+    // Printing
+    ["Which printing method works like a rubber stamp?", ["Flexo", "Screen", "Digital"], "A soft, raised plate presses ink onto the board. It is a common way to print cartons."],
+    ["In screen printing, how does the ink reach the paper?", ["Through a fine mesh", "From tiny jets", "From a hot metal plate"], "The ink is pushed through the open parts of the mesh. It gives thick, strong colour."],
+    ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
+    // Export, and us
+    ["What does an ISPM 15 stamp on a wooden pallet mean?", ["The wood was treated against pests", "The pallet is waterproof", "The load has been weighed"], "Many countries ask for it on wooden packaging from abroad."],
+    ["With an FOB price, who pays for the sea freight?", ["The buyer", "The supplier", "The port"], "FOB covers the goods up to loading on the ship. We also quote CIF, which includes the sea freight."],
+    ["What can weaken a carton most on a long sea journey?", ["Damp air", "Darkness", "Engine noise"], "Paper soaks up moisture. In very humid air a carton can lose half its stacking strength."],
+    ["How many boxes can Gempack make in a day?", ["50,000", "5,000", "500"], "Our 60,000 sq ft plant in Unnao, India, makes 4,000 shipping cartons a day too."]
   ];
 
   var step = quiz.querySelector("[data-step]");
