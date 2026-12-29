@@ -50,11 +50,8 @@
   var pen = canvas.getContext("2d");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  // phones get smaller pictures
-  var small = Math.min(window.innerWidth, 620) * (window.devicePixelRatio || 1) <= 640 || window.innerWidth <= 700;
-  if (small) { canvas.width = 620; canvas.height = 551; }
-
-  var box, tap, busy = true, early, pictures; // early: tapped before the first picture arrived
+  var box, tap, busy = true, moving, early, pictures; // early: tapped before the first picture arrived
+  var sharp; // on sharp screens a box at rest gets an extra large picture, from the hd folder
 
   // Remembers which boxes this visitor has seen, so none repeats until all have been shown.
   function pick() {
@@ -74,10 +71,11 @@
     return next;
   }
 
-  function picture(i) {
+  function picture(number, large) {
     var mine = pictures;
+    var i = (large ? "hd/" : "") + ("0" + number).slice(-2);
     if (!mine[i]) {
-      var src = "assets/fold/" + box.name + "/" + (small ? "small/" : "") + ("0" + i).slice(-2) + ".webp";
+      var src = "assets/fold/" + box.name + "/" + i + ".webp";
       mine[i] = new Promise(function (done, fail) {
         var img = new Image();
         img.onload = function () { done(img); };
@@ -92,10 +90,20 @@
   function load(n) { // all pictures of one tap
     var all = [];
     if (n < box.taps.length) for (var i = n * FOLD; i <= (n + 1) * FOLD; i++) all.push(picture(i));
+    if (sharp && all.length) picture((n + 1) * FOLD, true);
     return Promise.all(all);
   }
 
+  function rest() { // swap in the extra large picture, unless the box is already moving on
+    if (!sharp) return;
+    var mine = pictures, at = tap;
+    picture(tap * FOLD, true).then(function (img) {
+      if (pictures === mine && tap === at && !moving) draw(img);
+    }, function () {});
+  }
+
   function draw(img) {
+    pen.imageSmoothingQuality = "high";
     pen.clearRect(0, 0, canvas.width, canvas.height);
     pen.drawImage(img, 0, 0, canvas.width, canvas.height);
   }
@@ -113,10 +121,13 @@
     early = false;
     box = pick();
     tap = 0;
-    pictures = [];
+    pictures = {};
+    sharp = canvas.clientWidth * (window.devicePixelRatio || 1) > 900;
+    if (sharp && canvas.width !== 1800) { canvas.width = 1800; canvas.height = 1600; }
     say();
     picture(0).then(function (img) {
       draw(img);
+      rest();
       busy = false;
       if (early) fold();
       else load(0).catch(function () {});
@@ -129,9 +140,12 @@
     busy = true;
     load(tap).then(function (imgs) {
       var begin;
+      moving = true;
       function finish() {
         draw(imgs[FOLD]);
+        moving = false;
         tap++;
+        rest();
         say();
         busy = false;
         load(tap).catch(function () {});
@@ -163,14 +177,24 @@
 
   var ROUND = 3;
   var QUESTIONS = [
+    // Board and paper
     ["What makes corrugated board strong?", ["The wavy layer inside", "Extra glue", "A plastic film"], "The waves, called flutes, work like small arches and take the knocks."],
     ["How many wavy layers are in 5 ply board?", ["Two", "Three", "Five"], "Three flat sheets, with two wavy ones between them."],
-    ["Which of these flutes is the thinnest?", ["F flute", "B flute", "E flute"], "F flute is about 0.8 mm high, thin enough for small retail boxes."],
-    ["Which four inks print a full-colour photo?", ["Cyan, magenta, yellow, black", "Red, green, blue, white", "Red, yellow, green, black"], "Tiny dots of the four inks mix to make almost any colour."],
-    ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
+    ["What was corrugated paper first used for?", ["Lining tall hats", "Wrapping fish", "Building walls"], "It was patented in England in 1856. Boxes came years later."],
+    ["What does the BF of paper tell you?", ["How strong it is for its weight", "How bright it is", "How thick it is"], "BF is burst factor: the pressure needed to burst the paper, compared with its weight. Higher is stronger."],
     ["What does GSM tell you?", ["How heavy the paper is", "How big the box is", "How many colours are printed"], "Grams per square metre. A higher number means heavier paper."],
+    ["What does the word kraft mean in kraft paper?", ["Strength, in German", "Brown, in Dutch", "Handmade, in English"], "The kraft process keeps the wood fibres long, and long fibres make strong paper."],
+    ["Where was paper invented, about 2,000 years ago?", ["China", "Egypt", "Italy"], "Egypt had papyrus, which is strips of reed pressed together. Paper is made from loose fibres."],
+    ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."],
+    // Printing
+    ["Which printing method works like a rubber stamp?", ["Flexo", "Screen", "Digital"], "A soft, raised plate presses ink onto the board. It is a common way to print cartons."],
+    ["In screen printing, how does the ink reach the paper?", ["Through a fine mesh", "From tiny jets", "From a hot metal plate"], "The ink is pushed through the open parts of the mesh. It gives thick, strong colour."],
+    ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
+    // Export, and us
     ["What does an ISPM 15 stamp on a wooden pallet mean?", ["The wood was treated against pests", "The pallet is waterproof", "The load has been weighed"], "Many countries ask for it on wooden packaging from abroad."],
-    ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."]
+    ["With an FOB price, who pays for the sea freight?", ["The buyer", "The supplier", "The port"], "FOB covers the goods up to loading on the ship. We also quote CIF, which includes the sea freight."],
+    ["What can weaken a carton most on a long sea journey?", ["Damp air", "Darkness", "Engine noise"], "Paper soaks up moisture. In very humid air a carton can lose half its stacking strength."],
+    ["How many boxes can Gempack make in a day?", ["50,000", "5,000", "500"], "Our 60,000 sq ft plant in Unnao, India, makes 4,000 shipping cartons a day too."]
   ];
 
   var step = quiz.querySelector("[data-step]");
