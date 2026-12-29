@@ -28,6 +28,7 @@ To preview it on your computer, download the files and double-click `index.html`
 | `js/main.js` | Menus, moving pictures, finishes row, quote form |
 | `assets/images/` | Logo, photos and drawings |
 | `assets/film/` | The moving 3D pictures, as numbered frames |
+| `assets/fold/` | The boxes that fold up on the home page, as numbered pictures |
 | `assets/icons/` | WhatsApp icon for phones |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
 | `.nojekyll` | An empty file that tells GitHub to publish the files exactly as they are. Leave it. |
@@ -90,6 +91,13 @@ At the top of the home page and the product pages, a 3D picture moves as you scr
 Phones load the lighter pictures in each `small` folder. Visitors who have asked their device for less movement, or to save data, see one still picture instead.
 
 Do not rename or delete single files in these folders. To replace a set, keep the same number of pictures and the same file names.
+
+## Fold a box, and the quiz
+
+Near the end of the home page, visitors can fold a flat box step by step and answer three packaging questions. The box is a different one on each visit.
+
+- **To change the words:** open `js/main.js` and look for "7. Fold a box" and "8. Quiz". The words and questions are in the lists at the top of each part. In the quiz, always write the right answer first. The page mixes the order.
+- **To take the section out:** open `index.html` and delete everything from `<!-- Try it` down to the line before `<!-- Closing band -->`.
 
 ## Keep it short
 

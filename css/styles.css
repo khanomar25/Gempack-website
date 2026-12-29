@@ -661,6 +661,55 @@ html:not(.motion) .caption-extra { display: none; }
 .mini tbody th { color: var(--forest); font-weight: 500; }
 .mini img { width: 100%; min-width: 72px; max-width: 200px; height: auto; }
 
+/* Try it on the home page: fold a box, and the quiz */
+.try { display: grid; gap: var(--space-3); }
+.fold, .quiz { padding: var(--space-3) var(--space-3) var(--space-4); border-radius: var(--radius); background: var(--film); text-align: center; }
+.fold[hidden], .quiz[hidden], .quiz [hidden] { display: none; }
+.fold { overflow: hidden; }
+.fold canvas {
+  display: block;
+  width: calc(100% + 2 * var(--space-3));
+  margin: -7% calc(-1 * var(--space-3)) -9%; /* the pictures fade out at the edges */
+  aspect-ratio: 9 / 8;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.fold-text { position: relative; min-height: 6.4rem; }
+.fold h3, .quiz h3 { margin-bottom: 4px; font-size: 1.5rem; font-weight: 500; letter-spacing: -0.03em; outline: 0; }
+.fold p, .quiz p { margin: 0 auto; max-width: 36ch; text-wrap: balance; }
+.fold > .button, .quiz > .button { min-width: 13rem; }
+.quiz { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 560px; }
+.quiz ul { display: grid; gap: 10px; width: 100%; max-width: 420px; margin: var(--space-3) 0 0; padding: 0; list-style: none; }
+.quiz ul[hidden] { display: none; }
+.quiz li button {
+  position: relative;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 44px;
+  border: 1px solid var(--field-border);
+  border-radius: 14px;
+  background: var(--white);
+  color: var(--forest);
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.quiz li button:not([aria-disabled]):hover { border-color: var(--green); background: var(--mint); }
+.quiz li button[aria-disabled] { border-color: #CFE3D7; color: var(--slate); cursor: default; }
+.quiz li .is-right[aria-disabled] { border-color: var(--green); background: var(--mint); color: var(--forest); font-weight: 500; }
+.quiz li .is-right::after { content: "\2713"; position: absolute; right: 18px; color: var(--green); }
+.quiz li .is-wrong { text-decoration: line-through; }
+.quiz .quiz-step { font-size: 0.9375rem; margin-bottom: 6px; }
+.quiz .quiz-text { min-height: 3.3em; margin-top: var(--space-2); margin-bottom: var(--space-2); }
+@media (min-width: 900px) {
+  .try { grid-template-columns: 1fr 1fr; }
+  .try:has(.fold[hidden]) { grid-template-columns: 1fr; } /* if the pictures cannot load, the quiz stands alone */
+  .fold { display: flex; flex-direction: column; align-items: center; }
+  .fold > .button { margin-top: auto; }
+}
+
 /* 8. Quote form --------------------------------------------------------------- */
 .quote-layout { display: grid; gap: var(--space-6); align-items: start; }
 .quote-panel h2, .contact-panel h2 { font-size: 1.75rem; }
