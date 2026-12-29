@@ -411,11 +411,8 @@
   var pen = canvas.getContext("2d");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  // phones get smaller pictures
-  var small = Math.min(window.innerWidth, 620) * (window.devicePixelRatio || 1) <= 640 || window.innerWidth <= 700;
-  if (small) { canvas.width = 620; canvas.height = 551; }
-
-  var box, tap, busy = true, early, pictures; // early: tapped before the first picture arrived
+  var box, tap, busy = true, moving, early, pictures; // early: tapped before the first picture arrived
+  var sharp; // on sharp screens a box at rest gets an extra large picture, from the hd folder
 
   // Remembers which boxes this visitor has seen, so none repeats until all have been shown.
   function pick() {
@@ -435,10 +432,11 @@
     return next;
   }
 
-  function picture(i) {
+  function picture(number, large) {
     var mine = pictures;
+    var i = (large ? "hd/" : "") + ("0" + number).slice(-2);
     if (!mine[i]) {
-      var src = "assets/fold/" + box.name + "/" + (small ? "small/" : "") + ("0" + i).slice(-2) + ".webp";
+      var src = "assets/fold/" + box.name + "/" + i + ".webp";
       mine[i] = new Promise(function (done, fail) {
         var img = new Image();
         img.onload = function () { done(img); };
@@ -453,10 +451,20 @@
   function load(n) { // all pictures of one tap
     var all = [];
     if (n < box.taps.length) for (var i = n * FOLD; i <= (n + 1) * FOLD; i++) all.push(picture(i));
+    if (sharp && all.length) picture((n + 1) * FOLD, true);
     return Promise.all(all);
   }
 
+  function rest() { // swap in the extra large picture, unless the box is already moving on
+    if (!sharp) return;
+    var mine = pictures, at = tap;
+    picture(tap * FOLD, true).then(function (img) {
+      if (pictures === mine && tap === at && !moving) draw(img);
+    }, function () {});
+  }
+
   function draw(img) {
+    pen.imageSmoothingQuality = "high";
     pen.clearRect(0, 0, canvas.width, canvas.height);
     pen.drawImage(img, 0, 0, canvas.width, canvas.height);
   }
@@ -474,10 +482,13 @@
     early = false;
     box = pick();
     tap = 0;
-    pictures = [];
+    pictures = {};
+    sharp = canvas.clientWidth * (window.devicePixelRatio || 1) > 900;
+    if (sharp && canvas.width !== 1800) { canvas.width = 1800; canvas.height = 1600; }
     say();
     picture(0).then(function (img) {
       draw(img);
+      rest();
       busy = false;
       if (early) fold();
       else load(0).catch(function () {});
@@ -490,9 +501,12 @@
     busy = true;
     load(tap).then(function (imgs) {
       var begin;
+      moving = true;
       function finish() {
         draw(imgs[FOLD]);
+        moving = false;
         tap++;
+        rest();
         say();
         busy = false;
         load(tap).catch(function () {});
