@@ -230,6 +230,18 @@
     });
   }
 
+  // The description box shows only for "Other". While hidden it is switched off, so it is not sent.
+  var otherBox = document.getElementById("other-product-box");
+  otherBox.querySelector("label").textContent = "What do you need?";
+  function isOther() { return form.elements.product.value === "Other"; }
+  function showOtherBox() {
+    otherBox.hidden = !isOther();
+    form.elements.other_product.disabled = !isOther();
+  }
+  showOtherBox();
+  form.elements.product.addEventListener("change", showOtherBox);
+  window.addEventListener("pageshow", showOtherBox); // The browser may refill the form after "Back".
+
   form.noValidate = true; // Use the messages below instead of the browser's own.
 
   function digitsIn(text) { return text.replace(/\D/g, ""); }
@@ -243,6 +255,7 @@
   // One rule per field. Each returns an error message, or "" when all is well.
   var rules = {
     product: function (v) { return v ? "" : "Choose a product."; },
+    other_product: function (v) { return v || !isOther() ? "" : "Tell us what you need."; },
     length_mm: checkSize,
     width_mm: checkSize,
     height_mm: checkSize,
@@ -286,6 +299,7 @@
     var size = [value("length_mm"), value("width_mm"), value("height_mm")];
     var lines = [
       ["Product", value("product")],
+      ["Details", isOther() ? value("other_product") : ""],
       ["Size L x W x H (mm)", size.some(Boolean) ? size.map(function (s) { return s || "?"; }).join(" x ") : ""],
       ["Ply", value("ply")],
       ["Quantity", value("quantity")],

@@ -128,8 +128,17 @@
                 <option value="Pizza boxes" data-product="pizza-boxes">Pizza boxes</option>
                 <option value="Paper bags" data-product="paper-bags">Paper bags</option>
                 <option value="Swing tags" data-product="swing-tags">Swing tags</option>
+                <option value="Other" data-product="other">Other</option>
               </select>
               <p class="field-error" id="product-error"></p>
+            </div>
+
+            <!-- js/main.js shows this only when "Other" is chosen -->
+            <div id="other-product-box">
+              <label for="other-product">If you chose Other, what do you need?</label>
+              <p class="hint" id="other-product-hint">What it is for, and the shape or style you want.</p>
+              <textarea id="other-product" name="other_product" rows="3" aria-describedby="other-product-hint other-product-error"></textarea>
+              <p class="field-error" id="other-product-error"></p>
             </div>
 
             <fieldset aria-describedby="size-hint">
