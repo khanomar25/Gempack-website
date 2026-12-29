@@ -74,7 +74,8 @@ These are illustrations made for this website. Upload a real photo with the same
 | `bag-tall.jpg` | Tall narrow bags | Paper bags | 1200 x 900 |
 | `bag-wide.jpg` | Wide bag | Paper bags | 1200 x 900 |
 | `bag-small.jpg` | Small gift bags | Paper bags | 1200 x 900 |
-| `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home, Export | 2200 x 1200 |
+| `pallet.jpg` | Cartons on a pallet, with empty space on the left | Home | 2200 x 1200 |
+| `pallet-export.jpg` | Logo sign, one carton and a loaded pallet | Export | 2200 x 1200 |
 
 ## Photos to take
 
