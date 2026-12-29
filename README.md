@@ -2,7 +2,7 @@
 
 This branch holds only the "coming soon" page shown while the full Gempack Enterprises website is being finished. The full website is on the `main` branch.
 
-The page has a small game and a quiz. In the game, each tap folds a flat box one step further. Every visit starts with a different box (regular carton, mailer box, tuck-end carton or shoe box). The quiz has 15 packaging questions and asks three at a time.
+The page has a small game and a quiz. In the game, each tap folds a flat box one step further. Every visit starts with a different box (regular carton, mailer box, tuck-end carton or shoe box). The quiz has 21 packaging questions and asks three at a time.
 
 | File | What it is |
 |---|---|

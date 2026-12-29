@@ -186,15 +186,21 @@
     ["What does the word kraft mean in kraft paper?", ["Strength, in German", "Brown, in Dutch", "Handmade, in English"], "The kraft process keeps the wood fibres long, and long fibres make strong paper."],
     ["Where was paper invented, about 2,000 years ago?", ["China", "Egypt", "Italy"], "Egypt had papyrus, which is strips of reed pressed together. Paper is made from loose fibres."],
     ["What is moulded pulp mostly made from?", ["Recycled paper", "Foam", "Cotton"], "Paper is mixed with water, shaped in a mould and dried."],
+    ["What holds the fibres in paper together?", ["They bond as they dry", "Glue", "Tiny stitches"], "Wet fibres grip each other as the water leaves. Moulded pulp holds its shape the same way."],
+    ["What is the FSC about?", ["Responsible forestry", "Food safety", "Freight costs"], "It is the Forest Stewardship Council. Our paper and board come from FSC-certified suppliers."],
     // Printing
     ["Which printing method works like a rubber stamp?", ["Flexo", "Screen", "Digital"], "A soft, raised plate presses ink onto the board. It is a common way to print cartons."],
     ["In screen printing, how does the ink reach the paper?", ["Through a fine mesh", "From tiny jets", "From a hot metal plate"], "The ink is pushed through the open parts of the mesh. It gives thick, strong colour."],
     ["How does gold foil stay on a box?", ["Heat and pressure", "Double-sided tape", "Magnets"], "A hot metal plate presses the foil onto the paper."],
+    ["Which four inks print a full-colour photo?", ["Cyan, magenta, yellow, black", "Red, green, blue, white", "Red, yellow, green, black"], "Tiny dots of the four inks mix to make almost any colour."],
+    ["What is a dieline?", ["A flat outline of the box", "A strip of glue", "A row of test colours"], "It shows where the board is cut and where it folds. Your design is laid out on it."],
     // Export, and us
     ["What does an ISPM 15 stamp on a wooden pallet mean?", ["The wood was treated against pests", "The pallet is waterproof", "The load has been weighed"], "Many countries ask for it on wooden packaging from abroad."],
     ["With an FOB price, who pays for the sea freight?", ["The buyer", "The supplier", "The port"], "FOB covers the goods up to loading on the ship. We also quote CIF, which includes the sea freight."],
+    ["With a letter of credit, who promises to pay the supplier?", ["The buyer's bank", "The shipping line", "The customs office"], "The bank pays once the shipping papers are in order. We accept an irrevocable LC at sight."],
     ["What can weaken a carton most on a long sea journey?", ["Damp air", "Darkness", "Engine noise"], "Paper soaks up moisture. In very humid air a carton can lose half its stacking strength."],
-    ["How many boxes can Gempack make in a day?", ["50,000", "5,000", "500"], "Our 60,000 sq ft plant in Unnao, India, makes 4,000 shipping cartons a day too."]
+    ["How many boxes can Gempack make in a day?", ["50,000", "5,000", "500"], "Our 60,000 sq ft plant in Unnao, India, makes 4,000 shipping cartons a day too."],
+    ["How long does a Gempack order take, once confirmed?", ["15 to 18 days", "6 to 8 weeks", "3 months"], "That is our lead time to make your order. Shipping time comes on top."]
   ];
 
   var step = quiz.querySelector("[data-step]");
