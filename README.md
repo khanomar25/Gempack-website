@@ -56,7 +56,6 @@ Replace the whole line, from `<span` to `</span>`, with your own words.
 
 | Page | What is needed |
 | --- | --- |
-| About | A drone photo of the plant |
 | About | The owner's photo, name, role and a few short lines about her |
 
 ## How to change pictures
