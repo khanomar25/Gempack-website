@@ -1,10 +1,4 @@
-fonts/
 out/
-seq_*/
-q_*/
-sheet*
+ready/
+made/
 __pycache__/
-hd_*/
-mov_*/
-rest_*/
-folds/
