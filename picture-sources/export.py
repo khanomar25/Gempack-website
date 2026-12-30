@@ -21,7 +21,8 @@ job('m-logo','pulp-logo',(1800,1000),q=82)
 job('perfume-boxes','cosmetics-perfume',crop=(0,.09,1,.84));job('cream-boxes','cosmetics-cream',crop=(0,.1,1,.85));job('c-serum','cosmetics-serum')
 for n in ['burger','fries','cake','sweets']:job('f-'+n,'food-'+n)
 job('pizza-boxes','food-pizza',crop=(0,.13,1,.88))
-for n in ['classic','round','own']:job('t-'+n,'tag-'+n)
+for n in ['classic','round']:job('t-'+n,'tag-'+n,(1600,1200))
+job('t-own','tag-own')
 job('t-sides','tag-sides',(1800,1000),q=82)
 if __name__=='__main__':
     for r,p,size,crop,q in JOBS:

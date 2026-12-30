@@ -95,7 +95,7 @@ def mailopen(which,N=30,res=(1200,1000),samples=20,pct=100,out='seq_mailer'):
         an=math.radians(-3+8*t);R=9.2;camset((R*math.sin(an),-R*math.cos(an),4.0),(0,.1,.72+.42*ez(0,.9,t)),70)
     frames(out,N,step,which,res,samples,pct)
 def slide(which,N=30,res=(1200,1000),samples=20,pct=100,out='seq_drawer'):
-    bags.go('#E9F3ED',1.05);clear_floor();x,y,z=2.1,1.8,.7;before=list(bpy.data.objects);e=styles.drawer((x,y,z),(0,.25,0),-26,foil('#12352A','badge_mask',rough=.6),styles.FOREST,mat('tr','#1B4637',rough=.6),styles.MINT,mat('rb','#D9B777',rough=.45),.5)
+    bags.go('#E9F3ED',1.05);clear_floor();x,y,z=2.1,1.8,.7;before=list(bpy.data.objects);e=styles.drawer((x,y,z),(0,.25,0),-26,foil('#12352A','badgek',rough=.6),styles.FOREST,mat('tr','#1B4637',rough=.6),styles.MINT,mat('rb','#D9B777',rough=.45),.5)
     p=empty();p.parent=e;D=y-.04-.02
     for o in list(e.children):
         if o is p:continue
